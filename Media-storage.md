@@ -1,4 +1,4 @@
-**Media storage** is a feature that ensures all the required files are present in the output directory when exporting a Quarkdown project to file.
+**Media storage** is a feature that ensures all the required files are present in the output directory when a Quarkdown project is exported.
 
 Here's what it does:
 
