@@ -6,6 +6,16 @@ Here's what it does:
 2. Each media is copied to the output directory as `media/<symbolic name>`;
 3. The image nodes update their source path to the newly created file.
 
+> #### Example:
+> Source:
+> ```markdown
+> ![Image](../my-img.png)
+> ```
+> Result:
+> ```html
+> <img src="media/my-img-{encoded pseudo-random string}.png" alt="Image" />
+> ```
+
 The media storage is enabled by default and can be turned off via the `--no-media-storage` flag.
 
 ## Why
