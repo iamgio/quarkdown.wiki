@@ -13,7 +13,7 @@ Here's what it does:
 > ```
 > Result:
 > ```html
-> <img src="media/my-img-{encoded pseudo-random string}.png" alt="Image" />
+> <img src="media/my-img@HASH.png" alt="Image" />
 > ```
 
 The media storage is enabled by default and can be turned off via the `--no-media-storage` flag.
