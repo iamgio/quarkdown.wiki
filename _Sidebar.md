@@ -1,7 +1,5 @@
-- [Home](home)
-
-## Functions
+### Functions
 - [Function syntax](function-syntax)
 
-## Extra features
+### Extra features
 - [Media storage](media-storage)
