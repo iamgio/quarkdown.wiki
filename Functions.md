@@ -84,11 +84,11 @@ The whole body must share the same indentation:
 Functions, block or inline, can be nested inside body arguments:
 
 ```html
-.row alignment:{center}                <!-- Block -->
+.row alignment:{center}                <!-- Block  -->
   This document was made by .docauthor <!-- Inline -->
 
-  .column                              <!-- Block -->
+  .column                              <!-- Block  -->
     The document name is .docname      <!-- Inline -->
 
-    .loremipsum                        <!-- Block -->
+    .loremipsum                        <!-- Block  -->
 ```
