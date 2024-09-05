@@ -46,7 +46,7 @@ The output of an inline function call is simply inserted in the parent's block.
 > ```
 > Ever wondered what **26+16** equals? It's .sum {26} {16}. Here you go.
 > ```
-> HTML output:
+> HTML rendering:
 > ```html
 > <p>Ever wondered what <strong>26+16</strong> equals? 42. Here you go.</p>
 > ```
