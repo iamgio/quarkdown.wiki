@@ -12,4 +12,4 @@
 
 Currently work-in-progress, here you'll find how-to guides and behind-the-scenes information about Quarkdown.
 
-Library docs will be available in the future, but not here.
+Since the Quarkdown flavor is built upon CommonMark/GFM, guides here won't cover basic Markdown syntax. You can learn it on [markdownguide](https://www.markdownguide.org/basic-syntax).
