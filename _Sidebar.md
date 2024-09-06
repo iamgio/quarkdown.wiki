@@ -1,5 +1,6 @@
 ### Functions
 - [Syntax of a function call](syntax-of-a-function-call)
+- [Declaring functions](declaring-functions)
 - [Stack layout functions](stack-layout-functions)
 
 ### Extra features
