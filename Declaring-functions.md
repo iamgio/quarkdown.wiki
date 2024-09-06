@@ -10,7 +10,7 @@ It accepts two arguments: the function name and its body.
 It can then be called through a normal function call:
 
 ```html
-.myfunc <!-- Hello, world! --->
+.myfunc <!-- Hello, world! -->
 ```
 
 Note that there are no return statements: every reached statement is part of the output.
@@ -21,7 +21,7 @@ Note that there are no return statements: every reached statement is part of the
     A
   B
 
-.myfunc <!-- B --->
+.myfunc <!-- B -->
 ```
 
 The body parameter is a lambda and thus follows the lambda syntax, with each parameter of the function appearing as a parameter of the lambda. Each argument can be accessed within the function body as a variable (which, in Quarkdown, is basically a function with no parameters).
@@ -31,7 +31,7 @@ The body parameter is a lambda and thus follows the lambda syntax, with each par
   to from:
   Hello, .to from .from!
  
-.greet {world} {John} <!-- Hello, world from John! --->
+.greet {world} {John} <!-- Hello, world from John! -->
 ```
 
 Arguments can be named as well to improve readability:
