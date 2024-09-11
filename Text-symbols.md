@@ -1,6 +1,6 @@
 Quarkdown features automatic text replacement for commonly used UTF-8 symbols.
 
-Text is automatically replaced wherever inline content is accepted (e.g. paragraphs, blockquotes, box titles, ... - NOT code blocks/spans, math, URLs, ...).
+Text is automatically replaced wherever inline content is accepted (e.g. paragraphs, blockquotes, boxes, ... - NOT code blocks/spans, math, URLs, ...).
 
 | Syntax | Rendered | Conditions                                                                                    |
 |--------|----------|-----------------------------------------------------------------------------------------------|
