@@ -21,3 +21,6 @@ Text is automatically replaced wherever inline content is accepted (e.g. paragra
 | (C)    | ©        |                                                                                               |
 | (R)    | ®        |                                                                                               |
 | (TM)   | ™        |                                                                                               |
+
+
+Upon rendering, symbols are converted to HTML entities (e.g. `©` → `&copy;`).
