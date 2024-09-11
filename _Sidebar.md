@@ -5,3 +5,4 @@
 
 ### Extra features
 - [Media storage](media-storage)
+- [Text symbols (text replacement)](text-symbols)
