@@ -12,7 +12,11 @@ Imagine a function `.theorem` that displays the paragraph name **`Theorem. `**, 
 > Output:  
 > **Theorem.** This is my theorem...
 
+<br>
+
 This is great if you're making it for your own English document, but what if you're making a library for everyone to use? You'd need to support multiple languages.
+
+## Localization table
 
 The `.localization {name}` function defines a new **localization table** associated with a unique name.
 Its body parameter accepts a particular Markdown unordered list that, in Quarkdown, is called a *dictionary*.
