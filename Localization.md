@@ -1,13 +1,16 @@
 Quarkdown supports **string localization** out of the box. This feature might be widely useful to library makers.
 
-Imagine a function `.theorem` that displays the paragraph name **`Theorem. `**, LaTeX style. It would look like this:
+Imagine a function `.theorem` that displays the paragraph name **`Theorem. `**, LaTeX style:
 
 ```
 .function {theorem}
-    **Theorem. **
+    **Theorem.**
 
 .theorem This is my theorem...
 ```
+
+> Output:  
+> **Theorem.** This is my theorem...
 
 This is great if you're making it for your own English document, but what if you're making a library for everyone to use? You'd need to support multiple languages.
 
@@ -30,7 +33,7 @@ The previous function would now look like this:
 
 ```
 .function {theorem}
-    **.localize {mylib:theorem}. **
+    **.localize {mylib:theorem}.**
 
 .theorem This is my theorem...
 ```
