@@ -32,6 +32,16 @@ Positional and named arguments can be mixed to improve readability of the functi
 > This is more natural and readable than `.multiply {6} {3}`
 
 
+Arguments can span over multiple lines. Indentation is optional and arbitrary.
+
+```
+.divide {
+  .cos {.pi}
+} by:{
+  .sum {2} {1}
+}
+```
+
 Function calls can be nested in arguments:
 
 ```
@@ -91,4 +101,20 @@ Functions, block or inline, can be nested inside body arguments:
     The document name is .docname      <!-- Inline -->
 
     .loremipsum                        <!-- Block  -->
+```
+
+When nested inside inline arguments, function calls are always inline. Thus, this is invalid since body arguments are accepted only in block calls:
+
+```
+.center {
+  .row
+    Hi
+}
+```
+
+While this is valid as `.row` is called within a body argument:
+```
+.center
+  .row
+    Hi
 ```
