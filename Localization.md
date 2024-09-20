@@ -34,7 +34,8 @@ A locale can be represented as either a case-insensitive English full name (e.g.
 
 ### Localizing
 
-The first step the end user (not the library) should make is set their document language. This can be done via `.doclang {locale}` and it's suggested to set it among the other document metadata (such as `.docname`, `.docauthor`, etc.).  
+The first step the end user (not the library) should make is set their document language.  
+This can be done via **`.doclang {locale}`** and it's suggested to set it among the other document metadata (such as `.docname`, `.docauthor`, etc.).  
 `locale` follows the same rules as the ones in `.localization`, hence it can be a full name or a tag.
 
 At this point, the localized string can be accessed via `.localize {table:key}`, in this case `.localize {mylib:theorem}`.
