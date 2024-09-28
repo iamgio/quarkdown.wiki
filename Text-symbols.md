@@ -16,8 +16,8 @@ Text is automatically replaced wherever inline content is accepted (e.g. paragra
 | +-     | ±        |                                                                                               |
 | '      | ‘        | Not preceded by a word character, followed by a word character.                               |
 | '      | ’        | Not preceded by a whitespace.                                                                 |
-| "      | “        | Not preceded by a word character, followed by a word character                                |
-| "      | ”        | Not preceded by a whitespace, not followed by a word character                                |
+| "      | “        | Not preceded by a word character, followed by a word character.                               |
+| "      | ”        | Not preceded by a whitespace, not followed by a word character.                               |
 | (C)    | ©        |                                                                                               |
 | (R)    | ®        |                                                                                               |
 | (TM)   | ™        |                                                                                               |
