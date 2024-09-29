@@ -8,6 +8,9 @@
 - [Document metadata](document-metadata)
 - [Page format](page-format)
 
+### Values syntax
+- [Sizes](sizes)
+
 # Extra features
 - [Media storage](media-storage)
 - [Text symbols (text replacement)](text-symbols)
