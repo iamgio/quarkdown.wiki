@@ -6,6 +6,7 @@
 
 ### Setting up
 - [Document metadata](document-metadata)
+- [Page format](page-format)
 
 # Extra features
 - [Media storage](media-storage)
