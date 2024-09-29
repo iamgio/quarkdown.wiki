@@ -9,6 +9,7 @@
 - [Page format](page-format)
 
 ### Value types
+- [Boolean](boolean)
 - [Sizes](sizes)
 
 # Extra features
