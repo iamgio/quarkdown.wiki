@@ -8,7 +8,7 @@
 - [Document metadata](document-metadata)
 - [Page format](page-format)
 
-### Values syntax
+### Value types
 - [Sizes](sizes)
 
 # Extra features
