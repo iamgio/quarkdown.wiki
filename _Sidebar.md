@@ -11,6 +11,7 @@
 ### Value types
 - [Boolean](boolean)
 - [Sizes](sizes)
+- [Color](color)
 
 # Extra features
 - [Media storage](media-storage)
