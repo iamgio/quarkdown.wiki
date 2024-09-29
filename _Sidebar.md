@@ -1,11 +1,12 @@
-## Functions
+# Functions
 - [Syntax of a function call](syntax-of-a-function-call)
 - [Declaring functions](declaring-functions)
 - [Localization](localization)
 - [Stack layout functions](stack-layout-functions)
-#### Setting up
+
+### Setting up
 - [Document metadata](document-metadata)
 
-## Extra features
+# Extra features
 - [Media storage](media-storage)
 - [Text symbols (text replacement)](text-symbols)
