@@ -3,6 +3,8 @@
 - [Declaring functions](declaring-functions)
 - [Localization](localization)
 - [Stack layout functions](stack-layout-functions)
+### Setting up
+- [Document metadata](document-metadata)
 
 ## Extra features
 - [Media storage](media-storage)
