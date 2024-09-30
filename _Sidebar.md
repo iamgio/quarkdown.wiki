@@ -16,3 +16,6 @@
 # Extra features
 - [Media storage](media-storage)
 - [Text symbols (text replacement)](text-symbols)
+
+# Output
+- [PDF export](pdf-export)
