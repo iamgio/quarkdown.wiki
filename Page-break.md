@@ -31,7 +31,7 @@ A heading block (`# This!`) could automatically trigger a page break.
 
 By default only level-1 headings (one `#` symbol) do, but this can be customized via the **`.autopagebreak`** function, which should conventionally be called in the 'setup' area of the source code (along with metadata, page format, etc.).
 
-This function takes a `depth` integer argument which indicates the maximum level a heading should be in order to trigger a page break. Heading levels range from 1 to 6.
+This function takes a `maxdepth` integer argument which indicates the maximum level a heading should be in order to trigger a page break. Heading levels range from 1 to 6.
 
 ```html
 .autopagebreak depth:{3}
