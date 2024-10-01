@@ -13,7 +13,7 @@
 - [Sizes](sizes)
 - [Color](color)
 
-# Markdown extensions
+# Markdown enhancements
 - [Page break](page-break)
 
 # Extra features
