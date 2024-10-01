@@ -13,6 +13,9 @@
 - [Sizes](sizes)
 - [Color](color)
 
+# Markdown extensions
+- [Page break](page-break)
+
 # Extra features
 - [Media storage](media-storage)
 - [Text symbols (text replacement)](text-symbols)
