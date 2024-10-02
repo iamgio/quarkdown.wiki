@@ -10,8 +10,3 @@ A fragment can be created via the **`.fragment`** block function, which takes th
 | **`showhide`** | Starts invisible, fades in on interaction, then out on the next interaction. |
 
 (to do: demo)
-
----
-
-#### Function locations
-- `fragment`: `stdlib/Slides`
