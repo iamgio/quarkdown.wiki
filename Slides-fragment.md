@@ -11,5 +11,5 @@ A fragment can be created via the **`.fragment`** block function, which takes th
 
 (to do: demo)
 
-##### Function locations
+#### Function locations
 - `fragment`: `stdlib/Slides`
