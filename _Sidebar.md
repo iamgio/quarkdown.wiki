@@ -8,6 +8,9 @@
 - [Document metadata](document-metadata)
 - [Page format](page-format)
 
+### Slides
+- [Interactive fragment](slides-fragment)
+
 ### Value types
 - [Boolean](boolean)
 - [Sizes](sizes)
