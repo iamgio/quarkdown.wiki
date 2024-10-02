@@ -10,5 +10,3 @@ A fragment can be created via the **`.fragment`** block function, which takes th
 | **`showhide`** | Starts invisible, fades in on interaction, then out on the next interaction. |
 
 If multiple fragments are present within the same slide, they are triggered in order.
-
-(to do: demo)
