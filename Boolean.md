@@ -5,6 +5,8 @@ Boolean values are represented by the following literals (**case insensitive**):
 | **`true`**  | `true`, `yes` |
 | **`false`** | `false`, `no` |
 
+It is actually encouraged to use the `yes`/`no` literals as they contribute towards the 'natural language flow' of the language.
+
 Example:
 ```
 .code linenumbers:{no}
