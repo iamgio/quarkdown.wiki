@@ -1,6 +1,6 @@
 A **fragment** is an interactive section of a slide which may show or hide content when the user attempts to go to the next slide.
 
-A fragment can be created via the `.fragment` block function, which takes the content as a body argument, and also accepts an optional `behavior` argument which can take any of the following:
+A fragment can be created via the **`.fragment`** block function, which takes the content as a body argument, and also accepts an optional `behavior` argument which can take any of the following:
 
 | Behavior name | Description |
 |---------------|-------------|
