@@ -5,3 +5,5 @@ A fragment can be created via the `.fragment` block function, which takes the co
 - **`hide`**: starts visible, fades out on interaction;
 - **`semihide`**: starts visible, fade out to 50% on interaction;
 - **`showhide`**: starts invisible, fades in on interaction, then out on the next interaction.
+
+(to do: demo)
