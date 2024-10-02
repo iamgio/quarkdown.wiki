@@ -9,6 +9,7 @@
 - [Page format](page-format)
 
 ### Slides
+- [Slides configuration](slides-configuration)
 - [Interactive fragment](slides-fragment)
 
 ### Value types
