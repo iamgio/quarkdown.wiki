@@ -22,7 +22,7 @@ The function accepts an optional `position` and a body argument `content`:
   **This** is a margin content.
 ```
 
-(todo: result)
+(todo: result image)
 
 # Footer
 
@@ -38,3 +38,5 @@ The **`.footer`** function is a shorthand for `.pagemargin {bottomcenter}`.
 
   [GitHub](https://github.com/iamgio/quarkdown)
 ```
+
+(todo: result image)
