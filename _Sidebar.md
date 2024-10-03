@@ -7,6 +7,7 @@
 ### Setting up
 - [Document metadata](document-metadata)
 - [Page format](page-format)
+- [Page margins](page-margins)
 
 ### Slides
 - [Slides configuration](slides-configuration)
