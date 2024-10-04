@@ -8,6 +8,7 @@
 - [Document metadata](document-metadata)
 - [Page format](page-format)
 - [Page margin content](page-margin-content)
+- [Page counter](page-counter)
 
 ### Slides
 - [Slides configuration](slides-configuration)
