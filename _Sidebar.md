@@ -21,6 +21,7 @@
 
 # Markdown enhancements
 - [Page break](page-break)
+- [Quote types](quote-types)
 - [Text symbols (text replacement)](text-symbols)
 
 # Extra features
