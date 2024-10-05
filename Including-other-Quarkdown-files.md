@@ -23,6 +23,8 @@ The result of the call is the visible output produced by the compilation of the 
 >
 > This is external content.
 
+---
+
 Any information about the context and environment is automatically inherited and can be modified by the included file.  
 This means declared functions and variables are imported as well in the main file.
 
@@ -46,6 +48,8 @@ This means declared functions and variables are imported as well in the main fil
 >
 > Hello, **John**!
 
+---
+
 A common use case would be putting all the setup function calls in a separate file (see the *Setting up* section of this wiki to see all).
 
 > `setup.qmd`
@@ -63,6 +67,10 @@ A common use case would be putting all the setup function calls in a separate fi
 > `main.qmd`
 > ```
 > .include {setup.qmd}
+>
+> # My cool document
+> 
+> ...
 > ```
 
     
