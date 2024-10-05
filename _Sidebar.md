@@ -26,7 +26,9 @@
 - String
 - Number
 - [Boolean](boolean)
+- Iterable
 - Range
+- Lambda
 - [Size](sizes)
 - [Color](color)
 
