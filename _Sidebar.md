@@ -27,7 +27,7 @@
 - Number
 - [Boolean](boolean)
 - Iterable
-- Range
+- [Range](range)
 - Lambda
 - [Size](sizes)
 - [Color](color)
