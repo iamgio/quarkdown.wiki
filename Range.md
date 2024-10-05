@@ -9,4 +9,4 @@ According to the amount of delimiters provided, a range can be classified as:
 - Open on the right end: `a..`
 - Open on both ends: `..`
 
-The behavior of open ranges is not universally defined, but rather defined by each function that accepts a range: see [`.read`](file-data) as an example, whose strategy is common for slicing operations across the stdlib.
+The behavior of open ranges is not universally defined, but rather defined by each function that accepts a range: see [`.read`](file-data#file-text-content) as an example, whose strategy is common for slicing operations across the stdlib.
