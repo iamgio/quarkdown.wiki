@@ -34,7 +34,8 @@
 
 # Markdown enhancements
 - [Page break](page-break)
-- [Quote types](quote-types)
+- [Alerts (quote types)](quote-types)
+- [Image size](image-size)
 - [Text symbols (text replacement)](text-symbols)
 
 # Extra features
