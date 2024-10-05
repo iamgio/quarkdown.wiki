@@ -15,6 +15,12 @@ If no range is provided, the whole file is read.
 .read {myfile.txt} lines:{3..8}
 ```
 
+The strategy used for open ranges is defined as follows:
+
+- If the range is open on the left end (`..N`) it starts reading from the beginning of the file until line `N`.
+- If the range is open on the right end (`N..`) it reads from line `N` to the end of the file.
+- If the range is open on both ends (`..`) the whole file is read.
+
 > [!TIP]
 > `.read` is particularly useful when used in combination with `.code` in order to load code snippets from external files:
 >
