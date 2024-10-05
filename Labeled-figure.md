@@ -1,4 +1,4 @@
-Quarkdown introduces the concept of **figure**, missing in base Markdown. An image is automatically converted to a labeled figure if it contains a *title* attribute:
+Quarkdown introduces the concept of **figure**, which is missing in base Markdown. An image is automatically converted to a labeled figure if it contains a *title* attribute:
 
 ```markdown
 ![Logo](quarkdown-icon.svg "The Quarkdown icon.")
