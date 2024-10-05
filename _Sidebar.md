@@ -2,6 +2,7 @@
 - [Syntax of a function call](syntax-of-a-function-call)
 - [Declaring functions](declaring-functions)
 - [Localization](localization)
+- [Including other Quarkdown files](including-other-quarkdown-files)
 
 ### Setting up
 - [Document metadata](document-metadata)
