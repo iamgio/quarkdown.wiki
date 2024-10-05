@@ -4,7 +4,7 @@ Quarkdown offers functions to retrieve information from files.
 > The following functions refer to a `path` parameter, which accepts the path to the target file, which may be relative to the location of the main source file, or absolute.  
 > A slash (`/`) is the global path separator, agnostic to the current file system in use.
 
-# Read content
+# File text content
 
 The **`.read {path}`** function returns the string content of the given file.
 
