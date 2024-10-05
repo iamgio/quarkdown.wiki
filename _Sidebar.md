@@ -22,6 +22,7 @@
 - String
 - Number
 - [Boolean](boolean)
+- Range
 - [Size](sizes)
 - [Color](color)
 
