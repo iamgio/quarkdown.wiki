@@ -5,6 +5,5 @@ Quarkdown introduces the concept of **figure**, which is missing in base Markdow
 ```
 
 <p align="center">
-<img width="600" alt="About Quarkdown's logo" src="https://github.com/user-attachments/assets/8bda2241-aed6-43c9-9151-3e4a39c88c77">
-
+<img width="600" alt="About Quarkdown's logo" src="https://github.com/user-attachments/assets/b01cc190-9a89-4481-8be3-390843323605">
 </p>
