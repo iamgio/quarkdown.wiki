@@ -2,13 +2,16 @@
 - [Syntax of a function call](syntax-of-a-function-call)
 - [Declaring functions](declaring-functions)
 - [Localization](localization)
-- [Stack layout functions](stack-layout-functions)
 
 ### Setting up
 - [Document metadata](document-metadata)
 - [Page format](page-format)
 - [Page margin content](page-margin-content)
 - [Page counter](page-counter)
+
+### Layout
+- [Stack layout functions](stack-layout-functions)
+- [Whitespace](whitespace)
 
 ### Slides
 - [Slides configuration](slides-configuration)
