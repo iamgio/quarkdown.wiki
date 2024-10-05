@@ -23,9 +23,6 @@ The result of the call is the visible output produced by the compilation of the 
 >
 > This is external content.
 
-> [!CAUTION]
-> Circular dependency results in an error.
-
 ---
 
 Any information about the context and environment is automatically inherited and can be modified by the included file.  
@@ -50,6 +47,9 @@ This means declared functions and variables are imported as well in the main fil
 > Output:
 >
 > Hello, **John**!
+
+> [!CAUTION]
+> Circular dependency results in an error.
 
 ---
 
