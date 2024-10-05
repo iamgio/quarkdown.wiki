@@ -19,8 +19,10 @@
 - [Interactive fragment](slides-fragment)
 
 ### Value types
+- String
+- Number
 - [Boolean](boolean)
-- [Sizes](sizes)
+- [Size](sizes)
 - [Color](color)
 
 # Markdown enhancements
