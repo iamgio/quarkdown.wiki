@@ -61,4 +61,4 @@ In that case you may consider defining a function like this:
 That can be invoked by `.chapter {My chapter}`.
 
 What `.marker` does is creating an invisible level-0 heading (which isn't usually possible with the standard `#`-based heading syntax).  
-Setting `maxdepth:{0}` displays markers only in the ToC, ignoring other headings. 
+Setting `maxdepth:{0}` displays only markers in the ToC, ignoring other headings. 
