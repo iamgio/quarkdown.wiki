@@ -9,6 +9,7 @@
 - [Page format](page-format)
 - [Page margin content](page-margin-content)
 - [Page counter](page-counter)
+- [Table of contents](table-of-contents)
 
 ### Layout
 - [Stack layout functions](stack-layout-functions)
