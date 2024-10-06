@@ -41,7 +41,7 @@ A ToC can be displayed through the **`.tableofcontents`** function, with the fol
 
 <img width="556" alt="ToC" src="https://github.com/user-attachments/assets/1d8c920b-bd57-4f51-a367-a437385ec1c9">
 
-# Focusing
+# Focusing & markers
 
 If `focus:{A.B}` is added to the previous example:
 
