@@ -37,6 +37,7 @@
 # Markdown enhancements
 - [Page break](page-break)
 - [Alerts (quote types)](quote-types)
+- [Quotation source](quotation-source)
 - [Image size](image-size)
 - [Labeled figure](labeled-figure)
 - [Text symbols (text replacement)](text-symbols)
