@@ -31,7 +31,7 @@
 - Iterable
 - [Range](range)
 - Lambda
-- [Size](sizes)
+- [Size(s)](sizes)
 - [Color](color)
 
 # Markdown enhancements
