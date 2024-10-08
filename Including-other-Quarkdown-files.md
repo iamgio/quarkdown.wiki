@@ -64,7 +64,7 @@ A common use case would be putting all the setup function calls in a separate fi
 > .theme {darko} layout:{minimal}
 > 
 > .footer
->    .docname
+>    ...
 > ```
 
 > `main.qmd`
