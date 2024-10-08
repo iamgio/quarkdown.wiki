@@ -45,4 +45,4 @@ This function takes a `maxdepth` integer argument which indicates the maximum le
 #### D <!-- No break -->
 ```
 
-`.noautopagebreak`, which is equivalent to `.autopagebreak {0}`, can be called in order to disable automatic breaks.
+**`.noautopagebreak`**, which is equivalent to `.autopagebreak {0}`, can be called in order to disable automatic breaks.
