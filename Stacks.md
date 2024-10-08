@@ -58,9 +58,12 @@ According to the CommonMark specification, the following example brings to the s
 ~~~
 
 All the stack functions accept the following optional arguments:
-- `alignment`: main axis alignment (CSS' `justify-content` rule)
-- `cross`: cross axis alignment (CSS' `align-items` rule)
-- `gap`: space between items (e.g. `20px`, `3cm`, `1.5in`)
+
+| Parameter | Description | Accepts |
+|-----------|-------------|---------|
+| `alignment` | Main axis alignment (CSS' `justify-content`). | `start`, `center`, `end`, `spacebetween`, `spacearound`, `spaceevenly` |
+| `cross` | Cross axis alignment (CSS' `align-items`). | `start`, `center`, `end`, `stretch` |
+| `gap` | Space between items. | [`Size`](size) |
 
 `grid` also accepts a mandatory `columns` argument, which takes an integer value.
 
