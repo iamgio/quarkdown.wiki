@@ -20,7 +20,7 @@ The source may contain inline content (including function calls):
 
 <img width="556" alt="Result: The Rock" src="https://github.com/user-attachments/assets/14641de6-dc17-43ea-b361-dea5a25bf2f5">
 
-Any content within a blockquote may have a source:
+Any kind of blockquote may have a source:
 
 ```
 >> You miss 100% of the shots you don't take.
