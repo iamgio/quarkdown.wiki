@@ -45,3 +45,9 @@ This works, but the concept isn't really correct: we don't want some *layout rul
     ## Right
     Text on right column.
 ```
+
+Result:
+
+<img width="556" alt="Correct result" src="https://github.com/user-attachments/assets/c97db6c3-c311-4177-a0be-6c1608dab86e">
+
+(to do...)
