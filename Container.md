@@ -50,4 +50,15 @@ Result:
 
 <img width="556" alt="Correct result" src="https://github.com/user-attachments/assets/c97db6c3-c311-4177-a0be-6c1608dab86e">
 
-(to do...)
+# Styling
+
+Optional parameters:
+
+| Parameter | Description | Accepts | Default |
+|-----------|-------------|---------|---------|
+| `foreground` | Text color. | [`Color`](color) | Document's default. |
+| `background` | Background color. | [`Color`](color) | (none) |
+| `border` | Border color. | [`Color`](color) | Browser's default if `borderwidth` is set, none otherwise. |
+| `borderwidth` | Border size. | [`Sizes`](sizes) | Browser's default if `border` is set, none otherwise. |
+| `borderstyle` | Border type. | `normal`, `dashed`, `dotted`, `double` | `normal` if `border` or `borderwidth` is set, none otherwise. | | `padding ` | Whitespace around content. | [`Sizes`](sizes) | (none) |
+| `radius` | Corner/border radius. | [`Sizes`](sizes) | (none) |
