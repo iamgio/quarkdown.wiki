@@ -63,7 +63,7 @@ All the stack functions accept the following optional arguments:
 |-----------|-------------|---------|
 | `alignment` | Main axis alignment (CSS' `justify-content`). | `start`, `center`, `end`, `spacebetween`, `spacearound`, `spaceevenly` |
 | `cross` | Cross axis alignment (CSS' `align-items`). | `start`, `center`, `end`, `stretch` |
-| `gap` | Space between items. | [`Size`](size) |
+| `gap` | Space between items. | [`Size`](sizes) |
 
 `grid` also accepts a mandatory `columns` argument, which takes an integer value.
 
