@@ -11,6 +11,8 @@ In general, if the quote ends with a single-item unordered list, that list item 
 
 The layout and aesthetics are handled by the current theme.
 
+---
+
 The source may contain inline content (including function calls):
 
 ```
@@ -19,6 +21,8 @@ The source may contain inline content (including function calls):
 ```
 
 <img width="556" alt="Result: The Rock" src="https://github.com/user-attachments/assets/14641de6-dc17-43ea-b361-dea5a25bf2f5">
+
+---
 
 Any kind of blockquote may have a source:
 
@@ -29,6 +33,8 @@ Any kind of blockquote may have a source:
 ```
 
 <img width="556" alt="Result: Michael Scott" src="https://github.com/user-attachments/assets/b30bb5cf-c0e2-48d5-88f6-3f87ba8da9c4">
+
+---
 
 [Typed quotes](quote-types) may have sources too:
 
