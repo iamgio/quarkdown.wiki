@@ -30,4 +30,14 @@ Any kind of blockquote may have a source:
 
 <img width="556" alt="Result: Michael Scott" src="https://github.com/user-attachments/assets/b30bb5cf-c0e2-48d5-88f6-3f87ba8da9c4">
 
+[Typed quotes](quote-types) may have sources too:
+
+```
+> Tip: Try out **Quarkdown**!
+> - [iamgio](https://github.com/iamgio)
+```
+
+<img width="556" alt="Result: iamgio" src="https://github.com/user-attachments/assets/4ade6630-fce1-4be1-b2a6-21c706e8e36c">
+
+
 
