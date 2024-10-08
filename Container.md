@@ -10,7 +10,7 @@ Image you want to make a row with two columns, each one with a heading and some 
   Text on right column.
 ```
 
-As mentioned in the [Stack layout functions](stack-layout-functions):
+As mentioned in the [Stacks](stacks) page:
 
 > In order to understand which elements they *[stack functions]* must handle, they rely on the strict Markdown concept of block, an isolated chunk of the document [...]
 
