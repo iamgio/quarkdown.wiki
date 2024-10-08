@@ -12,7 +12,7 @@
 - [Table of contents](table-of-contents)
 
 ### Layout
-- [Stack layout functions](stack-layout-functions)
+- [Stacks](stack-layout-functions) (row, column, grid)
 - [Container](container)
 - [Whitespace](whitespace)
 
