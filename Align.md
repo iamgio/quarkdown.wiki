@@ -1,7 +1,6 @@
 The **`.align`** block function sets the horizontal alignment (and multiline text alignment) of content.
 
-Its primary parameter accepts the alignment type: `start`, `center`, `end`.
-
+Its primary parameter accepts the alignment type: `start`, `center`, `end`.  
 The **`.center`** function is a shorthand for `.align {center}`.
 
 ```
