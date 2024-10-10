@@ -7,6 +7,7 @@
 
 ### Setting up
 - [Document metadata](document-metadata)
+- [Theme](themes)
 - [Page format](page-format)
 - [Page margin content](page-margin-content)
 - [Page counter](page-counter)
