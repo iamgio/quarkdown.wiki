@@ -47,5 +47,5 @@ The following example is a simplified version of a function defined in the [demo
 > Quarkdown was born in **2024**!
 
 What this example shows is how versatile Quarkdown values are. In the function declaration, the `.source` argument is retrieved twice:
-- In `.code`, which expects a string, so the source is read as-is and inserted in a code block;
+- In [`.code`](code), which expects a string, so the source is read as-is and inserted in a code block;
 - At the top level: the Quarkdown source is automatically adapted to the context, so it's parsed as rich Markdown content.
