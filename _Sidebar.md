@@ -17,6 +17,9 @@
 - [Container](container)
 - [Whitespace](whitespace)
 
+### Utilities
+- [Advanced code blocks](code)
+
 ### Slides
 - [Slides configuration](slides-configuration)
 - [Interactive fragment](slides-fragment)
