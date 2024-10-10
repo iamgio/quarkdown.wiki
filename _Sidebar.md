@@ -30,7 +30,7 @@
 - [Table from CSV data](file-data#table-from-csv)
 
 ### Scripting and control flow
-- [Conditional statements](conditionals)
+- [Conditional statements](conditional-statements)
 
 ### Value types
 - String
