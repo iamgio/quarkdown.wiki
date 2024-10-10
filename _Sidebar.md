@@ -29,7 +29,7 @@
 - [Text content from file](file-data#file-text-content)
 - [Table from CSV data](file-data#table-from-csv)
 
-### Scripting and control flow
+### Scripting & control flow
 - [Conditional statements](conditional-statements)
 - [Loops](loops)
 
