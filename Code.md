@@ -1,4 +1,4 @@
-A block of code can be created by either a 4-spaces or 1-tab indentation or a delimitation of 3 backticks or tildes, as the standard Markdown specification allows.
+A block of code can be created as the standard Markdown specification allows, by either a 4-spaces/1-tab indentation or a delimitation of 3 backticks/tildes.
 
 However, Quarkdown also provides a more powerful **`.code`** block function, so **what's the difference**?
 
