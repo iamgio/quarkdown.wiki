@@ -13,7 +13,7 @@ This invoke-time adaptation reduces constraints, allowing the same value to be h
 > My value is TRUE
 
 In this example:
-- `.var`'s second parameter accepts a `DynamicValue`, thus its value is kept dynamic;
+- `.var`'s second parameter accepts a `DynamicValue` since its value can still be used as any type, thus its value is kept dynamic;
 - `.if` takes a [`Boolean`](boolean), so the dynamic `true` value kept in the `myvar` variable is converted to boolean;
 - `.uppercase` takes a `String`, so the the `true` value is used as a string.
 
