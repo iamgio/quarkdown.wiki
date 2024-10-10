@@ -1,4 +1,4 @@
-Quarkdown is **dynamically typed**: every value that may be passed to a function argument is wrapped in a [`DynamicValue`](https://github.com/iamgio/quarkdown/blob/main/core/src/main/kotlin/eu/iamgio/quarkdown/function/value/DynamicValue.kt) object, which is then *adapted* or converted to the type expected by the signature of the native (written in Kotlin, strongly-typed) function at invocation time.  
+Quarkdown is **dynamically typed**: every value that may be passed to a function argument is wrapped in a [`DynamicValue`](https://github.com/iamgio/quarkdown/blob/main/core/src/main/kotlin/eu/iamgio/quarkdown/function/value/DynamicValue.kt) object, which is then *adapted* or converted to the type expected by the signature of the native function (written in Kotlin, strongly typed) at invocation time.  
 If a conversion cannot be made, an error occurs.
 
 This invoke-time adaptation reduces constraints, allowing the same value to be handled differently depending on its context.
@@ -11,6 +11,11 @@ This invoke-time adaptation reduces constraints, allowing the same value to be h
 > ```
 > Output:  
 > My value is TRUE
+
+In this example:
+- `.var`'s second parameter accepts a `DynamicValue`, thus its value is kept dynamic;
+- `.if` takes a [`Boolean`](boolean), so the dynamic `true` value kept in the `myvar` variable is converted to boolean;
+- `.uppercase` takes a `String`, so the the `true` value is used as a string.
 
 ## Example: *source + result*
 
