@@ -18,7 +18,7 @@
 - [Whitespace](whitespace)
 
 ### Utilities
-- [Advanced code blocks](code)
+- [Advanced code block](code)
 
 ### Slides
 - [Slides configuration](slides-configuration)
