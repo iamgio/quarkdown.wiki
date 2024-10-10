@@ -17,6 +17,8 @@ In this example:
 - `.if` takes a [`Boolean`](boolean), so the dynamic `true` value kept in the `myvar` variable is converted to boolean;
 - `.uppercase` takes a `String`, so the the `true` value is used as a string.
 
+See the *Value types* section of this wiki to see all the supported types.
+
 ## Example: *source + result*
 
 The following example is a simplified version of a function defined in the [demo presentation](https://github.com/iamgio/quarkdown/blob/main/demo/demo.qmd), which shows a Quarkdown code snippet and its visual result right below it:
