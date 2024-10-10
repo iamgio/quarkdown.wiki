@@ -1,0 +1,39 @@
+# For-each
+
+The main type of loop is provided by the **`.foreach`** function, which accepts:
+1. An [`Iterable`](iterable) value ([`Range`](range)s are iterable as well);
+2. A 1-parameter lambda block, where the argument is the current item being iterated.
+
+```
+.foreach {2..4}
+  n:
+  The number is: **.n**
+```
+> The number is: **2**
+>
+> The number is: **3**
+>
+> The number is: **4**
+
+&nbsp;
+
+The function returns an ordered iterable **collection** of the same size of the input one, containing the evaluation of the lambda for each iterated value.  
+Thus, the function can be used as an expression:
+
+```html
+.row alignment:{spacearound}
+  .foreach {1..3}
+    *.1* <!-- .1 is an implicit lambda argument: refers to the first parameter -->
+```
+> <img width="600" alt="Result 1" src="https://github.com/user-attachments/assets/456e6e61-ec42-498a-86de-7130eae25244">
+
+The type of iterated elements is preserved (see *[Typing](typing)* for more):
+
+```
+.row alignment:{spacearound}
+  .foreach {1..5}
+    n:
+    .multiply {.n} by:{.n}
+```
+> <img width="600" alt="Result 2" src="https://github.com/user-attachments/assets/0f8fd1b2-2fe0-491e-95bf-7f30032319e1">
+
