@@ -1,0 +1,2 @@
+Quarkdown is **dynamically typed**: every value passed to a function argument is wrapped in a [`DynamicValue`](https://github.com/iamgio/quarkdown/blob/main/core/src/main/kotlin/eu/iamgio/quarkdown/function/value/DynamicValue.kt) object, which is then *adapted* or converted to the type expected by the signature of the native (written in Kotlin, strongly-typed) function at invocation time.  
+If a conversion cannot be made, an error occurs.
