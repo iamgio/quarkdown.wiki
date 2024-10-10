@@ -12,3 +12,10 @@ Example:
 .code linenumbers:{no}
   My code
 ```
+
+# Operators
+
+A `Boolean` is returned by the following operator functions:
+- `.islower {a} {than}`
+- `.isgreater {a} {than}`
+- `.isequal {a} {to}`
