@@ -34,6 +34,7 @@
 - Lambda
 - [Size(s)](sizes)
 - [Color](color)
+- [Dynamic](typing)
 
 # Markdown enhancements
 - [Page break](page-break)
