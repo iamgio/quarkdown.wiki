@@ -1,7 +1,7 @@
 # Functions
 - [Syntax of a function call](syntax-of-a-function-call)
 - [Declaring functions](declaring-functions)
-- [Typing](typing)
+- [Dynamic typing](typing)
 - [Localization](localization)
 - [Including other Quarkdown files](including-other-quarkdown-files)
 
