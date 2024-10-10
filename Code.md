@@ -5,7 +5,7 @@ However, Quarkdown also provides a more powerful **`.code`** block function, so 
 ## `.code` vs. standard code block
 
 ### Content processing
-- Standard code blocks don't allow any processing of their content, which is rendered as-is;
+- Standard code blocks don't allow any processing of their content, which is instead rendered as-is;
 - `.code`'s body parameter accepts any Quarkdown string, making it possible to **evaluate functions** before displaying their output as code.  
   This can be extremely useful when using `.code` in combination with `.read` to load a code snippet from file:
   ```
