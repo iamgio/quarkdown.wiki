@@ -20,6 +20,6 @@ A theme can be set via the **`.theme {colortheme} layout:{layouttheme}`** functi
 ---
 
 Some suggested combinations are:
-- `darko+minimal` (used by the demo presentation)
+- `darko+minimal` (used by the [demo presentation](https://iamgio.eu/quarkdown/demo/))
 - `paperwhite+latex` (LaTeX look, great for `paged` documents)
 - `beaver+beamer` (Beamer look).
