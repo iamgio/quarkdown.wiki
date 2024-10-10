@@ -29,6 +29,9 @@
 - [Text content from file](file-data#file-text-content)
 - [Table from CSV data](file-data#table-from-csv)
 
+### Scripting and control flow
+- [Conditional statements](conditionals)
+
 ### Value types
 - String
 - Number
