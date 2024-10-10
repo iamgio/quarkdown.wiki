@@ -4,38 +4,39 @@ However, Quarkdown also provides a more powerful **`.code`** block function, so 
 
 ## `.code` vs. standard code block
 
-- **Content processing**
-  - Standard code blocks don't allow any processing of their content, which is rendered as-is;
-  - `.code`'s body parameter accepts any Quarkdown string, making it possible to **evaluate functions** before displaying their output as code.  
-    This can be extremely useful when using `.code` in combination with `.read` to load a code snippet from file:
-    ```
-    .code
-      .read {Point.java}
-    ```
+### Content processing
+- Standard code blocks don't allow any processing of their content, which is rendered as-is;
+- `.code`'s body parameter accepts any Quarkdown string, making it possible to **evaluate functions** before displaying their output as code.  
+  This can be extremely useful when using `.code` in combination with `.read` to load a code snippet from file:
+  ```
+  .code
+    .read {Point.java}
+  ```
 
-- **Language specification**
-  - Standard fenced code blocks define their language right after the starter delimiter (e.g. ` ```markdown `);
-  - `.code` elements define their language through the optional `lang` argument (e.g. `.code {markdown}` or `.code lang:{markdown}`)
+### Language specification
+- Standard fenced code blocks define their language right after the starter delimiter (e.g. ` ```markdown `);
+- `.code` elements define their language through the optional `lang` argument (e.g. `.code {markdown}` or `.code lang:{markdown}`)
 
-- **Line numbers**
-  - Standard code blocks always show line numbers by default;
-  - `.code` allows toggling line numbers via the optional `linenumbers` [`Boolean`](boolean) argument, which defaults to `true`.
+### Line numbers
+- Standard code blocks always show line numbers by default;
+- `.code` allows toggling line numbers via the optional `linenumbers` [`Boolean`](boolean) argument, which defaults to `true`.
 
-- **Focused lines**
-  - `.code` allows focusing a [`Range`](range) of lines (beginning from `1`):
-    ```java
-    .code {java} focus:{8..10}
-        public final class Wrapper<T> {
-            private final T value;
+### Focused lines
+`.code` allows focusing a [`Range`](range) of lines (beginning from `1`):
 
-            public Wrapper(T value) {
-                this.value = value;
-            }
+```java
+.code {java} focus:{8..10}
+   public final class Wrapper<T> {
+       private final T value;
 
-            public final T getValue() {
-                return this.value;
-            }
-        }
-    ```
+       public Wrapper(T value) {
+          this.value = value;
+       }
 
-    <img width="900" alt="Focused code" src="https://github.com/user-attachments/assets/c9a3a22a-302f-4217-bda9-c38c95caeb65">
+       public final T getValue() {
+           return this.value;
+       }
+   }
+```
+
+<img width="900" alt="Focused code" src="https://github.com/user-attachments/assets/c9a3a22a-302f-4217-bda9-c38c95caeb65">
