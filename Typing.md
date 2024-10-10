@@ -12,6 +12,8 @@ This invoke-time adaptation reduces constraints, allowing the same value to be h
 > Output:  
 > My value is TRUE
 
+## Example: *source + result*
+
 The following example is a simplified version of a function defined in the [demo presentation](https://github.com/iamgio/quarkdown/blob/main/demo/demo.qmd), which shows a Quarkdown code snippet and its visual result right below it:
 
 ```html
