@@ -21,6 +21,3 @@ Some suggested combinations are:
 - `darko+minimal` (used by the demo presentation)
 - `paperwhite+latex` (LaTeX look, great for `paged` documents)
 - `beaver+beamer` (Beamer look).
-
-> [Theme contributions](core/src/main/resources/render/theme) are welcome!  
-> Please make sure they work well with all the three document types before submitting.
