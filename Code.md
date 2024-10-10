@@ -25,7 +25,8 @@ However, Quarkdown also provides a more powerful **`.code`** block function, so 
 > Line numbers are currently unsupported in `paged` documents. A fix will be available soon.
 
 ### Focused lines
-`.code` allows focusing a [`Range`](range) of lines (beginning from `1`):
+`.code` allows focusing a [`Range`](range) of lines (beginning from `1`).  
+Line numbers are required to be enabled in order for this to work, due to the internal implementation.
 
 ```java
 .code {java} focus:{8..10}
