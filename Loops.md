@@ -1,7 +1,7 @@
 # For-each
 
 The main type of loop is provided by the **`.foreach`** function, which accepts:
-1. An [`Iterable`](iterable) value ([`Range`](range)s are iterable as well);
+1. An [`Iterable`](iterable) value ([`Range`](range) is iterable as well);
 2. A 1-parameter lambda block, where the argument is the current item being iterated.
 
 ```
@@ -36,4 +36,18 @@ The type of iterated elements is preserved (see *[Typing](typing)* for more):
     .multiply {.n} by:{.n}
 ```
 > <img width="600" alt="Result 2" src="https://github.com/user-attachments/assets/0f8fd1b2-2fe0-491e-95bf-7f30032319e1">
+
+# Repeat
+
+The **`.repeat {times}`** function is a shorthand for `.foreach {1..times}`.
+
+```
+.repeat {3}
+  .1
+```
+> 1
+>
+> 2
+>
+> 3
 
