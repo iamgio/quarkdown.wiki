@@ -42,6 +42,7 @@
 - Iterable
 - [Range](range)
 - Lambda
+- Node (Markdown content)
 - [Size(s)](sizes)
 - [Color](color)
 - [Dynamic](typing)
