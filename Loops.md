@@ -27,6 +27,23 @@ Thus, the function can be used as an expression:
 ```
 > <img width="600" alt="Result 1" src="https://github.com/user-attachments/assets/456e6e61-ec42-498a-86de-7130eae25244">
 
+&nbsp;
+
+Any iterable value is accepted. Here we use a Markdown list:
+
+```
+.var {letters}
+  - A
+  - B
+  - C
+
+.foreach {.letters}
+  ### .1
+```
+> <img width="600" alt="Result 2" src="https://github.com/user-attachments/assets/793cd176-22cd-4d84-acde-1ed41797ea8a">
+
+&nbsp;
+
 The type of iterated elements is preserved (see *[Typing](typing)* for more):
 
 ```
@@ -35,7 +52,9 @@ The type of iterated elements is preserved (see *[Typing](typing)* for more):
     n:
     .multiply {.n} by:{.n}
 ```
-> <img width="600" alt="Result 2" src="https://github.com/user-attachments/assets/0f8fd1b2-2fe0-491e-95bf-7f30032319e1">
+> <img width="600" alt="Result 3" src="https://github.com/user-attachments/assets/0f8fd1b2-2fe0-491e-95bf-7f30032319e1">
+
+&nbsp;
 
 # Repeat
 
