@@ -41,7 +41,7 @@
 - [Boolean](boolean)
 - Iterable
 - [Range](range)
-- Lambda
+- [Lambda](lambda)
 - Markdown content
 - [Size(s)](sizes)
 - [Color](color)
