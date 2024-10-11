@@ -33,7 +33,7 @@
 - [Conditional statements](conditional-statements)
 - [Loops](loops)
 - [Variables](variables)
-- Let
+- [Let](let)
 
 ### Value types
 - String
