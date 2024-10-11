@@ -28,10 +28,12 @@ A variable can be redefined:
 >
 > 6
 
+&nbsp;
+
 As mentioned in [Syntax of a function call](syntax-of-a-function-call):
 > A body argument always refers to the last parameter of the signature [...]
 
-This also applies to `.var`: the value can be either inline or block:
+This allows the variable's value to be either inline or block:
 
 ```
 .var {myrow}
