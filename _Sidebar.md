@@ -41,7 +41,7 @@
 - String
 - Number
 - [Boolean](boolean)
-- Iterable
+- [Iterable](iterable)
 - [Range](range)
 - [Lambda](lambda)
 - Markdown content
