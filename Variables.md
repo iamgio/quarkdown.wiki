@@ -4,7 +4,7 @@
 .var {name} {Quarkdown}
 ```
 
-The variable can be accessed as a function:
+The variable can be accessed as a parameter-less function:
 
 ```
 Hello, **.name**!
