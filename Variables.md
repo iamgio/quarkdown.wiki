@@ -1,4 +1,4 @@
-The **`.var {name} {value}`** defines a variable. `value` is a [dynamic value](typing), meaning it may be of any type.
+**`.var {name} {value}`** defines a variable. `value` is a [dynamic value](typing), meaning it may be of any type.
 
 ```
 .var {name} {Quarkdown}
