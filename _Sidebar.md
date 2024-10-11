@@ -32,6 +32,8 @@
 ### Scripting & control flow
 - [Conditional statements](conditional-statements)
 - [Loops](loops)
+- [Variables](variables)
+- Let
 
 ### Value types
 - String
