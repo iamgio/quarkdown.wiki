@@ -24,7 +24,7 @@ Note that there are no return statements: every reached statement is part of the
 .myfunc <!-- B -->
 ```
 
-The body parameter is a lambda and thus follows the lambda syntax, with each parameter of the function appearing as a parameter of the lambda. Each argument can be accessed within the function body as a variable (which, in Quarkdown, is basically a function with no parameters).
+The body parameter is a [lambda](lambda): each parameter of the function is as a parameter of the lambda block. Each argument can be accessed within the function body as a variable (which, in Quarkdown, is basically a function with no parameters).
 
 ```html
 .function {greet}
@@ -48,7 +48,15 @@ Any Markdown content can be returned:
   **Hello, .to** from .from!
 ```
 
-Quarkdown is weakly typed, thus the following example is legal:
+Quarkdown is [weakly typed](typing) and any kind of value can be returned:
+
+```
+.function {area}
+  width height:
+  .multiply {width} by:{height}
+
+The area of the rectangle is **.area {4} {2}**.
+```
 
 ```html
 .function {isadult}
