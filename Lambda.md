@@ -1,4 +1,4 @@
-A **lambda** is a block of code that maps a variable amount of parameters into a single output value of any type.
+A **lambda** is a block of code that maps a variable amount of parameters into a single output value of any type (see the *Value types* section of this wiki).
 
 Its syntax is:
 
