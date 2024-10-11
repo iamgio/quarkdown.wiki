@@ -16,6 +16,7 @@
 ### Layout
 - [Stacks](stacks) (row, column, grid)
 - [Container](container)
+- [Collapsible](collapsible)
 - [Whitespace](whitespace)
 
 ### Scripting & control flow
