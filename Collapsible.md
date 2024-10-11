@@ -2,7 +2,7 @@ The **`.collapse`** function creates an interactive collapsible block, whose sta
 
 It requires a title (always displayed) and content (displayed when expanded).
 
-```
+```markdown
 .collapse {A _collapsible_ block. **Click me!**}
   Hidden content...  
   **Surprise!**
@@ -20,7 +20,7 @@ It requires a title (always displayed) and content (displayed when expanded).
 
 The initial status of a block can be changed via the optional `open` [`Boolean`](boolean) argument, which defaults to `false` (collapsed).
 
-```
+```markdown
 .collapse {A _collapsible_ block. **Click me!**} open:{yes}
   ...
 ```
