@@ -4,7 +4,7 @@ The main type of loop is provided by the **`.foreach`** function, which accepts:
 1. An [`Iterable`](iterable) value ([`Range`](range) is iterable as well);
 2. A 1-parameter lambda block, where the argument is the current item being iterated.
 
-```
+```markdown
 .foreach {2..4}
   n:
   The number is: **.n**
@@ -31,7 +31,7 @@ Thus, the function can be used as an expression:
 
 Any iterable value is accepted. Here we use a Markdown list:
 
-```
+```markdown
 .var {letters}
   - A
   - B
@@ -46,7 +46,7 @@ Any iterable value is accepted. Here we use a Markdown list:
 
 The type of iterated elements is preserved (see *[Typing](typing)* for more):
 
-```
+```markdown
 .row alignment:{spacearound}
   .foreach {1..5}
     n:
