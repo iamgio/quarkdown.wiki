@@ -22,6 +22,10 @@ The header can be omitted:
 The second parameter is .2
 ```
 
+Lambdas are the only construct able to fork and create new **scopes**. 
+- Nested scopes inherit properties from their parent, such as defined variables and functions;
+- Properties defined inside of a nested scope cannot be accessed by their parent, meaning variables defined within a lambda block do not exist outside of the lambda itself.
+
 ---
 
 ### Example: [`.foreach`](loops)
