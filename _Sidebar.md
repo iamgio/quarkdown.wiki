@@ -18,6 +18,13 @@
 - [Container](container)
 - [Whitespace](whitespace)
 
+### Scripting & control flow
+- [Math](math)
+- [Conditional statements](conditional-statements)
+- [Loops](loops)
+- [Variables](variables)
+- [Let](let)
+
 ### Utilities
 - [Advanced code block](code)
 
@@ -28,13 +35,6 @@
 ### I/O
 - [Text content from file](file-data#file-text-content)
 - [Table from CSV data](file-data#table-from-csv)
-
-### Scripting & control flow
-- [Math](math)
-- [Conditional statements](conditional-statements)
-- [Loops](loops)
-- [Variables](variables)
-- [Let](let)
 
 ### Value types
 - String
