@@ -40,11 +40,11 @@
 ### Value types
 - String
 - Number
+- Markdown content
 - [Boolean](boolean)
 - [Iterable](iterable)
 - [Range](range)
 - [Lambda](lambda)
-- Markdown content
 - [Size(s)](sizes)
 - [Color](color)
 - [Dynamic](typing)
