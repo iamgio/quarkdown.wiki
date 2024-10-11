@@ -6,7 +6,7 @@ An ordered or unordered Markdown list is automatically converted to an ordered i
 
 > [!NOTE]
 > This feature is currently limited:
-> - The text content of each item is used as a [dynamic value](typing);
+> - The text content of each item is used as a [dynamic value](typing), allowing it to be adapted to any other type as invocation time;
 > - Nested lists are not supported.
 
 ```markdown
