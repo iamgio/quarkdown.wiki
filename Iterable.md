@@ -1,5 +1,4 @@
-Iterable values are ordered lists or unordered set that can be iterated through a [loop](loops).  
-Loop functions also return new iterable values by mapping the input collection through operations requested by the user.
+Iterable values are ordered lists or unordered set that can be iterated through a [loop](loops).
 
 # Markdown list
 
