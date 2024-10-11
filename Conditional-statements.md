@@ -1,6 +1,6 @@
 The **`.if`** function begins a conditional statement.
-- Its first parameter is the condition ([`Boolean`](boolean)) to satisfy;
-- The second parameter is a parameter-less lambda, invoked only if the condition is satisfied.
+1. Its first parameter is the condition ([`Boolean`](boolean)) to satisfy;
+2. The second parameter is a parameter-less [lambda](lambda), invoked only if the condition is satisfied.
 
 ```
 .if {yes}
