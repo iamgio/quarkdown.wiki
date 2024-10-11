@@ -30,6 +30,7 @@
 - [Table from CSV data](file-data#table-from-csv)
 
 ### Scripting & control flow
+- [Math](math)
 - [Conditional statements](conditional-statements)
 - [Loops](loops)
 - [Variables](variables)
