@@ -1,3 +1,11 @@
+# Markdown enhancements
+- [Page break](page-break)
+- [Alerts (quote types)](quote-types)
+- [Quotation source](quotation-source)
+- [Image size](image-size)
+- [Labeled figure](labeled-figure)
+- [Text symbols (text replacement)](text-symbols)
+
 # Functions
 - [Syntax of a function call](syntax-of-a-function-call)
 - [Declaring functions](declaring-functions)
@@ -48,14 +56,6 @@
 - [Size(s)](sizes)
 - [Color](color)
 - [Dynamic](typing)
-
-# Markdown enhancements
-- [Page break](page-break)
-- [Alerts (quote types)](quote-types)
-- [Quotation source](quotation-source)
-- [Image size](image-size)
-- [Labeled figure](labeled-figure)
-- [Text symbols (text replacement)](text-symbols)
 
 # Extra features
 - [Media storage](media-storage)
