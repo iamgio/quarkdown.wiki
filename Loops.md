@@ -39,8 +39,11 @@ Any iterable value is accepted. Here we use a Markdown list:
 
 .foreach {.letters}
   ### .1
+
+  The letter is **.1**.
 ```
-> <img width="600" alt="Result 2" src="https://github.com/user-attachments/assets/793cd176-22cd-4d84-acde-1ed41797ea8a">
+> <img width="600" alt="Result 2" src="https://github.com/user-attachments/assets/cd176eba-1d45-4d7a-aec9-4ec58714dd84">
+
 
 &nbsp;
 
