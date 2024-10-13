@@ -34,7 +34,7 @@ By default only level-1 headings (one `#` symbol) do, but this can be customized
 This function takes a `maxdepth` integer argument which indicates the maximum level a heading should be in order to trigger a page break. Heading levels range from 1 to 6.
 
 ```html
-.autopagebreak depth:{3}
+.autopagebreak maxdepth:{3}
 
 # A    <!-- Break -->
 
