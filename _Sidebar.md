@@ -50,6 +50,7 @@
 - [Dynamic](typing)
 
 # Markdown enhancements
+- [TeX formulas](tex-formulas)
 - [Page break](page-break)
 - [Alerts (quote types)](quote-types)
 - [Quotation source](quotation-source)
