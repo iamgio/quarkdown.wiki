@@ -50,8 +50,8 @@
 - [Dynamic](typing)
 
 # Markdown enhancements
-- [TeX formulas](tex-formulas)
 - [Page break](page-break)
+- [TeX formulas](tex-formulas)
 - [Alerts (quote types)](quote-types)
 - [Quotation source](quotation-source)
 - [Image size](image-size)
