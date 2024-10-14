@@ -22,7 +22,7 @@ The strategy used for open ranges is defined as follows:
 - If the range is open on both ends (`..`) the whole file is read.
 
 > [!TIP]
-> `.read` is particularly useful when used in combination with [`.code`](advanced-code-block) in order to load code snippets from external files:
+> `.read` is particularly useful when used in combination with [`.code`](code) in order to load code snippets from external files:
 >
 > ```
 > .code {java}
