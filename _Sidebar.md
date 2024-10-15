@@ -37,6 +37,7 @@
 ### I/O
 - [Text content from file](file-data#file-text-content)
 - [Table from CSV data](file-data#table-from-csv)
+- [Logging](logging)
 
 ### Value types
 - String
