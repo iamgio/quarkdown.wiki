@@ -13,3 +13,8 @@ If the document's locale is set via [`.doclang`](document-metadata) and the loca
 <img width="650" alt="image" src="https://github.com/user-attachments/assets/3bf4af68-574d-4b06-bd4c-d6e4480d60f9">
 
 > Localized prefix in `latex` layout theme
+
+&nbsp;
+
+> [!TIP]
+> Quotes and [boxes](boxes) are different ways to achieve typed alerts.
