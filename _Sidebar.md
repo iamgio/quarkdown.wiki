@@ -15,6 +15,7 @@
 
 ### Layout
 - [Stacks](stacks) (row, column, grid)
+- [Align](align)
 - [Container](container)
 - [Box](box)
 - [Collapsible](collapsible)
