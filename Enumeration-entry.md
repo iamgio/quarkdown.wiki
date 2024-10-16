@@ -5,7 +5,7 @@ This value type is common among function parameters in the stdlib. From the user
 Name matching follows the following rules:
 - **Case-insensitive**  
   > `normal` is the same as `NORMAL`
-- **Spacing**: words in native entries are separated by an `_` (underscore), which can be (and should be) omitted.  
+- **Spacing**: words in native entries are separated by an `_` (underscore), which can be - and should be - omitted.  
   > `spacebetween` is the same as `space_between`
 
 &nbsp;
