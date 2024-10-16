@@ -6,14 +6,14 @@ Combining them can create a document that truly stands out.
 A theme can be set via the **`.theme {colortheme} layout:{layouttheme}`** function.
 
 ### Color themes
+- `paperwhite` (default)
 - `darko`
-- `paperwhite`
 - `beaver`
 - `plain`
 
 ### Layout themes
+- `latex` (default)
 - `minimal`
-- `latex`
 - `beamer`
 - `plain`
 
