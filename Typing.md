@@ -34,7 +34,7 @@ The following example is a simplified version of a function defined in the [demo
 ```
 
 > Invoking:
-> ```
+> ```markdown
 > .sourceresult
 >   ## Quarkdown
 >   Quarkdown was born in **.sum {2000} {24}**!
