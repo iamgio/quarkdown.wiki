@@ -1,4 +1,4 @@
-An enumeration entry is an input value that matches the name of an element from an enumeration. Enumerations aren't supported in the Quarkdown language, so by *enumeration* we refer to a native JVM `enum`.
+An **enumeration entry** is an input value that matches the name of an element from an enumeration. Enumerations aren't supported in the Quarkdown language, so by *enumeration* we refer to a native JVM `enum`.
 
 This value type is common among function parameters in the stdlib. From the user side, they are just strings. The main difference happens at invocation time, where an error is thrown if the value does not match any of the available entries.
 
