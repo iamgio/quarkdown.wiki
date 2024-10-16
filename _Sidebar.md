@@ -46,7 +46,7 @@
 ### Value types
 - String
 - Number
-- Markdown content
+- [Markdown content](markdown-content)
 - [Boolean](boolean)
 - [Enumeration entry](enumeration-entry)
 - [Iterable](iterable)
