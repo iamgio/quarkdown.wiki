@@ -26,6 +26,8 @@
 - [Loops](loops)
 - [Variables](variables)
 - [Let](let)
+- Generators
+  - [Table](table-generator)
 
 ### Utilities
 - [Advanced code block](code)
