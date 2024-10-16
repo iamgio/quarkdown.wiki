@@ -46,6 +46,7 @@
 - String
 - Number
 - Markdown content
+- Enumeration entry
 - [Boolean](boolean)
 - [Iterable](iterable)
 - [Range](range)
