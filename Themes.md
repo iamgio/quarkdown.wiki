@@ -1,4 +1,4 @@
-A theme defines the look and feel of your Quarkdown document.
+A theme defines the look and feel of your Quarkdown document. More themes are to come in the future.
 
 Themes are split in two groups: *color* themes, which define the color scheme of a document, and *layout* themes, which set the general structural rules of the layout.    
 Combining them can create a document that truly stands out.
