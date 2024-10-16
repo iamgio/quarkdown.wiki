@@ -40,6 +40,14 @@ Block syntax has no effect where inline content is required. In the following ex
   ...
 ```
 
+Inline function calls are accepted:
+
+```markdown
+.box {3 + 2 is .sum {3} {2}}
+  ...
+```
+> See more: [`.sum`](math)
+
 In general, everything that can be put inside a paragraph can go into an inline argument as well.
 
 ```markdown
