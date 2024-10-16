@@ -30,6 +30,7 @@
   - [Table](table-generator)
 
 ### Utilities
+- [Advanced text formatting](text)
 - [Advanced code block](code)
 
 ### Slides
