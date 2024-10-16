@@ -46,8 +46,8 @@
 - String
 - Number
 - Markdown content
-- Enumeration entry
 - [Boolean](boolean)
+- [Enumeration entry](enumeration-entry)
 - [Iterable](iterable)
 - [Range](range)
 - [Lambda](lambda)
