@@ -15,7 +15,7 @@ The function accepts an optional `position` and a body argument `content`:
 | Parameter | Description | Accepts |
 |-----------|-------------|---------|
 | `position` | Page area to target. | `topleftcorner`, `topleft`, `topcenter` (default), `topright`, `toprightcorner`, `righttop`, `rightmiddle`, `rightbottom`, `bottomrightcorner`, `bottomright`, `bottomcenter`, `bottomleft`, `bottomleftcorner`, `leftbottom`, `leftmiddle`, `lefttop` |
-| `content` | Element to display. | Block content. |
+| `content` | Element to display. | [Block content](markdown-content#block-content) |
 
 ```
 .pagemargin {topright}
