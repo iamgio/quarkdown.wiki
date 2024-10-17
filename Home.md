@@ -13,4 +13,4 @@
 Currently work-in-progress, here you'll find how-to guides and behind-the-scenes information about Quarkdown.  
 If what you're looking for isn't yet covered by this wiki, please check [#4](https://github.com/iamgio/quarkdown/issues/4#issuecomment-2381025807).
 
-Since the Quarkdown flavor is an extension of CommonMark/GFM, guides here won't cover basic Markdown syntax. Please refer to other resources, such as [markdownguide](https://www.markdownguide.org/basic-syntax), to know more about Markdown.
+Since the Quarkdown flavor is an extension of CommonMark/GFM, guides here won't cover standard Markdown syntax. Please refer to other resources, such as [markdownguide](https://www.markdownguide.org/basic-syntax), to know more about Markdown.
