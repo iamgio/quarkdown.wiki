@@ -1,6 +1,6 @@
 The **`.collapse`** function creates an interactive collapsible block, whose status can be toggled by clicking.
 
-It requires a title (always displayed) and content (displayed when expanded).
+It requires an [inline](markdown-content#inline-content) title (always displayed) and [block](markdown-content#block-content) content (displayed when expanded).
 
 ```markdown
 .collapse {A _collapsible_ block. **Click me!**}
