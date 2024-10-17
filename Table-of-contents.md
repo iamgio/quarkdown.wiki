@@ -9,7 +9,7 @@ A ToC can be displayed through the **`.tableofcontents`** function, with the fol
 |-----------|-------------|---------|---------|
 | `title` | Title that precedes the ToC.<br />If unset, it's automatically localized. | Inline content | Automatically localized if [`.doclang`](document-metadata)'s locale is supported. (e.g. `Table of Contents` for English) |
 | `maxdepth` | Maximum level of headings to display.<br />e.g. `maxdepth = 2` collects `# This` and `## This`, but not `### This`. | `Integer` | `3` |
-| `focus` | If set, adds focus to the item with the same text as this argument.<br/>Inline style (strong, emphasis, etc.) is ignored when comparing the text content. | Inline content | (none) |
+| `focus` | If set, adds focus to the item with the same text as this argument.<br/>Inline style (strong, emphasis, etc.) is ignored when comparing the text content. | [Inline content](markdown-content#inline-content) | (none) |
 
 ```
 .tableofcontents maxdepth:{2}
