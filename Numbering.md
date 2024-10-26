@@ -8,7 +8,7 @@ The **`.numbering {format}`** function sets the global numbering format of the d
 - `I` for uppercase roman numerals (`I, II, III, ...`)
 - Any other character is a fixed symbol
 
-For example, given the format `1.A.a`:
+For example, given the format `1.A.a`, the following headings are assigned these labels:
 ```markdown
 # Title    <!--   1   -->
 ## Title   <!--  1.A  -->
