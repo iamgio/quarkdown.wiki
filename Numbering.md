@@ -18,3 +18,7 @@ For example, given the format `1.A.a`, the following headings are assigned these
 # Title    <!--   2   -->
 ## Title   <!--  2.A  -->
 ```
+
+The default numbering format, if unspecified, is:
+- `1.1` for `paged` documents (can be disabled via `.numbering {none}`)
+- None for other documents
