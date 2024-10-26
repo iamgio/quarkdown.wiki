@@ -19,6 +19,10 @@ For example, given the format `1.A.a`, the following headings are assigned these
 ## Title   <!--  2.A  -->
 ```
 
+<img width="550" alt="image" src="https://github.com/user-attachments/assets/1ff0ee09-0e0d-4312-8d59-cfa12ecc567f">
+
+&nbsp;
+
 The default numbering format, if unspecified, is:
 - `1.1` for `paged` documents (can be disabled via `.numbering {none}`)
 - None for other documents
