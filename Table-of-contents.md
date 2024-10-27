@@ -39,7 +39,15 @@ A ToC can be displayed through the **`.tableofcontents`** function, with the fol
 ...
 ```
 
-<img width="556" alt="ToC" src="https://github.com/user-attachments/assets/1d8c920b-bd57-4f51-a367-a437385ec1c9">
+<img width="550" alt="Table of contents" src="https://github.com/user-attachments/assets/87e7b145-0aa1-482e-a66d-3038e7c052ce">
+
+&nbsp;
+
+[Layout themes](theme) greatly influence the look of table of contents:
+
+<img width="550" alt="Table of contents with minimal theme" src="https://github.com/user-attachments/assets/b595ebd0-fafa-4278-b34b-d5da418070ba">
+
+> `minimal` theme
 
 # Custom numbering
 
@@ -49,7 +57,7 @@ A custom numbering format can be set via `.numbering`. See [Numbering](numbering
 
 If `focus:{A.B}` is added to the previous example:
 
-<img width="556" alt="ToC with focus" src="https://github.com/user-attachments/assets/2b705657-b1d2-48b5-8535-6d2539373c0f">
+<img width="550" alt="Table of contents with focus" src="https://github.com/user-attachments/assets/70bb4947-e7a5-4a6b-9466-d5b53d92ce37">
 
 
 Focusing may be particularly useful in slides with mini-ToCs at the beginning of each new chapter.  
