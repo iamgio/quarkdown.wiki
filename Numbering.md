@@ -1,4 +1,8 @@
-The **`.numbering {format}`** function sets the global numbering format of the document, attaching a counter to headings and [table of contents](table-of-contents) entries (+ figures and tables coming soon).
+The **`.numbering {format}`** function sets the global numbering format of the document. When a numbering format is set, counters are displayed next to:
+- Headings
+- [Table of contents](table-of-contents) entries
+- Figures (coming soon)
+- Tables (coming soon)
 
 `format` accepts a string where each character represents either a counter or a fixed symbol:
 - `1` for decimal (`1, 2, 3, ...`)
