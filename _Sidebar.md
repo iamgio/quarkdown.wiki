@@ -11,6 +11,7 @@
 - [Page format](page-format)
 - [Page margin content](page-margin-content)
 - [Page counter](page-counter)
+- [Numbering](numbering)
 - [Table of contents](table-of-contents)
 
 ### Layout
