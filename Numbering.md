@@ -23,7 +23,10 @@ For example, given the format `1.A.a`, the following headings are assigned these
 ## Title   <!--  2.A  -->
 ```
 
-<img width="550" alt="image" src="https://github.com/user-attachments/assets/1ff0ee09-0e0d-4312-8d59-cfa12ecc567f">
+<img width="550" alt="Latex theme numbering" src="https://github.com/user-attachments/assets/ef964554-5f43-4612-90c4-fd4c10f1a655">  
+
+<img width="550" alt="Latex theme table of contents" src="https://github.com/user-attachments/assets/1ca513b1-ab48-4d8e-b1f5-46f38e88f75d">
+
 
 &nbsp;
 
@@ -34,5 +37,8 @@ The default numbering format, if unspecified, is:
 Layout themes affect the way numbers are displayed:
 
 <img width="550" alt="image" src="https://github.com/user-attachments/assets/cc5f84b3-ae0f-4c43-9279-296aed241fbb">
+
+<img width="550" alt="image" src="https://github.com/user-attachments/assets/86edb07c-0c1f-4258-b827-7e9d6321d200">
+
 
 > `minimal` theme
