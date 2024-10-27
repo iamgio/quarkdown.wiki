@@ -27,4 +27,8 @@ The default numbering format, if unspecified, is:
 - `1.1` for `paged` documents (can be disabled via `.numbering {none}`)
 - None for other documents
 
-todo examples, themes
+Layout themes affect the way numbers are displayed:
+
+<img width="550" alt="image" src="https://github.com/user-attachments/assets/cc5f84b3-ae0f-4c43-9279-296aed241fbb">
+
+> `minimal` theme
