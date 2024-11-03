@@ -1,10 +1,9 @@
-The **`.numbering {format}`** function sets the global numbering format of the document. When a numbering format is set, counters are displayed next to:
-- Headings
-- [Table of contents](table-of-contents) entries
-- Figures (coming soon)
-- Tables (coming soon)
+The **`.numbering {headings} {figures} {tables}`** function sets the global numbering format of the document. When a numbering format is set, counters are displayed next to, respectively:
+- Headings and [table of contents](table-of-contents) entries
+- [Figures](figure)
+- Tables
 
-`format` accepts a string where each character represents either a counter or a fixed symbol:
+Each format parameter accepts either `none` or a string where each character represents either a counter or a fixed symbol:
 - `1` for decimal (`1, 2, 3, ...`)
 - `a` for lowercase latin alphabet (`a, b, c, ...`)
 - `A` for uppercase latin alphabet (`A, B, C, ...`)
@@ -31,8 +30,13 @@ For example, given the format `1.A.a`, the following headings are assigned these
 &nbsp;
 
 The default numbering format, if unspecified, is:
-- `1.1` for `paged` documents (can be disabled via `.numbering {none}`)
+- For `paged` documents (can be disabled via `.numbering {none}`):
+  - `1.1.1` for headings;
+  - `1.1` for figures and tables.
+
 - None for other documents
+
+&nbsp;
 
 [Layout themes](theme) affect the way numbers are displayed:
 
