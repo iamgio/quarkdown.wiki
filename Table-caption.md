@@ -29,4 +29,4 @@ The caption must be situated immediately next to the table, on a new line. The f
 
 &nbsp;
 
-Tables can be numbered: see [Numbering](numbering) for more information.
+Tables can be **numbered**: see [Numbering](numbering) for more information.
