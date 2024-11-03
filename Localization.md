@@ -46,7 +46,7 @@ The locale names follow the same rules as the ones from `.doclang`, hence they c
     - theorem: Teorema
 ```
 
-### Localizing
+## Localizing
 
 As soon as `.doclang` is set, the localized string can be accessed via `.localize {table:key}`, in this case `.localize {mylib:theorem}`.
 
