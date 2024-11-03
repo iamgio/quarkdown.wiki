@@ -101,6 +101,12 @@ Tables are numbered only if they feature a **caption**, which may also be empty.
 
 &nbsp;
 
+# Localization
+
+The localized kind of element (`Figure` and `Table` for the English locale) appear in captions if [`.doclang`](document-metadata) is set and the locale is supported.
+
+&nbsp;
+
 # Themes
 
 [Layout themes](theme) affect the way numbers are displayed:
