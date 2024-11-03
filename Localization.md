@@ -1,4 +1,18 @@
-Quarkdown supports **string localization** out of the box. This feature might be widely useful to library makers.
+Quarkdown supports **string localization** out of the box.
+
+The first step is setting the document language via [**`.doclang {locale}`**](document-metadata) and it's suggested to call it among the other document metadata (such as `.docname`, `.docauthor`, etc.).  
+
+`locale` can be represented as either a case-insensitive English full name (e.g. `English`, `Italian`, `French (Canada)`) or a IETF BCP 47 language tag (e.g. `en`, `it`, `fr-CA`).
+
+# Built-in localization
+
+The stdlib exposes a [look-up localization table](https://github.com/iamgio/quarkdown/blob/main/stdlib/src/main/resources/lib/localization.qmd) that allows localizing many built-in aspects of Quarkdown, such as [quote types](quote-types), [numbering](numbering) captions, and [table of contents](title).
+
+The currently supported locales are English and Italian, with more coming soon (contributions are welcome).
+
+# Creating your own localization
+
+This feature might be widely useful to library makers.
 
 Imagine a function `.theorem` that displays the paragraph name **`Theorem. `**, LaTeX style:
 
@@ -22,7 +36,7 @@ The `.localization {name}` function defines a new **localization table** associa
 Its body parameter accepts a particular Markdown unordered list that, in Quarkdown, is called a *dictionary*.
 
 This localization dictionary exposes key-value pairs for each locale that you intend to support.  
-A locale can be represented as either a case-insensitive English full name (e.g. `English`, `Italian`, `French (Canada)`) or a IETF BCP 47 language tag (e.g. `en`, `it`, `fr-CA`).
+The locale names follow the same rules as the ones from `.doclang`, hence they can be full names or tags.
 
 ```
 .localization name:{mylib}
@@ -34,11 +48,7 @@ A locale can be represented as either a case-insensitive English full name (e.g.
 
 ### Localizing
 
-The first step the end user (not the library) should make is set their document language.  
-This can be done via **`.doclang {locale}`** and it's suggested to set it among the other document metadata (such as `.docname`, `.docauthor`, etc.).  
-`locale` follows the same rules as the ones in `.localization`, hence it can be a full name or a tag.
-
-At this point, the localized string can be accessed via `.localize {table:key}`, in this case `.localize {mylib:theorem}`.
+As soon as `.doclang` is set, the localized string can be accessed via `.localize {table:key}`, in this case `.localize {mylib:theorem}`.
 
 The previous function would now look like this:
 
