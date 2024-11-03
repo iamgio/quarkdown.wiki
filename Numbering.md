@@ -11,24 +11,6 @@ Each format parameter accepts either `none` or a string where each character rep
 - `I` for uppercase roman numerals (`I, II, III, ...`)
 - Any other character is a fixed symbol
 
-For example, given the format `1.A.a`, the following headings are assigned these labels:
-```markdown
-# Title    <!--   1   -->
-## Title   <!--  1.A  -->
-### Title  <!-- 1.A.a -->
-### Title  <!-- 1.A.b -->
-## Title   <!--  1.B  -->
-# Title    <!--   2   -->
-## Title   <!--  2.A  -->
-```
-
-<img width="550" alt="Latex theme numbering" src="https://github.com/user-attachments/assets/ef964554-5f43-4612-90c4-fd4c10f1a655">  
-
-<img width="550" alt="Latex theme table of contents" src="https://github.com/user-attachments/assets/1ca513b1-ab48-4d8e-b1f5-46f38e88f75d">
-
-
-&nbsp;
-
 The default numbering format, if unspecified, is:
 - For `paged` documents (can be disabled via `.numbering {none}`):
   - `1.1.1` for headings;
@@ -36,11 +18,94 @@ The default numbering format, if unspecified, is:
 
 - None for other documents
 
+# Headings
+
+```markdown
+.numbering headings:{1.A.a}
+
+# Title    <!--   1   -->
+## Title   <!--  1.A  -->
+### Title  <!-- 1.A.a -->
+### Title  <!-- 1.A.b -->
+#### Title <!-- None  -->
+## Title   <!--  1.B  -->
+# Title    <!--   2   -->
+## Title   <!--  2.A  -->
+```
+
+<img width="550" alt="Latex theme numbering" src="https://github.com/user-attachments/assets/6b070c94-435c-41a7-bc5d-696ebeef3deb">  
+
+<img width="550" alt="Latex theme table of contents" src="https://github.com/user-attachments/assets/1ca513b1-ab48-4d8e-b1f5-46f38e88f75d">
+
 &nbsp;
+
+# Figures
+
+[Figures](figure) are numbered only if they feature a **caption**, which may also be empty.
+
+```markdown
+.numbering headings:{1.A.a} figures:{1.1}
+
+# Title
+
+![Logo](quarkdown-icon.svg "The Quarkdown icon")
+
+## Title
+
+![Logo](quarkdown-icon.svg "")
+
+# Title
+
+![Logo](quarkdown-icon.svg "")
+```
+
+<img width="550" alt="image" src="https://github.com/user-attachments/assets/341b6c44-36dd-4304-8a43-3165436531b8">
+
+# Tables
+
+Tables are numbered only if they feature a **caption**, which may also be empty.
+
+```markdown
+.numbering headings:{1.A.a} tables:{1.1}
+
+# Title
+
+|           | Age | Favorite food |
+|-----------|-----|---------------|
+| **Anne**  | 24  | Hamburger     |
+| **Lucas** | 19  | Pizza         |
+| **Joe**   | 32  | Sushi         |
+"Study results."
+
+## Title
+
+|           | Age | Favorite food |
+|-----------|-----|---------------|
+| **Anne**  | 24  | Hamburger     |
+| **Lucas** | 19  | Pizza         |
+| **Joe**   | 32  | Sushi         |
+""
+
+# Title
+
+|           | Age | Favorite food |
+|-----------|-----|---------------|
+| **Anne**  | 24  | Hamburger     |
+| **Lucas** | 19  | Pizza         |
+| **Joe**   | 32  | Sushi         |
+""
+```
+
+<img width="550" alt="image" src="https://github.com/user-attachments/assets/b793205e-629f-414a-bee1-780daf636d87">
+
+
+&nbsp;
+
+# Themes
 
 [Layout themes](theme) affect the way numbers are displayed:
 
-<img width="550" alt="image" src="https://github.com/user-attachments/assets/cc5f84b3-ae0f-4c43-9279-296aed241fbb">
+<img width="550" alt="image" src="https://github.com/user-attachments/assets/a029b9aa-c2ac-4de4-ab89-8b8fe2221403">
 
 <img width="550" alt="image" src="https://github.com/user-attachments/assets/86edb07c-0c1f-4258-b827-7e9d6321d200">
 
