@@ -10,7 +10,7 @@ The stdlib exposes a [look-up localization table](https://github.com/iamgio/quar
 
 The currently supported locales are English and Italian, with more coming soon (contributions are welcome).
 
-# Creating your own localization
+# Creating your own localized strings
 
 This feature might be widely useful to library makers.
 
