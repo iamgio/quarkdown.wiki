@@ -103,7 +103,7 @@ Tables are numbered only if they feature a **caption**, which may also be empty.
 
 # Localization
 
-The localized kind of element (`Figure` and `Table` for the English locale) appear in captions if [`.doclang`](document-metadata) is set and the locale is supported.
+The localized name of the labeled element (`Figure` and `Table` for the English locale) appear in captions if [`.doclang`](document-metadata) is set and the locale is supported.
 
 &nbsp;
 
