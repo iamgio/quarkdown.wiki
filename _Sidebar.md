@@ -64,6 +64,7 @@
 - [Quotation source](quotation-source)
 - [Figure](figure)
 - [Image size](image-size)
+- [Table caption](table-caption)
 - [Page break](page-break)
 - [Text symbols (text replacement)](text-symbols)
 
