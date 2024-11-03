@@ -59,11 +59,19 @@ The default numbering format, if unspecified, is:
 ![Logo](quarkdown-icon.svg "")
 ```
 
-<img width="550" alt="image" src="https://github.com/user-attachments/assets/341b6c44-36dd-4304-8a43-3165436531b8">
+<img width="550" alt="Figure numbering with format 1.1" src="https://github.com/user-attachments/assets/341b6c44-36dd-4304-8a43-3165436531b8">
+
+&nbsp;
+
+When numbering figures and tables, the amount of symbols in the format dictates the rules which cause the counters to reset.  
+The previous example, run with `figures:{1}`, results in the following:
+
+<img width="550" alt="Figure numbering with format 1" src="https://github.com/user-attachments/assets/a79104ac-0106-46aa-a7a8-f38f8065b997">
+
 
 # Tables
 
-Tables are numbered only if they feature a **caption**, which may also be empty.
+Tables are numbered only if they feature a [**caption**](table-caption), which may also be empty.
 
 ```markdown
 .numbering headings:{1.A.a} tables:{1.1}
@@ -96,7 +104,7 @@ Tables are numbered only if they feature a **caption**, which may also be empty.
 ""
 ```
 
-<img width="550" alt="image" src="https://github.com/user-attachments/assets/b793205e-629f-414a-bee1-780daf636d87">
+<img width="550" alt="Table numbering" src="https://github.com/user-attachments/assets/b793205e-629f-414a-bee1-780daf636d87">
 
 
 &nbsp;
@@ -112,9 +120,9 @@ For instance *Figure* and *Table* for the English locale, *Figura* and *Tabella*
 
 [Layout themes](theme) affect the way numbers are displayed:
 
-<img width="550" alt="image" src="https://github.com/user-attachments/assets/a029b9aa-c2ac-4de4-ab89-8b8fe2221403">
+<img width="550" alt="Minimal headings numbering" src="https://github.com/user-attachments/assets/a029b9aa-c2ac-4de4-ab89-8b8fe2221403">
 
-<img width="550" alt="image" src="https://github.com/user-attachments/assets/86edb07c-0c1f-4258-b827-7e9d6321d200">
+<img width="550" alt="Minimal ToC numbering" src="https://github.com/user-attachments/assets/86edb07c-0c1f-4258-b827-7e9d6321d200">
 
 
 > `minimal` theme
