@@ -33,7 +33,7 @@ The default numbering format, if unspecified, is:
 ## Title   <!--  2.A  -->
 ```
 
-<img width="550" alt="Latex theme numbering" src="https://github.com/user-attachments/assets/6b070c94-435c-41a7-bc5d-696ebeef3deb">  
+<img width="550" alt="Latex theme numbering" src="https://github.com/user-attachments/assets/d6ae1483-43cd-49ea-9934-63c67b8bdd4a">  
 
 <img width="550" alt="Latex theme table of contents" src="https://github.com/user-attachments/assets/1ca513b1-ab48-4d8e-b1f5-46f38e88f75d">
 
