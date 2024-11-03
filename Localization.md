@@ -6,7 +6,7 @@ The first step is setting the document language via [**`.doclang {locale}`**](do
 
 # Built-in localization
 
-The stdlib exposes a [look-up localization table](https://github.com/iamgio/quarkdown/blob/main/stdlib/src/main/resources/lib/localization.qmd) that allows localizing many built-in aspects of Quarkdown, such as [quote types](quote-types), [numbering](numbering) captions, and [table of contents](title).
+The stdlib exposes a [look-up localization table](https://github.com/iamgio/quarkdown/blob/main/stdlib/src/main/resources/lib/localization.qmd) that allows localizing many built-in aspects of Quarkdown, such as [quote types](quote-types), [numbering](numbering) captions, and [table of contents](table-of-contents) title.
 
 The currently supported locales are English and Italian, with more coming soon (contributions are welcome).
 
