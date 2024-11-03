@@ -11,6 +11,7 @@
 - [Page format](page-format)
 - [Page margin content](page-margin-content)
 - [Page counter](page-counter)
+- [Automatic page break](page-break#automatic-break)
 - [Numbering](numbering)
 - [Table of contents](table-of-contents)
 
@@ -58,12 +59,12 @@
 - [Dynamic](typing)
 
 # Markdown enhancements
-- [Page break](page-break)
 - [TeX formulas](tex-formulas)
 - [Alerts (quote types)](quote-types)
 - [Quotation source](quotation-source)
+- [Figure](figure)
 - [Image size](image-size)
-- [Labeled figure](labeled-figure)
+- [Page break](page-break)
 - [Text symbols (text replacement)](text-symbols)
 
 # Extra features
