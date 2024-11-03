@@ -27,3 +27,6 @@ The caption must be situated immediately next to the table, on a new line. The f
 
 <img width="550" alt="Wrong" src="https://github.com/user-attachments/assets/9bfcdbbe-e2bb-4a2d-9a77-9ec0c9cf9fb0">
 
+&nbsp;
+
+Tables can be numbered: see [Numbering](numbering) for more information.
