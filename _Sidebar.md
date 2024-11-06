@@ -9,6 +9,7 @@
 - [Document metadata](document-metadata)
 - [Theme](themes)
 - [Page format](page-format)
+  - [Multi-column layout](multi-column-layout)
 - [Page margin content](page-margin-content)
 - [Page counter](page-counter)
 - [Automatic page break](page-break#automatic-break)
