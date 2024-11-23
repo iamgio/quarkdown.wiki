@@ -62,3 +62,4 @@ Optional parameters:
 | `borderwidth` | Border size. | [`Sizes`](sizes) | Browser's default if `border` is set, none otherwise. |
 | `borderstyle` | Border type. | `normal`, `dashed`, `dotted`, `double` | `normal` if `border` or `borderwidth` is set, none otherwise. | | `padding ` | Whitespace around content. | [`Sizes`](sizes) | (none) |
 | `radius` | Corner/border radius. | [`Sizes`](sizes) | (none) |
+| `alignment` | Content alignment. | `start`, `center`, `end` | Browser's default. |
