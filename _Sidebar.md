@@ -4,6 +4,7 @@
 - [Dynamic typing](typing)
 - [Localization](localization)
 - [Including other Quarkdown files](including-other-quarkdown-files)
+- [Importing external libraries](importing-external-libraries)
 
 ### Setting up
 - [Document metadata](document-metadata)
