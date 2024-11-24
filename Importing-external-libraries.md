@@ -1,4 +1,4 @@
-The **`.include`** function, previously seen in [*Including other Quarkdown files*](including-other-quarkdown-files), not only imports project files, but also external **libraries**.
+The **`.include`** function, previously seen in [*Including other Quarkdown files*](including-other-quarkdown-files), does not only import project files, but also external **libraries**.
 
 When downloading Quarkdown or building it via `distZip`, the `lib/qmd` directory contains utility libraries written in Quarkdown itself.
 
