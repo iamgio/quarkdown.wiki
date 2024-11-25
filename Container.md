@@ -56,6 +56,8 @@ Optional parameters:
 
 | Parameter | Description | Accepts | Default |
 |-----------|-------------|---------|---------|
+| `width` | Box width constraint. | [`Size`](sizes) | No constraint. |
+| `height` | Box height constraint. | [`Size`](sizes) | No constraint. |
 | `foreground` | Text color. | [`Color`](color) | Document's default. |
 | `background` | Background color. | [`Color`](color) | (none) |
 | `border` | Border color. | [`Color`](color) | Browser's default if `borderwidth` is set, none otherwise. |
