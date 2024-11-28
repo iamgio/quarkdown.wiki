@@ -58,6 +58,7 @@ Optional parameters:
 |-----------|-------------|---------|---------|
 | `width` | Box width constraint. | [`Size`](sizes) | No constraint. |
 | `height` | Box height constraint. | [`Size`](sizes) | No constraint. |
+| `fullwidth` | Whether to take up the parent's full width.<br>Overridden by `width`. | [`Boolean`](boolean) | False |
 | `foreground` | Text color. | [`Color`](color) | Document's default. |
 | `background` | Background color. | [`Color`](color) | (none) |
 | `border` | Border color. | [`Color`](color) | Browser's default if `borderwidth` is set, none otherwise. |
