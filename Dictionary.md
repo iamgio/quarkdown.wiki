@@ -18,3 +18,14 @@ If the called function accepts it ([`.localization`](localization#localization-t
   - greeting: Ciao
   - food: Pasta
 ```
+
+Trailing colons that precede nested dictionaries are not mandatory and can be omitted:
+
+```yaml
+- English
+  - greeting: Hello
+  - food: Fish and chips
+- Italian
+  - greeting: Ciao
+  - food: Pasta
+```
