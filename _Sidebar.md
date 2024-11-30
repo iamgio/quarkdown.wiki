@@ -54,6 +54,7 @@
 - [Boolean](boolean)
 - [Enumeration entry](enumeration-entry)
 - [Iterable](iterable)
+- [Dictionary](dictionary)
 - [Range](range)
 - [Lambda](lambda)
 - [Size(s)](sizes)
