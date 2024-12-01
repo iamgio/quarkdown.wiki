@@ -33,7 +33,7 @@ This is great if you're making it for your own English document, but what if you
 ### Localization table
 
 The `.localization {name}` function defines a new **localization table** associated with a unique name.
-Its body parameter accepts a particular Markdown unordered list that, in Quarkdown, is called a *dictionary*.
+Its body parameter accepts a particular Markdown unordered list that, in Quarkdown, is called a [*dictionary*](dictionary).
 
 This localization dictionary exposes key-value pairs for each locale that you intend to support.  
 The locale names follow the same rules as the ones from `.doclang`, hence they can be full names or tags.
