@@ -1,7 +1,19 @@
-The **`.numbering {headings} {figures} {tables}`** function sets the global numbering format of the document. When a numbering format is set, counters are displayed next to, respectively:
+The **`.numbering`** function sets the global numbering format of the document. When a numbering format is set, counters are displayed next to:
 - Headings and [table of contents](table-of-contents) entries
 - [Figures](figure)
 - Tables
+- Custom elements (`.numbered`)
+
+The configuration is represented by a [Dictionary](dictionary):
+
+```yaml
+.numbering
+  - headings: <format>
+  - figures: <format>
+  - tables: <format>
+```
+
+If a key is missing, its numbering is disabled.
 
 Each format parameter accepts either `none` or a string where each character represents either a counter or a fixed symbol:
 - `1` for decimal (`1, 2, 3, ...`)
@@ -12,7 +24,7 @@ Each format parameter accepts either `none` or a string where each character rep
 - Any other character is a fixed symbol
 
 The default numbering format, if unspecified, is:
-- For `paged` documents (can be disabled via `.numbering {none}`):
+- For `paged` documents (can be disabled via `.nonumbering`):
   - `1.1.1` for headings;
   - `1.1` for figures and tables.
 
@@ -21,7 +33,8 @@ The default numbering format, if unspecified, is:
 # Headings
 
 ```markdown
-.numbering headings:{1.A.a}
+.numbering
+  - headings: 1.A.a
 
 # Title    <!--   1   -->
 ## Title   <!--  1.A  -->
@@ -44,7 +57,9 @@ The default numbering format, if unspecified, is:
 [Figures](figure) are numbered only if they feature a **caption**, which may also be empty.
 
 ```markdown
-.numbering headings:{1.A.a} figures:{1.1}
+.numbering
+  - headings: 1.A.a
+  - figures: 1.1
 
 # Title
 
@@ -74,7 +89,9 @@ The previous example, run with `figures:{1}`, results in the following:
 Tables are numbered only if they feature a [**caption**](table-caption), which may also be empty.
 
 ```markdown
-.numbering headings:{1.A.a} tables:{1.1}
+.numbering
+  - headings: 1.A.a
+  - tables: 1.1
 
 # Title
 
@@ -108,6 +125,10 @@ Tables are numbered only if they feature a [**caption**](table-caption), which m
 
 
 &nbsp;
+
+# Custom numbered elements
+
+Via `.numbered`. to do...
 
 # Localization
 
