@@ -1,4 +1,4 @@
-The **`.numbering`** function sets the global numbering format of the document. When a numbering format is set, counters are displayed next to:
+The **`.numbering`** function sets the global numbering format of the document. When a numbering format is set, counters are displayed in:
 - Headings and [table of contents](table-of-contents) entries
 - [Figures](figure)
 - Tables
