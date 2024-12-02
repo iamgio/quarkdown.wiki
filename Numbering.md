@@ -128,7 +128,30 @@ Tables are numbered only if they feature a [**caption**](table-caption), which m
 
 # Custom numbered elements
 
-Via `.numbered`. to do...
+Along with built-in numerable elements we just discussed, Quarkdown additionally allows any element to be numbered if wrapped in a `.numbered` block.
+
+The function accepts two arguments:
+1. A key string. The number of the element is counted across previous occurrences with the same key;
+2. A [lambda](lambda) block which takes the number as an argument, formatted according to the active numbering format.
+
+```markdown
+.numbered {greetings}
+  number:
+  Hello! This block has the number .number
+```
+
+Executing the previous block will render an empty string in place of `number`.
+That's because we need to specify the numbering format for `greetings` in the `.numbering` call:
+
+```yaml
+.numbering
+  ...
+  - greetings: 1.1
+```
+
+todo example
+
+&nbsp;
 
 # Localization
 
