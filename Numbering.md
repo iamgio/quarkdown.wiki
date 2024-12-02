@@ -137,7 +137,7 @@ The function accepts two arguments:
 ```markdown
 .numbered {greetings}
   number:
-  Hello! This block has the number .number
+  **Hello!** This block has the number **.number**
 ```
 
 Executing the previous block will render an empty string in place of `number`.
@@ -146,10 +146,34 @@ That's because we need to specify the numbering format for `greetings` in the `.
 ```yaml
 .numbering
   ...
-  - greetings: 1.1
+  - greetings: 1.a
 ```
 
-todo example
+Full example:
+
+```markdown
+.numbering
+    - headings: 1.1
+    - greetings: 1.a
+
+# Title 1
+
+.numbered {greetings}
+    number:
+    **Hello!** This block has the number **.number**
+
+.numbered {greetings}
+    number:
+    **Hey!** This has instead the number **.number**
+
+# Title 2
+
+.numbered {greetings}
+    number:
+    **Hi!** Here we have the number **.number**
+```
+
+<img width="600" alt="Custom numbering" src="https://github.com/user-attachments/assets/7df10490-4e3d-42f5-aa82-879a840d2be3">
 
 &nbsp;
 
