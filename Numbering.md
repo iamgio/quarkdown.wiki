@@ -50,6 +50,21 @@ The default numbering format, if unspecified, is:
 
 <img width="550" alt="Latex theme table of contents" src="https://github.com/user-attachments/assets/1ca513b1-ab48-4d8e-b1f5-46f38e88f75d">
 
+### Decorative headings
+
+To prevent a heading from being numbered, append a `!` after the last `#` sign. For example `#!`, `##!`, `###!`, etc.
+
+```markdown
+.center
+    #! My document
+
+# Introduction
+
+.loremipsum
+```
+
+<img width="550" alt="image" src="https://github.com/user-attachments/assets/ac3bfcc2-5a48-4ef3-ad67-7f963357aa3a" />
+
 &nbsp;
 
 # Figures
