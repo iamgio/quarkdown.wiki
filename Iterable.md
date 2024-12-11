@@ -44,7 +44,7 @@ An integer [`Range`](range) is a valid ordered iterable value.
 
 # Destructuring
 
-When iterating via `.foreach`, if the elements are yet other iterables, using more than 1 lambda parameter lets the element be destructured into its components.  
+When iterating via [`.foreach`](loops), if the elements are yet other iterables, using more than 1 lambda parameter lets the element be destructured into its components.  
 In the following example we iterate over a dictionary, which is an iterable of pairs (which are iterables):
 
 ```markdown
@@ -55,7 +55,7 @@ In the following example we iterate over a dictionary, which is an iterable of p
     - c: 3
 
 .foreach {.x}
-    key value:
+    key value: <!-- 2 lambda parameters, one per pair component -->
     **.key** has value **.value**
 ```
 
