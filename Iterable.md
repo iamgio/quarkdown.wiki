@@ -1,6 +1,8 @@
 Iterable values are ordered lists or unordered set that can be iterated through a [loop](loops).
 
-# Markdown list
+# Types 
+
+## Markdown list
 
 An ordered or unordered Markdown list is automatically converted to an ordered iterable.
 
@@ -24,12 +26,37 @@ An ordered or unordered Markdown list is automatically converted to an ordered i
 >
 > c
 
-# Pair
+## Pair
 
 A pair is an iterable of two values.
 
 It may be created via **`.pair {first} {second}`** or retrieved from a [Dictionary](dictionary)'s entry.
 
-# Range
+## Dictionary
+
+When used in a function which requires an iterable, a [Dictionary](dictionary) value is used as a list of key-value pairs.
+
+## Range
 
 An integer [`Range`](range) is a valid ordered iterable value.
+
+&nbsp;
+
+# Destructuring
+
+When iterating via `.foreach`, if the elements are yet other iterables, using more than 1 lambda parameter lets the element be destructured into its components.  
+In the following example we iterate over a dictionary, which is an iterable of pairs (which are iterables):
+
+```markdown
+.var {x}
+  .dictionary 
+    - a: 1
+    - b: 2
+    - c: 3
+
+.foreach {.x}
+    key value:
+    **.key** has value **.value**
+```
+
+<img width="650" alt="Destructuring" src="https://github.com/user-attachments/assets/e0b6e812-04cf-4d38-8241-e77c74e5f848" />
