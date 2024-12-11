@@ -32,6 +32,6 @@ Trailing colons that precede nested dictionaries are not mandatory and can be om
 
 # Operations
 
-A dictionary can be passed to any function that accepts an [iterable](iterable) (it is treated as an iterable of pairs), along with:
+A dictionary can be passed to any function that accepts an [iterable](iterable#operations) (it is treated as an iterable of pairs), along with:
 - `.get {key} {dictionary}`
 - `.get {key} {dictionary} {orelse}` (fallback value if the key doesn't exist)
