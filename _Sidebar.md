@@ -29,9 +29,9 @@
 - [Math](math)
 - [Conditional statements](conditional-statements)
 - [Loops](loops)
-- [Destructuring](iterable#destructuring)
 - [Variables](variables)
 - [Let](let)
+- [Destructuring](destructuring)
 - Generators
   - [Table](table-generator)
 
