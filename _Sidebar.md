@@ -32,6 +32,7 @@
 - [Variables](variables)
 - [Let](let)
 - [Destructuring](destructuring)
+- [String manipulation](string-manipulation)
 - Generators
   - [Table](table-generator)
 
