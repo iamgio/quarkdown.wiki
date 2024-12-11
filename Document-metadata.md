@@ -3,7 +3,7 @@ Information about the document can be set via functions. These functions should 
 | Name | Accepts | Default |
 |------|---------|---------|
 | `.docname`   | The name of the document. | `Untitled Quarkdown Document` |
-| `.docauthor` | The author(s) of the document. | (none)                   |
+| `.docauthors` | The authors of the document. | (empty)                   |
 | `.doctype`   | Type of output document: `plain`, `slides`, `paged`.   | `plain` |
 | `.doclang`   | Language of the document: either a case-insensitive English full name (e.g. `English`, `Italian`, `French (Canada)`) or a IETF BCP 47 language tag (e.g. `en`, `it`, `fr-CA`).<br/>This defines the target locale to localize strings to, and also sets HTML's `lang` attribute, which enables syllables-based word wrapping (*hyphens*) and enhances accessibility.<br/>See [Localization](localization) for more. | (none) |
 
@@ -14,3 +14,37 @@ All these functions have a *'modify or echo'* behavior: if the value is not pass
 This document is called **.docname**!
 ```
 > This document is called **Quarkdown**!
+
+# Authors
+
+`.docauthors` take a [Dictionary](dictionary) as its value, where each key is the author's name, while values are nested dictionaries with represent the author's information. No constraints are set and any information entry can be used.
+
+```
+.docauthors
+  - John Doe
+    - email: johndoe@example.com
+    - website: example.com
+  - Jane Doe
+    - email: janedoe@example.com
+    - company: GitHub
+```
+
+The same function with no arguments returns the dictionary itself, which may for example be iterated on to automatically display the authors according to a certain layout. The following example takes advantage of *pair destructuring*:
+
+```
+.foreach {.docauthors} 
+    name info:
+    .row gap:{1cm}
+        **.name**
+
+        .get {email} from:{.info}
+```
+
+<img width="550" alt="Authors layout" src="https://github.com/user-attachments/assets/99136a4e-451f-4089-bb14-899cebb5def1" />
+
+
+## Single author
+
+If the document has just one author and no further information is needed, the **`.docauthor {name}`** function is a valid shorthand.  
+
+Be the author defined via `.docauthors` or `.docauthor`, calling `.docauthor` with no arguments returns the only author's name.
