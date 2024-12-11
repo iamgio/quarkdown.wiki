@@ -41,3 +41,13 @@ When used in a function which requires an iterable, a [Dictionary](dictionary) v
 ## Range
 
 An integer [`Range`](range) is a valid ordered iterable value.
+
+# Operations
+
+The following operations on iterables are valid (note that indexes start at 1):
+- `.getat {index} {iterable}`
+- `.getat {index} {iterable} {orelse}`** (fallback value if the index is out of bounds)
+- `.first {iterable}`
+- `.second {iterable}`
+- `.third {iterable}`
+- `.last {iterable}`
