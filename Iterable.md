@@ -24,6 +24,12 @@ An ordered or unordered Markdown list is automatically converted to an ordered i
 >
 > c
 
+# Pair
+
+A pair is an iterable of two values.
+
+It may be created via **`.pair {first} {second}`** or retrieved from a [Dictionary](dictionary)'s entry.
+
 # Range
 
-A [`Range`](range) is a valid ordered iterable value.
+An integer [`Range`](range) is a valid ordered iterable value.
