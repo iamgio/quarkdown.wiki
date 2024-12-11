@@ -68,6 +68,7 @@
 - [Figure](figure)
 - [Image size](image-size)
 - [Table caption](table-caption)
+- [Decorative headings](numbering#decorative-headings)
 - [Page break](page-break)
 - [Text symbols (text replacement)](text-symbols)
 
