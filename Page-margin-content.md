@@ -43,4 +43,4 @@ The **`.footer`** function is a shorthand for `.pagemargin {bottomcenter}`.
 
 # Page counter
 
-A page margin can be used as a page counter: see [Page counter](page-counter#fixed-page-counter).
+A page margin can be used as a page counter: see [Page counter](page-counter).
