@@ -9,7 +9,7 @@ The library features the following components:
   - Proofs
 
 > [!NOTE]
-> The supported languages are aligned to ones supported by Quarkdown's core: currently English and Italian. See [*Built-in localization*](localization#built-in-localization) for further information.
+> The supported languages are aligned to the ones supported by Quarkdown's core: currently English and Italian. See [*Built-in localization*](localization#built-in-localization) for further information.
 
 &nbsp;
 
