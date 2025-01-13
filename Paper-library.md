@@ -64,6 +64,8 @@ All the mentioned functions take one block argument which defines the content:
 
 <img width="600" alt="Definition" src="https://github.com/user-attachments/assets/f31bb473-916a-4a75-8f59-5a14b3a695a7" />
 
+&nbsp;
+
 The default title suffix is `.` (dot) and can be customized via `.paperblocksuffix {suffix}`:
 
 ```
