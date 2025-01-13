@@ -59,10 +59,10 @@ All the mentioned functions take one block argument which defines the content:
 ```latex
 .definition
     Let $ \Delta x $ be an object's change in position over a time interval $ \Delta t $,
-    the average velocity is defined as $ v = \frac {\Delta x} {\Delta t} $
+    then the average velocity is defined as $ v = \frac {\Delta x} {\Delta t} $.
 ```
 
-<img width="600" alt="Definition" src="https://github.com/user-attachments/assets/f31bb473-916a-4a75-8f59-5a14b3a695a7" />
+<img width="600" alt="Definition" src="https://github.com/user-attachments/assets/d212dde3-535e-4982-b48e-9cce676b4eb8" />
 
 &nbsp;
 
@@ -72,7 +72,7 @@ The default title suffix is `.` (dot) and can be customized via `.paperblocksuff
 .paperblocksuffix {:}
 ```
 
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/edc51d3b-038a-48c8-9389-2c715d0ffe42" />
+<img width="600" alt="Custom block suffix" src="https://github.com/user-attachments/assets/93c0108e-fd63-4e8a-80d0-a4fe70c679eb" />
 
 &nbsp;
 
