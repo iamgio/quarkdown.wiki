@@ -35,7 +35,7 @@ The first step is to [import](importing-external-libraries) the library:
 The alignment of the title defaults to center and can be changed via `.paperabstractalignment {start|center|end}`:
 
 ```markdown
-.paperabstractalignment {start}
+.abstractalignment {start}
 
 .abstract
     This is my *abstract*! Here goes the summary of the document.  
@@ -115,7 +115,7 @@ Proofs also feature a special *end-of-proof* character, which defaults to `∎`.
 The end-of-proof can be customized via `paperproofend {string}`:
 
 ```
-.paperproofend {😎}
+.proofend {😎}
 ```
 
 <img width="600" alt="Proof character customization" src="https://github.com/user-attachments/assets/a48fe7db-7301-4539-88f7-ef49bf3f0b93" />
