@@ -74,6 +74,9 @@
 - [Page break](page-break)
 - [Text symbols (text replacement)](text-symbols)
 
+# Built-in libraries
+- [Paper](paper-library): abstract, definitions, theorems, and more
+
 # Extra features
 - [Media storage](media-storage)
 
