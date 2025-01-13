@@ -8,7 +8,8 @@ The first step is to set the document language via [**`.doclang {locale}`**](doc
 
 The stdlib exposes a [look-up localization table](https://github.com/iamgio/quarkdown/blob/main/stdlib/src/main/resources/lib/localization.qmd) that allows localizing many built-in aspects of Quarkdown, such as [quote types](quote-types), [numbering](numbering) captions, and [table of contents](table-of-contents) title.
 
-The currently supported locales are English and Italian, with more coming soon (contributions are welcome).
+> [!NOTE]
+> The currently supported locales are **English and Italian**, with more coming soon (contributions are welcome).
 
 # Creating your own localized strings
 
