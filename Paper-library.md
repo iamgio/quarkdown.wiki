@@ -26,6 +26,8 @@ The first step is to [import](importing-external-libraries) the library:
 .abstract
     This is my *abstract*! Here goes the summary of the document.  
     .loremipsum
+
+This is not part of the abstract, instead.
 ```
 
 <img width="630" alt="Abstract" src="https://github.com/user-attachments/assets/d5dbaf26-c253-411a-ae3c-8118726b1bd0" />
