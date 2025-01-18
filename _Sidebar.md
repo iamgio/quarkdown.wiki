@@ -26,10 +26,10 @@
 - [Whitespace](whitespace)
 
 ### Scripting & control flow
+- [Variables](variables)
 - [Math](math)
 - [Conditional statements](conditional-statements)
 - [Loops](loops)
-- [Variables](variables)
 - [Let](let)
 - [Destructuring](destructuring)
 - [String manipulation](string-manipulation)
