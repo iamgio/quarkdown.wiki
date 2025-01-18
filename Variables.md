@@ -13,13 +13,15 @@ Hello, **.name**!
 
 &nbsp;
 
-A variable can be redefined:
+A variable can be reassigned, either via `.var {myvar} {newvalue}` or `.myvar {newvalue}:
 
 ```
 .var {num} {5}
 
 .num
 
+.num {.sum {.num} {1}}
+<!-- OR, equivalently -->
 .var {num} {.sum {.num} {1}}
 
 .num
