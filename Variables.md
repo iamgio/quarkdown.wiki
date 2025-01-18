@@ -13,7 +13,7 @@ Hello, **.name**!
 
 &nbsp;
 
-A variable can be reassigned, either via `.var {myvar} {newvalue}` or `.myvar {newvalue}:
+A variable can be reassigned, either via `.myvar {newvalue}` or `.var {myvar} {newvalue}`:
 
 ```html
 .var {num} {5}
