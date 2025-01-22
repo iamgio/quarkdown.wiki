@@ -54,6 +54,7 @@
 - Number
 - [Markdown content](markdown-content)
 - [Boolean](boolean)
+- [None](none)
 - [Enumeration entry](enumeration-entry)
 - [Iterable](iterable)
 - [Dictionary](dictionary)
