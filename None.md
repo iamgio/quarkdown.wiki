@@ -1,13 +1,15 @@
 *None* is a particular kind of value, which represents nothing or emptiness (similarly to `null` in many programming languages).  
-This value could be returned by functions (instantiated via `.none`), although primarily used as a placeholder value for optional parameters.
+This value could be returned by functions, although primarily used as a placeholder value for optional parameters.
 
 # Operations
 
 | Function | Description | Return type |
 |-----------|-------------|---------|
+| `.none` | Creates an empty value. | `none` |
 | `.isnone {value}` | Checks whether `value` is `none`. | [`Boolean`](boolean) |
-| `.otherwise {value} {fallback}` | Returns `value` if it is not `none`, `fallback` otherwise.<br/>*Works best with function call chaining.* | type of either `value` or `fallback` |
-| `.takeif {value} {lambda}` | Returns `value` if the boolean-returning [lambda](lambda) is accepted on `value`. Returns `none` otherwise.<br/>*Works best with function call chaining.* | type of `value`, or `none` |
+| `.otherwise {value} {fallback}` | Returns `value` if it is not `none`, `fallback` otherwise.<br/>*Works best with function call chaining.* | Type of either `value` or `fallback` |
+| `.ifpresent {value} {lambda}` | If `value` is not `none`, maps it to a new value according to the [lambda](function). If `none`, returns `none`.<br/>*Works best with function call chaining.* | Type returned by `lambda`, or `none` |
+| `.takeif {value} {lambda}` | Returns `value` if the boolean-returning [lambda](lambda) is accepted on `value`. Returns `none` otherwise.<br/>*Works best with function call chaining.* | Type of `value`, or `none` |
 
 ### Examples
 
