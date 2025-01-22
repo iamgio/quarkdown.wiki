@@ -23,6 +23,24 @@ Hi! I'm .name::otherwise {unnamed}
 .num::takeif {@lambda x: .x::equals {5}}
 ```
 > If `num` is 5: *5*  
-> If it is `none`: *None*
+> Otherwise: *None*
 >
-> Confused about `@lambda`? It begins an inline [`Lambda`](lambda). Check its page for further details.
+> Confused about `@lambda`? It begins a parametric inline [`Lambda`](lambda). Check its page for further details.
+
+&nbsp;
+
+```
+.num::takeif {@lambda x: .x::iseven}::ifpresent {Even}::otherwise {Odd}
+```
+> If `num` is even: *Even*  
+> Otherwise: *Odd*
+
+&nbsp;
+
+```
+.x::ifpresent {@lambda Yes, .1 is present}::otherwise {Not present}
+```
+> If `x` is `something`: *Yes, something is present*  
+> If it is `none`: *Not present*
+>
+> Here, the lambda parameter is implicit and accessed by position.
