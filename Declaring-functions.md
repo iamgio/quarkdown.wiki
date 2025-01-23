@@ -91,7 +91,7 @@ If a function parameter ends in a question mark `?`, it becomes optional. If the
   to from?:
   Hello, .to from .from::otherwise {unnamed}!
 
-.greet {world} <!-- Hello, world from unnamed -->
+.greet {world} <!-- Hello, world from unnamed! -->
 
-.greet {world} {John} <!-- Hello, world from John -->
+.greet {world} {John} <!-- Hello, world from John! -->
 ```
