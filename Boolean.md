@@ -16,7 +16,7 @@ Example:
 # Operators
 
 A `Boolean` is returned by the following operator functions:
-- `.not {bool}` - chaining is suggested: `.bool::not`
+- `.not {bool}` - [chaining](syntax-of-a-function-call#chaining-calls) is suggested: `.bool::not`
 - `.islower {a} {than}`
 - `.isgreater {a} {than}`
 - `.isequal {a} {to}`
