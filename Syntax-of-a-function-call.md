@@ -85,7 +85,7 @@ Additional arguments can be appended to any function of the chain. Just keep in 
 
 `.a {x}::b {y}` is transformed into `.b {.a {x}} {y}`.
 
-Many core functions are designed to be called in a chain, for example [`None` operations](none).
+Many core functions are designed to be called in a chain, for example [`None` operations](none#examples).
 
 # Block vs. inline function calls
 
