@@ -26,7 +26,7 @@ Hi! I'm .name::otherwise {unnamed}
 ```
 > If `num` is 5: *5*  
 > Otherwise: *None*
->
+
 > Confused about `@lambda`? It begins a parametric inline [`Lambda`](lambda). Check its page for further details.
 
 &nbsp;
@@ -44,5 +44,5 @@ Hi! I'm .name::otherwise {unnamed}
 ```
 > If `x` is `something`: *Yes, something is present*  
 > If it is `none`: *Not present*
->
+
 > Here, the lambda parameter is implicit and accessed by position.
