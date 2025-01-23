@@ -24,6 +24,8 @@ Note that there are no return statements: every reached statement is part of the
 .myfunc <!-- B -->
 ```
 
+# Parameters
+
 The body parameter is a [lambda](lambda): each parameter of the function is as a parameter of the lambda block. Each argument can be accessed within the function body as a variable (which, in Quarkdown, is basically a function with no parameters).
 
 ```html
@@ -66,4 +68,30 @@ The area of the rectangle is **.area {4} {2}**.
 
 .if {.isadult age:{26}}
   You're an adult!
+```
+
+## Optional parameters
+
+If a function parameter ends in a question mark `?`, it becomes optional. If the corresponding argument is not provided, it will be assigned the value [`None`](none).
+
+```html
+.function {greet}
+  to from?:
+  Hello, .to from .from!
+
+.greet {world} <!-- Hello, world from None -->
+
+.greet {world} {John} <!-- Hello, world from John -->
+```
+
+`None` features several interesting [operations](none#operations), such as placeholders via `.otherwise` which emulate the behavior of default parameters.
+
+```html
+.function {greet}
+  to from?:
+  Hello, .to from .from::otherwise {unnamed}!
+
+.greet {world} <!-- Hello, world from unnamed -->
+
+.greet {world} {John} <!-- Hello, world from John -->
 ```
