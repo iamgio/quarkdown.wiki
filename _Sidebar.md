@@ -1,5 +1,7 @@
 # Functions
 - [Syntax of a function call](syntax-of-a-function-call)
+  - [Chaining calls](syntax-of-a-function-call#chaining-calls)
+  - [Block vs. inline calls](syntax-of-a-function-call#block-vs-inline-function-calls)
 - [Declaring functions](declaring-functions)
 - [Dynamic typing](typing)
 - [Localization](localization)
