@@ -27,7 +27,7 @@ Lambdas are the only construct able to fork and create new **scopes**.
 - Properties defined inside of a nested scope cannot be accessed by their parent, meaning variables defined within a lambda block do not exist outside of the lambda itself.
 
 # Inline lambda
-Lambdas are defined the same way whether it is in a *block* or an *inline* argument (those wrapped in {curly braces}). However, for the latter, an additional **`@lambda`** instruction is needed at the beginning of the argument to help the compiler understand it's dealing with a lambda.
+Lambdas are defined the same way, whether they’re in a block or an inline argument (those wrapped in curly braces). However, for inline arguments, an additional **`@lambda`** instruction is required at the beginning, in order to assist the compiler in recognizing it’s dealing with a lambda.
 
 ```
 .myfunction {@lambda x y: The values are .x and .y}
