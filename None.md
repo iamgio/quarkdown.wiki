@@ -1,5 +1,5 @@
-*None* is a particular kind of value, which represents nothing or emptiness (similarly to `null` in many programming languages).  
-While returnable by functions, it's also used as a placeholder for [optional parameters](declaring-functions#optional-parameters).
+*None* is a particular value, which represents nothing or emptiness (similarly to `null` in many programming languages).  
+Functions can return it, and it's also used as a placeholder for [optional parameters](declaring-functions#optional-parameters).
 
 # Operations
 
