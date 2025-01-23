@@ -67,7 +67,7 @@ The following call is totally equivalent to the previous one:
 
 Much, much better. It now resembles the way we naturally read math.
 
-To understand how it works, consider this simpler call (assume `.myvar = Hello`, see [*Variables*](variables) to learn more):
+To understand how it works, consider this simpler call (see [*Variables*](variables) to learn more about variables):
 
 ```
 .myvar::uppercase
