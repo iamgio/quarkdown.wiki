@@ -48,6 +48,43 @@ Function calls can be nested in arguments:
 .multiply {.pow {3} to:{2}} by:{.pi}
 ```
 
+# Chaining calls
+
+Although Quarkdown exclusively relies on top-level declarations, it exploits some OOP-like syntactic sugar that greatly increases the readability of nested function calls.
+
+Imagine the following call:
+
+```
+.sum {.subtract {.pow {3} {2}} {1}} {2} 
+```
+
+This performs $(3^2 - 1) + 2 = 10$. As simple as it is, it couldn't be harder to write and read!  
+The following call is totally equivalent to the previous one:
+
+```
+.pow {3} {2}::subtract {1}::sum {2}
+```
+
+Much, much better. It now resembles the way we naturally read math.
+
+To understand how it works, consider this simpler call (assume `.myvar = Hello`, see [*Variables*](variables) to learn more):
+
+```
+.myvar::uppercase
+```
+
+What the compiler does, behind the scenes, is transforming the previous call into the following:
+
+```
+.uppercase {.myvar}
+```
+
+Generally speaking, `.a::b` is transformed into `.b {.a}`, `.a::b::c` into `.c {.b {.a}}` and so on.
+
+Additional arguments can be appended to any function of the chain. Just keep in mind that the chained value is always **the first argument**, positionally speaking, of the next call.
+
+`.a {x}::b {y}` is transformed into `.b {.a {x}} {y}`.
+
 # Block vs. inline function calls
 
 An **inline** function call is preceded and/or followed by other inline content, such as text and images.  
