@@ -26,9 +26,24 @@ Lambdas are the only construct able to fork and create new **scopes**.
 - Nested scopes inherit properties from their parent, such as defined variables and functions;
 - Properties defined inside of a nested scope cannot be accessed by their parent, meaning variables defined within a lambda block do not exist outside of the lambda itself.
 
----
+# Inline lambda
+Lambdas are defined the same way whether it is in a *block* or an *inline* argument (those wrapped in {curly braces}). However, for the latter, an additional **`@lambda`** instruction is needed at the beginning of the argument to help the compiler understand it's dealing with a lambda.
 
-### Example: [`.foreach`](loops)
+```
+.myfunction {@lambda x y: The values are .x and .y}
+```
+
+Implicit parameters can be used as well:
+
+```
+.myfunction {@lambda The values are .1 and .2}
+```
+
+This is only needed if parameters of the lambda are accessed. If the evaluation is constant, `@lambda` can be omitted.
+
+# Examples
+
+### [`.foreach`](loops)
 
 ```
 .foreach {2..5}
@@ -43,7 +58,7 @@ With implicit parameter:
   The number is **.1**
 ```
 
-### Example: [`.function`](declaring-functions)
+### [`.function`](declaring-functions)
 
 `.function`'s body is a lambda that accepts a variable amount of *explicit* parameters:
 
@@ -51,4 +66,10 @@ With implicit parameter:
 .function {area}
   width height:
   .multiply {width} by:{height}
+```
+
+### [`.takeif`](none#operations)
+
+```
+.num::takeif {@lambda x: .x::equals {5}}
 ```
