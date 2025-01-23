@@ -27,7 +27,7 @@ Hi! I'm .name::otherwise {unnamed}
 > If `num` is 5: *5*  
 > Otherwise: *None*
 
-> Confused about `@lambda`? It begins a parametric inline [`Lambda`](lambda). Check its page for further details.
+> Confused about `@lambda`? It begins a parametric [inline `Lambda`](lambda#inline-lambda). Check its page for further details.
 
 &nbsp;
 
