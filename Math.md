@@ -4,20 +4,20 @@ Mathematical functions provide a way of performing numeric operations.
 .var {radius} {8}
  
 If we try to calculate the **surface** of a circle of **radius .radius**,
-we'll find out it's **.multiply {.pow {.radius} to:{2}} by:{.pi}**
+we'll find out it's **.pow {.radius} to:{2}::multiply {.pi}::truncate {2}**
 ```
-> If we try to calculate the surface of a circle of **radius 8**, we’ll find out it’s **201.06194**
+> If we try to calculate the surface of a circle of **radius 8**, we’ll find out it’s **201.06**
 
 &nbsp;
 
 Handling complex math is particularly effective when used in combination with [function call chaining](syntax-of-a-function-call#chaining-calls). The following two calls are equivalent, with the latter being more natural:
 
 ```
-.multiply {.pow {.radius} to:{2}} by:{.pi}
+.truncate {.multiply {.pow {.radius} to:{2}} by:{.pi}} {2}
 ```
 
 ```
-.pow {.radius} to:{2}::multiply {.pi}
+.pow {.radius} to:{2}::multiply {.pi}::truncate {2}
 ```
 
 &nbsp;
