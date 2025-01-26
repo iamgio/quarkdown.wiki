@@ -10,7 +10,7 @@ we'll find out it's **.multiply {.pow {.radius} to:{2}} by:{.pi}**
 
 &nbsp;
 
-Handling complex math is particularly effective when used in combination with [function call chaining](syntax-of-a-function-call#chaining-calls). The following two calls are equivalent, with the latter being more readable:
+Handling complex math is particularly effective when used in combination with [function call chaining](syntax-of-a-function-call#chaining-calls). The following two calls are equivalent, with the latter being more natural:
 
 ```
 .multiply {.pow {.radius} to:{2}} by:{.pi}
