@@ -10,4 +10,16 @@ we'll find out it's **.multiply {.pow {.radius} to:{2}} by:{.pi}**
 
 &nbsp;
 
+Handling complex math is particularly effective when used in combination with [function call chaining](syntax-of-a-function-call#chaining-calls). The following two calls are equivalent, with the latter being more readable:
+
+```
+.multiply {.pow {.radius} to:{2}} by:{.pi}
+```
+
+```
+.pow {.radius} to:{2}::multiply {.pi}
+```
+
+&nbsp;
+
 Please refer to stdlib's [`Math`](https://github.com/iamgio/quarkdown/blob/main/stdlib/src/main/kotlin/eu/iamgio/quarkdown/stdlib/Math.kt) for a complete list of available functions.
