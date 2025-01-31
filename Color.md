@@ -6,4 +6,4 @@ A `Color` value can be defined in any of the following ways:
 - **HSL:** `hsl(hue, saturation 0-100, lightness 0-100)`, e.g. `hsv(214, 90, 61)`;
 - **Named**: a [CSS3 color](https://www.w3schools.com/cssref/css_colors.php) name, case-insensitive, without dashes (e.g. `blue`, `darkorange`).
 
-Except for named ones, any color in a code span (i.e. wrapped by backticks) automatically previews its content in a small box.
+Except for named ones, any color in a code span (i.e. wrapped by backticks) automatically previews its content in a small box next to it.
