@@ -49,6 +49,21 @@ In case one of the components (width or height) is equal to `_` (underscore), it
   !(50% _)[Alt](image.png)
   ```
 
+  Additionally, as a convenient shorthand, automatic height can be omitted:
+  ```markdown
+  <!-- 300px width, auto height -->
+  !(300)[Alt](image.png)
+
+  <!-- 5cm width, auto height -->
+  !(5cm)[Alt](image.png)
+
+  <!-- 2in width, auto height -->
+  !(2in)[Alt](image.png)
+
+  <!-- 50% width, auto height -->
+  !(50%)[Alt](image.png)
+  ```
+
 - Auto width examples:
   ```markdown
   <!-- auto width, 100px height -->
@@ -60,18 +75,3 @@ In case one of the components (width or height) is equal to `_` (underscore), it
   <!-- auto width, 2in height -->
   !(_ 2in)[Alt](image.png)
   ```
-
-Additionally, as a convenient shorthand, automatic height can be omitted in favor of just specifying the width:
-```markdown
-<!-- 300px width, auto height -->
-!(300)[Alt](image.png)
-
-<!-- 5cm width, auto height -->
-!(5cm)[Alt](image.png)
-
-<!-- 2in width, auto height -->
-!(2in)[Alt](image.png)
-
-<!-- 50% width, auto height -->
-!(50%)[Alt](image.png)
-```
