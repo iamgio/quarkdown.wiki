@@ -36,4 +36,4 @@ In case one of the components (width or height) is equal to `_` (underscore), it
 
 Examples:
 - `300x_`, `5cm*_`, `2in _`, `50% _` (auto height)
-- `_x100`, `_*15mm`, `_ 2in`, `_ 50%` (auto width)
+- `_x100`, `_*15mm`, `_ 2in` (auto width)
