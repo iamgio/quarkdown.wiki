@@ -9,9 +9,10 @@ Supported units:
 - `pt` points;
 - `cm` centimeters;
 - `mm` millimeters;
-- `in` inches.
+- `in` inches;
+- `%` percentage (relative to parent).
 
-Examples of accepted values are: `12px`, `2cm`, `5.3in`.
+Examples of accepted values are: `12px`, `2cm`, `5.3in`, `30%`.
 
 Units can be omitted. In that case, `px` is used.
 
