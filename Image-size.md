@@ -34,6 +34,44 @@ Apart from pixels, whose unit can be omitted, any other [size](sizes) unit is su
 
 In case one of the components (width or height) is equal to `_` (underscore), it becomes automatic, meaning that component is automatically calculated in order to keep the original aspect ratio.
 
-Examples:
-- `300x_`, `5cm*_`, `2in _`, `50% _` (auto height)
-- `_x100`, `_*15mm`, `_ 2in` (auto width)
+- Auto height examples:
+  ```markdown
+  <!-- 300px width, auto height -->
+  !(300x_)[Alt](image.png)
+
+  <!-- 5cm width, auto height -->
+  !(5cm*_)[Alt](image.png)
+
+  <!-- 2in width, auto height -->
+  !(2in _)[Alt](image.png)
+
+  <!-- 50% width, auto height -->
+  !(50% _)[Alt](image.png)
+  ```
+
+- Auto width examples:
+  ```markdown
+  <!-- auto width, 100px height -->
+  !(_x100)[Alt](image.png)
+
+  <!-- auto width, 15mm height -->
+  !(_*15mm)[Alt](image.png)
+
+  <!-- auto width, 2in height -->
+  !(_ 2in)[Alt](image.png)
+  ```
+
+Additionally, as a convenient shorthand, automatic height can be omitted in favor of just specifying the width:
+```markdown
+<!-- 300px width, auto height -->
+!(300)[Alt](image.png)
+
+<!-- 5cm width, auto height -->
+!(5cm)[Alt](image.png)
+
+<!-- 2in width, auto height -->
+!(2in)[Alt](image.png)
+
+<!-- 50% width, auto height -->
+!(50%)[Alt](image.png)
+```
