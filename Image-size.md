@@ -35,5 +35,5 @@ Apart from pixels, whose unit can be omitted, any other [size](sizes) unit is su
 In case one of the components (width or height) is equal to `_` (underscore), it becomes automatic, meaning that component is automatically calculated in order to keep the original aspect ratio.
 
 Examples:
-- `300x_`, `5cm*_`, `2in _` (auto height)
-- `_x100`, `_*15mm`, `_ 2in` (auto width)
+- `300x_`, `5cm*_`, `2in _`, `50% _` (auto height)
+- `_x100`, `_*15mm`, `_ 2in`, `_ 50%` (auto width)
