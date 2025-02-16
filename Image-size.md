@@ -22,6 +22,14 @@ Apart from pixels, whose unit can be omitted, any other [size](sizes) unit is su
 <!-- or -->
 
 !(2.5in 1cm)[Alt](image.png)
+
+<!-- but not this -->
+
+!(2.5inx1cm)[Alt](image.png)
+
+<!-- '%' is an exception. This is valid (although not so readable) -->
+
+!(30%x150%)[Alt](image.png)
 ```
 
 In case one of the components (width or height) is equal to `_` (underscore), it becomes automatic, meaning that component is automatically calculated in order to keep the original aspect ratio.
