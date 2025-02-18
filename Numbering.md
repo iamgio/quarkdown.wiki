@@ -63,6 +63,8 @@ To prevent a heading from being numbered, append a `!` after the last `#` sign. 
 .loremipsum
 ```
 
+Decorative headings also don't appear in [table of contents](table-of-contents).
+
 <img width="550" alt="image" src="https://github.com/user-attachments/assets/ac3bfcc2-5a48-4ef3-ad67-7f963357aa3a" />
 
 &nbsp;
