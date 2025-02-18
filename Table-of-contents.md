@@ -49,6 +49,15 @@ A ToC can be displayed through the **`.tableofcontents`** function, with the fol
 
 > `minimal` theme
 
+# Ignoring heading
+
+[Decorative headings](numbering#decorative-headings) are not numbered and do not appear in table of contents.  
+A heading is marked as decorative if a `!` is appended to the last `#` sign. For example #!, ##!, ###!, etc.
+
+```markdown
+##! A decorative heading
+```
+
 # Custom numbering
 
 A custom numbering format can be set via `.numbering`. See [Numbering](numbering) for more.
