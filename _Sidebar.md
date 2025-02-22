@@ -29,6 +29,7 @@
 
 ### Scripting & control flow
 - [Variables](variables)
+- [Optionality](none)
 - [Math](math)
 - [Conditional statements](conditional-statements)
 - [Loops](loops)
