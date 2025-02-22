@@ -63,6 +63,8 @@ Optional parameters:
 | `background` | Background color. | [`Color`](color) | (none) |
 | `border` | Border color. | [`Color`](color) | Browser's default if `borderwidth` is set, none otherwise. |
 | `borderwidth` | Border size. | [`Sizes`](sizes) | Browser's default if `border` is set, none otherwise. |
-| `borderstyle` | Border type. | `normal`, `dashed`, `dotted`, `double` | `normal` if `border` or `borderwidth` is set, none otherwise. | | `padding ` | Whitespace around content. | [`Sizes`](sizes) | (none) |
+| `borderstyle` | Border type. | `normal`, `dashed`, `dotted`, `double` | `normal` if `border` or `borderwidth` is set, none otherwise. |
+| `margin ` | Whitespace outside content. | [`Sizes`](sizes) | (none) |
+| `padding ` | Whitespace around content. | [`Sizes`](sizes) | (none) |
 | `radius` | Corner/border radius. | [`Sizes`](sizes) | (none) |
 | `alignment` | Content alignment. | `start`, `center`, `end` | Browser's default. |
