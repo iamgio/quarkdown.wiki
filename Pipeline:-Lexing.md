@@ -1,3 +1,5 @@
+> *[← Back to Pipeline](pipeline)*
+
 # Lexing
 
 Lexing is like breaking down a sentence into its individual words before figuring out the meaning of the sentence. Imagine you’re reading a paragraph, and before understanding the message, you first recognize individual words like nouns, verbs, and punctuation.
