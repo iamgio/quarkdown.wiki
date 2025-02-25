@@ -21,7 +21,7 @@ Whenever a function returns some `OutputValue`, it must be converted to some `No
 For each function call node, enqueued by the parser, the corresponding function is looked up among loaded libraries<sup>[1](#f1)</sup>, argument-parameter bindings are established and the function is executed and its output is obtained.  
 After retrieving the output node from the mapper, the expander can push it to the function call's child nodes, ready for the next stage.
 
-*See next: [Tree traversal](pipeline%3-tree-traversal)*
+*See next: [Tree traversal](pipeline%3A-tree-traversal)*
 
 &nbsp;
 
