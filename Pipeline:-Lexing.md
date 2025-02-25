@@ -28,3 +28,5 @@ Markdown recognizes two macro-categories of tokens: **block** tokens and **inlin
 To accomplish this separation, [two distinct lexers are supplied](https://github.com/iamgio/quarkdown/blob/main/core/src/main/kotlin/eu/iamgio/quarkdown/flavor/LexerFactory.kt): a block lexer and an inline lexer, which extract their corresponding tokens.
 
 At the beginning, only the block lexer is invoked. Once the source is broken down into its outer blocks, they are passed to the parser which is delegated to search for nested information. Further details are explained in its own page.
+
+*See next: [Parsing](pipeline%3A-parsing)*
