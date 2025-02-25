@@ -27,7 +27,7 @@ In case of a [figure](image-figure) only the content is affected, leaving its ca
 
 &nbsp;
 
-Not just images — clipping works with any content:
+Not just images — clipping works with any content. Here a [container](container) is used:
 
 ```markdown
 .clip {circle}
