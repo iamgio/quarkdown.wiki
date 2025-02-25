@@ -1,6 +1,6 @@
 Going on with our metaphor introduced in [Lexing](pipeline%3A-lexing), once the nouns, verbs and adjectives are extracted from a sentence, our brain is responsible for linking them together to build some information out of it.
 
-The parser takes the sequence of tokens and organizes them into a tree structure called an *Abstract Syntax Tree* (AST), which defines the relationships between different parts of the document.
+The parser takes the sequence of tokens and organizes them into a tree structure called an *Abstract Syntax Tree* (AST), which defines the relationships between different parts of the document. Each element of the tree is called a *Node*.
 
 ---
 
