@@ -1,0 +1,1 @@
+Going on with our metaphor introduced in [Lexing](pipeline%3A-lexing), once the nouns, verbs and adjectives are extracted from a sentence, some part of our brain is responsible for linking them together to build some information out of it.
