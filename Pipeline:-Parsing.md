@@ -2,6 +2,8 @@
 
 # Parsing
 
+> Main packages: [`core.parser`](https://github.com/iamgio/quarkdown/tree/main/core/src/main/kotlin/eu/iamgio/quarkdown/parser), [`core.ast`](https://github.com/iamgio/quarkdown/tree/main/core/src/main/kotlin/eu/iamgio/quarkdown/ast)
+
 Going on with our metaphor introduced in [Lexing](pipeline%3A-lexing), once the nouns, verbs and adjectives are extracted from a sentence, our brain is responsible for linking them together to build some information out of it.
 
 The parser takes the sequence of tokens and organizes them into a tree structure called an *Abstract Syntax Tree* (AST), which defines the relationships between different parts of the document. Each element of the tree is called a *Node*.
@@ -48,3 +50,5 @@ In order to gain nested information, the parser analyzes each token and starts s
 - This continues until no more nested tokens are left. This is called **recursive parsing**, visualized in the following figure:
 
 <img alt="Recursive parsing" src="https://github.com/user-attachments/assets/0e63d7a9-5a0b-440f-a7b6-ae1bdbe15990" width="200">
+
+*See next: [Function call expansion](pipeline%3A-function-call-expansion)*
