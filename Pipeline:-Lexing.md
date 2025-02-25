@@ -13,7 +13,7 @@ Markdown recognizes two macro-categories of tokens: **block** tokens and **inlin
 
   A paragraph
 
-  > A quote.
+  > A quote
 
   - A list
   - of multiple items
