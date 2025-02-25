@@ -1,3 +1,14 @@
+# Markdown enhancements
+- [Figures](figure)
+- [Image size](image-size)
+- [TeX formulas](tex-formulas)
+- [Table caption](table-caption)
+- [Decorative headings](numbering#decorative-headings)
+- [Alerts (quote types)](quote-types)
+- [Quotation source](quotation-source)
+- [Page breaks](page-break)
+- [Text symbols](text-symbols) (text replacement)
+
 # Functions
 - [Syntax of a function call](syntax-of-a-function-call)
   - [Chaining calls](syntax-of-a-function-call#chaining-calls)
@@ -67,17 +78,6 @@
 - [Size(s)](sizes)
 - [Color](color)
 - [Dynamic](typing)
-
-# Markdown enhancements
-- [TeX formulas](tex-formulas)
-- [Alerts (quote types)](quote-types)
-- [Quotation source](quotation-source)
-- [Figure](figure)
-- [Image size](image-size)
-- [Table caption](table-caption)
-- [Decorative headings](numbering#decorative-headings)
-- [Page break](page-break)
-- [Text symbols (text replacement)](text-symbols)
 
 # Built-in libraries
 - [Paper](paper-library): abstract, definitions, theorems, and more
