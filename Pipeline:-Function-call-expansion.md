@@ -18,7 +18,7 @@ In Quarkdown, not all types can be returned and not all types can be used as arg
 
 Whenever a function returns some `OutputValue`, it must be converted to some `Node`, able to be rendered on screen. For instance, a `StringValue` becomes text, an `OrderedCollectionValue` an ordered list, a `BooleanValue` a checkbox, a `DictionaryValue` a table, and so on. This operation is handled by a *value-node mapper*.
 
-For each function call node, enqueued by the parser, the corresponding function is looked up among loaded libraries<sup>[1](#f1)</sup>, argument-parameter bindings are established and the function is executed and its output is obtained.  
+For each function call node, enqueued by the parser, the corresponding function is looked up among loaded libraries<sup>[1](#f1)</sup>, argument-parameter bindings are established<sup>[2](#f2)</sup> and the function is executed and its output is obtained.  
 After retrieving the output node from the mapper, the expander can push it to the function call's child nodes, ready for the next stage.
 
 *See next: [Tree traversal](pipeline%3A-tree-traversal)*
@@ -28,3 +28,5 @@ After retrieving the output node from the mapper, the expander can push it to th
 ---
 
 <sup id="f1">1</sup> User-defined functions are also dynamically stored into a volatile library.
+
+<sup id="f2">2</sup> Quarkdown is [dynamically typed](typing), while the native libraries are written in a statically typed language (Kotlin). When an argument-parameter binding is created, if the argument's type is dynamic, a conversion to its parameter's static type is performed via the `ValueFactory`. If the conversion fails, an error is thrown.
