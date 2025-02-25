@@ -28,5 +28,3 @@ After retrieving the output node from the mapper, the expander can push it to th
 ---
 
 <sup id="f1">1</sup> User-defined functions are also dynamically stored into a volatile library.
-
----
