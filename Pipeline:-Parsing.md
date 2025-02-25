@@ -51,4 +51,6 @@ In order to gain nested information, the parser analyzes each token and starts s
 
 <img alt="Recursive parsing" src="https://github.com/user-attachments/assets/0e63d7a9-5a0b-440f-a7b6-ae1bdbe15990" width="200">
 
+&nbsp;
+
 *See next: [Function call expansion](pipeline%3A-function-call-expansion)*
