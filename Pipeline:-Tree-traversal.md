@@ -1,0 +1,12 @@
+> *[← Back to Pipeline](pipeline)*
+
+# Tree traversal
+
+> Main packages: [`core.ast.iterator`](https://github.com/iamgio/quarkdown/tree/main/core/src/main/kotlin/eu/iamgio/quarkdown/ast/iterator), [`core.context.hooks`](https://github.com/iamgio/quarkdown/tree/main/core/src/main/kotlin/eu/iamgio/quarkdown/context/hooks)
+
+After the function calls have been expanded, the AST is traversed depth-first in order to gain enriched information about the document, such as:
+- Heading hierarchy, used for the [table of contents](table-of-contents)
+- [Numbering](numbering): each heading, figure, and others is assigned a unique number based on its location in the heading hierarchy
+- Link definition bound to each link reference
+
+For clear performance reasons, only one traversal is performed during this stage. Each operation can however act independently by attaching its own *hook* to the tree iterator, which is triggered when nodes of a certain kind are encountered.
