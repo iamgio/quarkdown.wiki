@@ -23,6 +23,8 @@ After retrieving the output node from the mapper, the expander can push it to th
 
 &nbsp;
 
----
-
 <sup id="f1">1</sup> User-defined functions are also dynamically stored into a volatile library.
+
+&nbsp;
+
+*See next: [Tree traversal](pipeline%3-tree-traversal)*
