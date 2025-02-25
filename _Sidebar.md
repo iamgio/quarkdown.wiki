@@ -21,8 +21,9 @@
 
 ### Layout
 - [Stacks](stacks) (row, column, grid)
-- [Align](align)
 - [Container](container)
+- [Align](align)
+- [Clip](clip)
 - [Box](box)
 - [Collapsible](collapsible)
 - [Whitespace](whitespace)
