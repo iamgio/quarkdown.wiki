@@ -35,6 +35,6 @@ To accomplish this separation, two distinct lexers are supplied: a block lexer a
 
 **Function calls** are extracted both as blocks and inlines, with just a [few differences](syntax-of-a-function-call#block-vs-inline-function-calls) between them.
 
-At the beginning, only the block lexer is invoked. Once the source is broken down into its outer blocks, they are passed to the parser which is delegated to search for nested information. Further details are explained in its own page.
+At the beginning, only the block lexer is invoked. Once the source is broken down into its outer blocks, they are passed to the parser which is delegated to search for nested information.
 
 *See next: [Parsing](pipeline%3A-parsing)*
