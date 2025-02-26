@@ -10,3 +10,5 @@ After the function calls have been expanded, the AST is traversed depth-first in
 - Link definition bound to each link reference;
 
 For clear performance reasons, only one traversal is performed during this stage. Each operation can however act independently by attaching its own *hook* to the tree iterator, which is triggered when nodes of a certain kind are encountered.
+
+*See next: [Rendering](pipeline%3A-rendering)*
