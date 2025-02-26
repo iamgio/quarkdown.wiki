@@ -89,4 +89,4 @@
 - [PDF export](pdf-export)
 
 # Inside Quarkdown
-- [How does Quarkdown work? The pipeline](pipeline)
+- [How does Quarkdown work? *The pipeline*](pipeline)
