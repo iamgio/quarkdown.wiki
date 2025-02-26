@@ -15,7 +15,7 @@ Here comes the *post-renderer*, which takes an [HTML template](https://github.co
 On top of that, the post-renderer is also responsible for returning the output resources of the compilation. These resources include:
 - The generated HTML;
 - The group of stylesheets (global stylesheet, layout theme and color theme);
-- The group of required runtime scripts;
+- The group of required runtime scripts.
 
 These resources are then added to those provided by the [media storage](media-storage) and ultimately returned by the pipeline.
 It is then up to the invoker to handle those resources, which in case of [CLI](https://github.com/iamgio/quarkdown/blob/main/cli/src/main/kotlin/eu/iamgio/quarkdown/cli/exec/Execute.kt) are saved to file.
