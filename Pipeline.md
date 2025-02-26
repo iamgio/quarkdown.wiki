@@ -6,5 +6,5 @@ When an input file is supplied to Quarkdown, it undergoes a process of elaborati
 2. [**Parsing**](pipeline%3A-parsing)
 3. [**Function call expansion**](pipeline%3A-function-call-expansion)
 4. [**Tree traversal**](pipeline%3A-tree-traversal)
-5. **Rendering**
-6. **Post-rendering**
+5. [**Rendering**](pipeline%3A-rendering)
+6. [**Post-rendering**](pipeline%3A-post-rendering)
