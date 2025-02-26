@@ -27,6 +27,6 @@ After retrieving the output node from the mapper, the expander can push it to th
 
 ---
 
-<sup id="f1">1</sup> User-defined functions are also dynamically stored into a volatile library.
+<sup id="f1">1</sup> User-defined functions are also dynamically stored into a volatile library. Native libraries (e.g. `stdlib`) load their functions via reflection instead.
 
 <sup id="f2">2</sup> Quarkdown is [dynamically typed](typing), while the native libraries are written in a statically typed language (Kotlin). When an argument-parameter binding is created, if the argument's type is dynamic, a conversion to its parameter's static type is performed via the `ValueFactory`. If the conversion fails, an error is thrown.
