@@ -31,7 +31,7 @@ Markdown recognizes two macro-categories of tokens: **block** tokens and **inlin
   A **formatted** _text_.
   ```
 
-To accomplish this separation, [two distinct lexers are supplied](https://github.com/iamgio/quarkdown/blob/main/core/src/main/kotlin/eu/iamgio/quarkdown/flavor/LexerFactory.kt): a block lexer and an inline lexer, which extract their corresponding tokens.
+To accomplish this separation, two distinct lexers are supplied: a block lexer and an inline lexer, which extract their corresponding tokens.
 
 **Function calls** are extracted both as blocks and inlines, with just a [few differences](syntax-of-a-function-call#block-vs-inline-function-calls) between them.
 
