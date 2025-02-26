@@ -2,7 +2,7 @@
 
 # Rendering
 
-> Main packages: `core.rendering`
+> Main packages: [`core.rendering`](https://github.com/iamgio/quarkdown/tree/main/core/src/main/kotlin/eu/iamgio/quarkdown/rendering)
 
 Once the AST is fully generated and enriched, it is time to translate it into a target format, such as HTML.
 
