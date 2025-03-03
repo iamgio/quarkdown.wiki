@@ -8,3 +8,4 @@ The `.pageformat` function configures the page format for `paged` and `slides` d
 | `orientation` | Whether width and height of the paper format (`size`) should be swapped. This defaults to `portrait` for `plain` and `paged` documents and to `landscape` for `slides`. | `portrait`, `landscape` |
 | `margin` | Blank space between page borders and content. | [`Sizes`](sizes#size-group-sizes), e.g. `1cm`, `15mm 30px`, `2in 1in 3in 2in` |
 | `columns` | Number of columns in each page.<br>If set to 2 or higher, the document has a [multi-column layout](multi%E2%80%90column-layout). | Positive integer |
+| `alignment` | Horizontal content alignment. | `start`, `center`, `end` |
