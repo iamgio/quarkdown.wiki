@@ -1,0 +1,18 @@
+The **project creator** is a CLI project wizard that makes it blazingly fast to set up a new Quarkdown project.
+
+**`quarkdown create [directory]`** launches the wizard and generates the project files in the given directory (it will be created if it doesn't exist). Not specifying a value for `directory` generates the files in the working directory.
+
+The following information will be prompted via standard input, unless the corresponding option is set via command-line arguments:
+
+| Data                      | Additional info                         | Corresponding option | Generated Quarkdown function |
+|---------------------------|-----------------------------------------|----------------------|------------------------------|
+| Project name              |                                         | `--name`             | [`.docname`](https://github.com/iamgio/quarkdown/wiki/document-metadata)                   |
+| Authors                   | Separated by commas                     | `--authors`          | [`.docauthors`](https://github.com/iamgio/quarkdown/wiki/document-metadata)                |
+| Document type             | `paged`/`slides`/`plain`                | `--type`             | [`.doctype`](https://github.com/iamgio/quarkdown/wiki/document-metadata)                   |
+| Document language         | [Valid language tag or English full name](https://github.com/iamgio/quarkdown/wiki/localization) | `--lang`             | [`.doclang`](https://github.com/iamgio/quarkdown/wiki/document-metadata)                   |
+| Color theme (unprompted)  |                                         | `--color-theme`      | [`.theme`](https://github.com/iamgio/quarkdown/wiki/themes)                     |
+| Layout theme (unprompted) |                                         | `--layout-theme`     | [`.theme`](https://github.com/iamgio/quarkdown/wiki/themes)                     |
+
+Additional options:
+- `--empty`: does not include sample initial content;
+- `--main-file`: sets the name of the main `.qmd` source file. Defaults to `main`.
