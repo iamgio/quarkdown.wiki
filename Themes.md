@@ -23,3 +23,10 @@ Some suggested combinations are:
 - `darko+minimal` (used by the [demo presentation](https://iamgio.eu/quarkdown/demo/))
 - `paperwhite+latex` (LaTeX look, great for `paged` documents)
 - `beaver+beamer` (Beamer look, great for academic-style presentations).
+
+# Contributing
+
+[Theme contributions](core/src/main/resources/render/theme) are welcome!
+
+Please make sure they work well with all the three document types before submitting.  
+The [Mock document](https://github.com/iamgio/quarkdown?tab=readme-ov-file#mock-document) is a great way to test themes.
