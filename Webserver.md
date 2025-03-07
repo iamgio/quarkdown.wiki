@@ -3,7 +3,7 @@ enabling automatic content reloading.
 
 > [!IMPORTANT]
 > A webserver is **mandatory** in order to show *paged* documents, because of a paged.js requirement.  
-> For that purpose, you can also use other servers, such as Visual Studio Code's *Live Preview*, if you prefer.
+> For that purpose, you can also use other webservers, such as Visual Studio Code's *Live Preview*, if you prefer.
 
 The server can be started via **`quarkdown start`**, with the following options:
 
