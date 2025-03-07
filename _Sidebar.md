@@ -1,3 +1,6 @@
+# Getting started
+- [Project creator](project-creator)
+
 # Markdown enhancements
 - [Figures](figure)
 - [Image size](image-size)
