@@ -1,4 +1,4 @@
-# Getting started
+# CLI tools
 - [Project creator](project-creator)
 - [Webserver](webserver)
 
