@@ -9,7 +9,7 @@ The following information will be prompted via standard input, unless the corres
 | Project name              |                                         | `--name`             | [`.docname`](https://github.com/iamgio/quarkdown/wiki/document-metadata)                   |
 | Authors                   | Separated by commas                     | `--authors`          | [`.docauthors`](https://github.com/iamgio/quarkdown/wiki/document-metadata)                |
 | Document type             | `paged`/`slides`/`plain`                | `--type`             | [`.doctype`](https://github.com/iamgio/quarkdown/wiki/document-metadata)                   |
-| Document language         | [Valid language tag or English full name](https://github.com/iamgio/quarkdown/wiki/localization) | `--lang`             | [`.doclang`](https://github.com/iamgio/quarkdown/wiki/document-metadata)                   |
+| Document language         | [Valid language tag or full name](https://github.com/iamgio/quarkdown/wiki/localization) | `--lang`             | [`.doclang`](https://github.com/iamgio/quarkdown/wiki/document-metadata)                   |
 | Color theme (unprompted)  |                                         | `--color-theme`      | [`.theme`](https://github.com/iamgio/quarkdown/wiki/themes)                     |
 | Layout theme (unprompted) |                                         | `--layout-theme`     | [`.theme`](https://github.com/iamgio/quarkdown/wiki/themes)                     |
 
