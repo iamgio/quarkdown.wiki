@@ -1,6 +1,7 @@
 # CLI tools
-- [Project creator](project-creator)
-- [Webserver](webserver)
+- [Compiler](cli%3A-compiler)
+- [Project creator](cli%3A-project-creator)
+- [Webserver](cli%3A-webserver)
 
 # Markdown enhancements
 - [Figures](figure)
