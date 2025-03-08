@@ -17,7 +17,15 @@ This document is called **.docname**!
 
 # Authors
 
-`.docauthors` takes a [Dictionary](dictionary) as its value, where each key is the author's name, while values are nested dictionaries with represent the author's information. No constraints are set and any information entry can be used.
+`.docauthors` sets the document's authors.
+
+```
+.docauthors
+  - John Doe
+  - Jane Doe
+```
+
+The function takes a [Dictionary](dictionary) as its value, where each key is the author's name, while values are nested dictionaries with represent the author's information. No constraints are set and any information entry can be used.
 
 ```
 .docauthors
@@ -29,15 +37,7 @@ This document is called **.docname**!
     - company: GitHub
 ```
 
-Information is not mandatory:
-
-```
-.docauthors
-  - John Doe
-  - Jane Doe
-```
-
-Calling the same function with no arguments returns the dictionary itself, which may for example be iterated on to automatically display the authors according to a certain layout. The following example takes advantage of *pair destructuring*:
+Calling the same function with no arguments returns the dictionary itself, which may for example be iterated on to automatically display the authors according to a certain layout. The following example takes advantage of *pair [destructuring](destructuring)*:
 
 ```
 .foreach {.docauthors} 
