@@ -29,7 +29,15 @@ This document is called **.docname**!
     - company: GitHub
 ```
 
-The same function with no arguments returns the dictionary itself, which may for example be iterated on to automatically display the authors according to a certain layout. The following example takes advantage of *pair destructuring*:
+Information is not mandatory:
+
+```
+.docauthors
+  - John Doe
+  - Jane Doe
+```
+
+Calling the same function with no arguments returns the dictionary itself, which may for example be iterated on to automatically display the authors according to a certain layout. The following example takes advantage of *pair destructuring*:
 
 ```
 .foreach {.docauthors} 
