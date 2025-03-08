@@ -11,8 +11,6 @@ The following types are destructurable:
 - [`Iterable`](iterable) (including [`Pair`](iterable#pair))
 - [`Dictionary`](dictionary) (as an iterable of pairs)
 
-For instance, when iterating via `.foreach`, if the elements are yet other iterables, using more than 1 lambda parameter lets the element be destructured into its components.  
-
 In the following example we define a [Dictionary](dictionary) and iterate over its destructured key-value components:
 
 ```markdown
