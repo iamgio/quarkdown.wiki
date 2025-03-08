@@ -25,7 +25,7 @@ This document is called **.docname**!
   - Jane Doe
 ```
 
-The function takes a [Dictionary](dictionary) as its value, where each key is the author's name, while values are nested dictionaries with represent the author's information. No constraints are set and any information entry can be used.
+The function takes a [Dictionary](dictionary) as its value, where each key is the author's name, while values are nested dictionaries which represent the author's information. No constraints are set and any information entry can be used.
 
 ```
 .docauthors
