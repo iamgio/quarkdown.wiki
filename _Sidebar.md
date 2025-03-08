@@ -91,7 +91,7 @@
 - [Media storage](media-storage)
 
 # Output
-- [PDF export](pdf-export)
+- [Exporting to PDF](pdf-export)
 
 # Inside Quarkdown
 - [How does Quarkdown work? *The pipeline*](pipeline)
