@@ -15,4 +15,4 @@ The following information will be prompted via standard input, unless the corres
 
 Additional options:
 - `--empty`: does not include sample initial content;
-- `--main-file`: sets the name of the main `.qmd` source file. Defaults to `main`.
+- `--main-file <name>`: sets the name of the main `.qmd` source file. Defaults to `main`.
