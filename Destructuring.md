@@ -9,7 +9,7 @@ The following functions currently support destructuring:
 
 The following types are destructurable:
 - [`Iterable`](iterable) (including [`Pair`](iterable#pair))
-- [`Dictionary`](dictionary) (as it is adapted to an iterable of pairs)
+- [`Dictionary`](dictionary) (as an iterable of pairs)
 
 For instance, when iterating via `.foreach`, if the elements are yet other iterables, using more than 1 lambda parameter lets the element be destructured into its components.  
 
