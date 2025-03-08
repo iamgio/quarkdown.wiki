@@ -17,7 +17,7 @@ This document is called **.docname**!
 
 # Authors
 
-`.docauthors` take a [Dictionary](dictionary) as its value, where each key is the author's name, while values are nested dictionaries with represent the author's information. No constraints are set and any information entry can be used.
+`.docauthors` takes a [Dictionary](dictionary) as its value, where each key is the author's name, while values are nested dictionaries with represent the author's information. No constraints are set and any information entry can be used.
 
 ```
 .docauthors
