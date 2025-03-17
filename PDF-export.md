@@ -1,5 +1,6 @@
-When running the Quarkdown [compiler](cli%3A-compiler) via `quarkdown c`, specifying the `--pdf` flag generates a PDF file.  
-Its content matches 1:1 with what the HTML output would render in the Chrome browser.
+When running the Quarkdown [compiler](cli%3A-compiler) via `quarkdown c`, specifying the `--pdf` flag generates a PDF file.
+
+The content of the PDF matches 1:1 with what the HTML output would render in the Chrome browser.
 
 # Requirements 
 
