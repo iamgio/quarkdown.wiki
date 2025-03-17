@@ -1,6 +1,7 @@
-When running the Quarkdown [compiler](cli%3A-compiler) via `quarkdown c`, specifying the `--pdf` flag generates a PDF file.
+When running Quarkdown's [compiler](cli%3A-compiler) via `quarkdown c`, specifying the **`--pdf`** flag generates a PDF file.
 
-The content of the PDF matches 1:1 with what the HTML output would render in the Chrome browser.
+- The content of the PDF matches 1:1 with what the HTML output would render in the Chrome browser.
+- All document types and features supported by the HTML target are also supported.
 
 ## Requirements 
 
@@ -8,9 +9,9 @@ In order to generate PDF files from HTML, the following dependencies are require
 - Node.js
 - npm (usually bundled with Node.js)
 
-The PDF generation is handled by [Puppeteer](https://pptr.dev). If uninstalled, Quarkdown will automatically install the latest version via npm.
+The PDF generation is handled by [Puppeteer](https://pptr.dev). If uninstalled, Quarkdown will automatically install the latest version via npm on the first run.
 
-## Options
+## Additional options
 
 - `--node-path <path>`: sets the path to the Node.js executable. Defaults to `node`.
 
