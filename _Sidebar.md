@@ -1,5 +1,6 @@
 # CLI tools
 - [Compiler](cli%3A-compiler)
+- [Exporting to PDF](pdf-export)
 - [Project creator](cli%3A-project-creator)
 - [Webserver](cli%3A-webserver)
 
@@ -89,9 +90,6 @@
 
 # Extra features
 - [Media storage](media-storage)
-
-# Output
-- [Exporting to PDF](pdf-export)
 
 # Inside Quarkdown
 - [How does Quarkdown work? *The pipeline*](pipeline)
