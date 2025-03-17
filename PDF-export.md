@@ -2,7 +2,7 @@ When running the Quarkdown [compiler](cli%3A-compiler) via `quarkdown c`, specif
 
 The content of the PDF matches 1:1 with what the HTML output would render in the Chrome browser.
 
-# Requirements 
+## Requirements 
 
 In order to generate PDF files from HTML, the following dependencies are required:
 - Node.js
@@ -10,7 +10,7 @@ In order to generate PDF files from HTML, the following dependencies are require
 
 The PDF generation is handled by [Puppeteer](https://pptr.dev). If uninstalled, Quarkdown will automatically install the latest version via npm.
 
-# Options
+## Options
 
 - `--node-path <path>`: sets the path to the Node.js executable. Defaults to `node`.
 
@@ -19,7 +19,7 @@ The PDF generation is handled by [Puppeteer](https://pptr.dev). If uninstalled, 
 - `--pdf-no-sandbox`: disables Chrome sandbox during PDF generation.
   This is potentially unsafe and should be used only when strictly needed.
 
-# Exporting manually (legacy way)
+## Exporting manually (legacy way)
 
 An HTML artifact can be exported to PDF via the **in-browser print** feature (`CTRL/CMD + P`). 
 
