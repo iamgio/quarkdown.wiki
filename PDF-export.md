@@ -9,7 +9,7 @@ In order to generate PDF files from HTML, the following dependencies are require
 - Node.js
 - npm (usually bundled with Node.js)
 
-The PDF generation is handled by [Puppeteer](https://pptr.dev). If uninstalled, Quarkdown will automatically install the latest version via npm on the first run.
+The PDF generation is handled by [Puppeteer](https://pptr.dev). If not installed, Quarkdown will automatically install the latest version via npm on the first run.
 
 ## Additional options
 
