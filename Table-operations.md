@@ -8,7 +8,7 @@ The **`.tablesort`** function sorts a table based on the values of a specific co
 | `order` | Sorting order. | `ascending` (default), `descending` |
 
 ```
-.tablesort {2} {descending}
+.tablesort {2} order:{descending}
     | Name | Age | City |
     |------|-----|------|
     | John | 25  | NY   |
@@ -59,7 +59,7 @@ The **`.tablefilter`** function keeps or removes rows based on the values of a s
 
 # Compute/aggregate columns
 
-Computes the cells in a column and appends the result to a new row.
+The **`.tablecompute`** function computes the cells in a column and appends the result to a new row.
 
 | Parameter | Description | Accepts |
 |-----------|-------------|---------|
@@ -86,3 +86,39 @@ See [*Iterable*](iterable) to learn more about available operations on collectio
 > | Mike | 19  | CHI  |
 > |      | 25  |      |
 > ```
+
+&nbsp;
+
+# Composition
+
+Multiple table operations can be chained. The order of the operations goes from inner to outer:
+
+```
+.tablecompute {2} {@lambda x: .x::average::round}
+    .tablesort {2}
+        | Name | Age | City |
+        |------|-----|------|
+        | John | 25  | NY   |
+        | Lisa | 32  | LA   |
+        | Mike | 19  | CHI  |
+```
+> Result:
+> ```
+> | Name | Age | City |
+> |------|-----|------|
+> | Mike | 19  | CHI  |
+> | John | 25  | NY   |
+> | Lisa | 32  | LA   |
+> |      | 25  |      |
+> ```
+
+&nbsp;
+
+# Versatility
+
+Table operations can affect not only plain Markdown tables, but also any kind of table including those [loaded from CSV](file-data#table-from-csv).
+
+```
+.tablesort {2} order:{descending}
+    .csv {people.csv}
+```
