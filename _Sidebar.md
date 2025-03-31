@@ -54,6 +54,7 @@
 - [Let](let)
 - [Destructuring](destructuring)
 - [String manipulation](string-manipulation)
+- [Table manipulation](table-manipulation): sort rows, compute columns, and more
 - Generators
   - [Table](table-generator)
 
