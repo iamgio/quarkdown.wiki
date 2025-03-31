@@ -37,7 +37,7 @@ The **`.tablefilter`** function keeps or removes rows based on the values of a s
 | Parameter | Description | Accepts |
 |-----------|-------------|---------|
 | `column` | Index of the column, starting from 1. | 1 to number of columns. |
-| `filter` | Lambda that returns whether each row should be kept, with the value of its cell in the corresponding column as input. | [Dynamic](typing)->[Boolean](boolean) [lambda](lambda) |
+| `filter` | Lambda that returns whether each row should be kept, with the value of its cell in the corresponding column as input. | [`Dynamic`](typing)→[`Boolean`](boolean) [lambda](lambda) |
 
 ```
 .tablefilter {2} {@lambda x: .x::isgreater {20}}
@@ -64,7 +64,7 @@ The **`.tablecompute`** function computes the cells in a column and appends the 
 | Parameter | Description | Accepts |
 |-----------|-------------|---------|
 | `column` | Index of the column, starting from 1. | 1 to number of columns. |
-| `compute` | Lambda that returns the computed value, with the collection of the cells in the column as input. | [Iterable](iterable)->[Dynamic](typing) [lambda](lambda) |
+| `compute` | Lambda that returns the computed value, with the collection of the cells in the column as input. | [`Iterable`](iterable)→[`Dynamic`](typing) [lambda](lambda) |
 
 See [*Iterable*](iterable) to learn more about available operations on collections.
 
