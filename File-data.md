@@ -31,10 +31,11 @@ The strategy used for open ranges is defined as follows:
 
 # Table from CSV
 
-The **`.csv {path}`** function loads a table from a CSV file. The parsing is delegated to the [kotlin-csv](https://github.com/jsoizo/kotlin-csv) library.
-
+The **`.csv {path}`** function loads a table from a CSV file.
 The first row of the CSV file is always used as the header row.
 
 ```
 .csv {people.csv}
 ```
+
+Tables loaded from CSV can also be manipulated: see [*Table manipulation*](table-manipulation) for more.
