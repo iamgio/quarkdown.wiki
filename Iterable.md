@@ -51,3 +51,5 @@ The following operations on iterables are valid (note that indexes start at 1):
 - `.second {iterable}`
 - `.third {iterable}`
 - `.last {iterable}`
+- `.sumall {iterable}`: the sum of all numeric elements.
+- `.average {iterable}`: the average of all numeric elements.
