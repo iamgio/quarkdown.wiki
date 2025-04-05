@@ -13,7 +13,7 @@ Let $ \overline v = \frac {\Delta x} {\Delta t} $ be the **average velocity** of
 
 # One-line block
 
-Block formulas are usually visually centered, and can be created as with inline ones, as long as it's isolated from other inline content:
+Block formulas are usually visually centered and share the same syntax as the inline ones, but need to be isolated from other content:
 
 ```latex
 The following function is a **Fourier Transform**:
