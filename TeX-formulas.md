@@ -11,6 +11,8 @@ Let $ \overline v = \frac {\Delta x} {\Delta t} $ be the **average velocity** of
 > <img width="450" alt="Inline result" src="https://github.com/user-attachments/assets/953f537f-7fd4-4ab8-85f1-7c6d87f701fb">
 
 
+&nbsp;
+
 # One-line block
 
 Block formulas are usually visually centered and share the same syntax as the inline ones, but need to be isolated from other content:
@@ -31,6 +33,8 @@ $ F(u) = \int^{+\infty}_{-\infty} f(x) e^{-i 2\pi x} dx $
 > ```
 >> <img width="750" alt="Invalid one-line block" src="https://github.com/user-attachments/assets/e8d4e8d6-69b1-4083-8ded-68e399d8344f">
 
+&nbsp;
+
 # Multiline block
 
 A block formula can span over multiple lines thanks to a syntax similar to fenced code blocks, though using three `$` symbols as delimiters:
@@ -45,3 +49,9 @@ f(x) =
 $$$
 ```
 > <img width="750" alt="Multiline block result" src="https://github.com/user-attachments/assets/c282aff0-19f0-41ae-ab71-41b6f7865710">
+
+&nbsp;
+
+# Macros
+
+Quarkdown supports the creation of TeX macros via the `.texmacro` function. See [*TeX macros*](tex-macros) for more information.
