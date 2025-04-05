@@ -20,6 +20,8 @@ Along with images, any other content can become floating:
 .float {end}
     .box {Hello} type:{warning}
         Floating!
+
+.loremipsum
 ```
 
 <img width="600" alt="Floating box" src="https://github.com/user-attachments/assets/ab90b7aa-96c5-4ace-b54b-7161f82dc260" />
