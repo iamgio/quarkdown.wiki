@@ -40,6 +40,7 @@
 - [Stacks](stacks) (row, column, grid)
 - [Container](container)
 - [Align](align)
+- [Float](float)
 - [Clip](clip)
 - [Box](box)
 - [Collapsible](collapsible)
