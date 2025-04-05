@@ -1,4 +1,4 @@
-Quarkdown natively supports TeX math equations and formulas. When rendering to HTML, this feature is powered by [MathJax](https://www.mathjax.org).
+Quarkdown natively supports TeX math equations and formulas. When rendering to HTML, this feature is powered by [KaTeX](https://www.katex.org).
 
 
 # Inline
