@@ -61,6 +61,7 @@
 ### Utilities
 - [Advanced text formatting](text)
 - [Advanced code block](code)
+- [TeX macros](tex-macros)
 
 ### Slides
 - [Slides configuration](slides-configuration)
