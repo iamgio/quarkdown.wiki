@@ -21,9 +21,9 @@
   - [Block vs. inline calls](syntax-of-a-function-call#block-vs-inline-function-calls)
 - [Declaring functions](declaring-functions)
 - [Dynamic typing](typing)
-- [Localization](localization)
 - [Including other Quarkdown files](including-other-quarkdown-files)
 - [Importing external libraries](importing-external-libraries)
+- [Localization](localization)
 
 ### Setting up
 - [Document metadata](document-metadata)
