@@ -4,16 +4,22 @@ The first step is to set the document language via [**`.doclang {locale}`**](doc
 
 `locale` can be represented as either a case-insensitive English full name (e.g. `English`, `Italian`, `French (Canada)`) or a IETF BCP 47 language tag (e.g. `en`, `it`, `fr-CA`).
 
+&nbsp;
+
 # Built-in localization
 
-The stdlib exposes a [look-up localization table](https://github.com/iamgio/quarkdown/blob/main/stdlib/src/main/resources/lib/localization.qmd) that allows localizing many built-in aspects of Quarkdown, such as [quote types](quote-types), [numbering](numbering) captions, and [table of contents](table-of-contents) title.
+Quarkdown's built-in libraries expose localization tables that allow localization of elements such as [quote types](quote-types), [numbering](numbering) captions, and [table of contents](table-of-contents) title.
 
 > [!NOTE]
-> The currently supported locales are **English and Italian**, with more coming soon (contributions are welcome).
+> The currently supported locales are **English and Italian**, with more coming soon.
+>
+> Contributions to support new locales are welcome:
+> - [stdlib](https://github.com/iamgio/quarkdown/blob/main/stdlib/src/main/resources/lib/localization.qmd)
+> - [paperlib](https://github.com/iamgio/quarkdown/blob/main/libs/src/main/resources/paper.qmd) 
+
+&nbsp;
 
 # Creating your own localized strings
-
-This feature might be widely useful to library makers.
 
 Imagine a function `.theorem` that displays the paragraph name **`Theorem. `**, LaTeX style:
 
@@ -29,9 +35,7 @@ Imagine a function `.theorem` that displays the paragraph name **`Theorem. `**, 
 
 <br>
 
-This is great if you're making it for your own English document, but what if you're making a library for everyone to use? You'd need to support multiple languages.
-
-### Localization table
+This is great if you're making it for your own English document, but what if you're making a library for everyone to use? You'd need to support multiple languages. This is where *localization tables* come in.
 
 The `.localization {name}` function defines a new **localization table** associated with a unique name.
 Its body parameter accepts a particular Markdown unordered list that, in Quarkdown, is called a [*dictionary*](dictionary).
@@ -47,8 +51,6 @@ The locale names follow the same rules as the ones from `.doclang`, hence they c
     - theorem: Teorema
 ```
 
-### Localizing
-
 As long as `.doclang` is set, the localized string can be accessed via `.localize {table:key}`, in this case `.localize {mylib:theorem}`.
 
 The previous function would now look like this:
@@ -59,3 +61,27 @@ The previous function would now look like this:
 
 .theorem This is my theorem...
 ```
+
+&nbsp;
+
+# Extending an existing localization table
+
+If your locale is not yet supported by Quarkdown and you're unable to contribute to the project, it is still possible to extend the built-in localization tables for your document.
+
+When calling `.localization {name}`, an additional **`merge:{yes}** argument will cause the localization table with the given name to be extended with the new user-provided one. Any conflicting entries will be replaced by the new ones.
+
+For instance, [typed boxes](box) feature a localized title by default, such as *Warning* for a warning-typed box.
+If the document locale is not supported, the title will be missing.  
+In order to extend the built-in localization with box titles in Canadian French, the following approach can be used:
+
+```
+.localization {std} merge:{yes}
+    - fr-CA
+      - warning: Avertissement
+      - error: Erreur
+      ...
+```
+
+After that, assuming Canadian French is set in `.doclang`, the new entries will be available to the `.box` function.
+
+Built-in table names and entries are listed in this page's [*Built-in localization*](#built-in-localization).
