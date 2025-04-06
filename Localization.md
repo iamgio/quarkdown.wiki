@@ -64,7 +64,7 @@ The previous function would now look like this:
 
 &nbsp;
 
-# Extending an existing localization table
+# Extending a built-in localization table
 
 If your locale is not yet supported by Quarkdown and you're unable to contribute to the project, it is still possible to extend the built-in localization tables for your document.
 
