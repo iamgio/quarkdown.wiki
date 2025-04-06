@@ -68,7 +68,7 @@ The previous function would now look like this:
 
 If your locale is not yet supported by Quarkdown and you're unable to contribute to the project, it is still possible to extend the built-in localization tables for your document.
 
-When calling `.localization {name}`, an additional **`merge:{yes}** argument will cause the localization table with the given name to be extended with the new user-provided one. Any conflicting entries will be replaced by the new ones.
+When calling `.localization {name}`, an additional **`merge:{yes}`** argument will cause the localization table with the given name to be extended with the new user-provided one. Any conflicting entries will be replaced by the new ones.
 
 For instance, [typed boxes](box) feature a localized title by default, such as *Warning* for a warning-typed box.
 If the document locale is not supported, the title will be missing.  
