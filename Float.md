@@ -24,5 +24,5 @@ Along with images, any other content can become floating:
 .loremipsum
 ```
 
-<img width="600" alt="Floating box" src="https://github.com/user-attachments/assets/ab90b7aa-96c5-4ace-b54b-7161f82dc260" />
+<img width="600" alt="Floating box" src="https://github.com/user-attachments/assets/e3921535-4b0a-4a1f-a041-f8d75646567e" />
 
