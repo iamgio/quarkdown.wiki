@@ -91,6 +91,9 @@
 # Built-in libraries
 - [Paper](paper-library): abstract, definitions, theorems, and more
 
+# Native content
+- [HTML](html)
+
 # Extra features
 - [Media storage](media-storage)
 
