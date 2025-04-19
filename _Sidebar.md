@@ -59,6 +59,9 @@
 - Generators
   - [Table](table-generator)
 
+### Charts and diagrams
+- [Mermaid diagrams](mermaid-diagrams)
+
 ### Utilities
 - [Advanced text formatting](text)
 - [Advanced code block](code)
