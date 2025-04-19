@@ -1,6 +1,6 @@
-Quarkdown offers full Mermaid interoperability via the **`.mermaid`** block function, bringing the power of Mermaid diagrams and charts into your documents.
+Quarkdown offers full Mermaid interoperability via the **`.mermaid`** block function, bringing Mermaid diagrams and charts into your documents.
 
-Its block parameter accepts the Mermaid code content. Please refer to [Mermaid's documentation](https://mermaid.js.org/intro/) for information about its syntax.
+Its block parameter accepts the Mermaid code content. Please refer to [Mermaid's documentation](https://mermaid.js.org/intro/) for information about its powerful syntax to create flowcharts, pie charts, class and sequence diagrams, and many more. 
 
 ```
 .mermaid
