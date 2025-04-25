@@ -13,6 +13,10 @@ A value is destructured into `N` components if all the following conditions are 
 
 When the lambda argument is destructured, the operation is performed on its components rather than the element itself.
 
+&nbsp;
+
+# Example: `.foreach`
+
 In the following example we define a [Dictionary](dictionary) and iterate over its destructured key-value components:
 
 ```markdown
@@ -26,5 +30,35 @@ In the following example we define a [Dictionary](dictionary) and iterate over i
     key value: <!-- 2 lambda parameters = each pair is destructured into its 2 components -->
     **.key** has value **.value**
 ```
+> **a** has value **1**
+>
+> **b** has value **2**
+>
+> **c** has value **3**
 
-<img width="650" alt="Destructuring" src="https://github.com/user-attachments/assets/e0b6e812-04cf-4d38-8241-e77c74e5f848" />
+&nbsp;
+
+# Example: `.sorted`
+
+In the following example we define a [Dictionary](dictionary) and iterate over its destructured key-value components via `.foreach`,
+only after sorting it by value via `.sorted`, which takes a lambda that defines the ordering criteria.
+
+> [!NOTE]
+> Remember that `@lambda` is required when declaring an [inline lambda](lambda#inline-lambda).
+
+```markdown
+.var {mydictionary}
+    .dictionary
+        - a: 3
+        - b: 1
+        - c: 2
+
+.foreach {.mydictionary::sorted by:{@lambda name value: .value}}
+   name value:
+   .name
+```
+> b
+>
+> c
+>
+> a
