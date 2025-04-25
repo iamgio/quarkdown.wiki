@@ -1,3 +1,5 @@
+The following functions can manipulate any kind of table, including those [loaded from CSV](https://github.com/iamgio/quarkdown/wiki/file-data#table-from-csv).
+
 # Sort rows
 
 The **`.tablesort`** function sorts a table based on the values of a specific column.
@@ -23,10 +25,6 @@ The **`.tablesort`** function sorts a table based on the values of a specific co
 > | John | 25  | NY   |
 > | Mike | 19  | CHI  |
 > ```
-
-**Notes**:
-- Uses column values as sorting keys.
-- Works with nested/generated tables (e.g., from `csv`).
 
 &nbsp;
 
@@ -122,3 +120,51 @@ Table operations can affect not only plain Markdown tables, but also any kind of
 .tablesort {2} order:{descending}
     .csv {people.csv}
 ```
+
+&nbsp;
+
+# Retrieve columns
+
+The **`.tablecolumn`** function extracts values from the cells of a specific column, and returns them as an [Iterable](iterable).
+
+| Parameter | Description | Accepts |
+|-----------|-------------|---------|
+| `column` | Index of the column, starting from 1. | 1 to number of columns. |
+
+```
+.var {values}
+    .tablecolumn {2}
+        | Name | Age | City |
+        |------|-----|------|
+        | John | 25  | NY   |
+        | Lisa | 32  | LA   |
+        | Mike | 19  | CHI  |
+
+.values::first
+```
+> Result: `25`
+
+&nbsp;
+
+Additionally, the **`.tablecolumns`** function returns all the columns from the table, as an iterable of iterables.
+This is more efficient in case you need to access multiple columns from the same table.
+
+```
+.var {columns}
+    .tablecolumn
+        | Name | Age | City |
+        |------|-----|------|
+        | John | 25  | NY   |
+        | Lisa | 32  | LA   |
+        | Mike | 19  | CHI  |
+
+.foreach {.columns}
+  col:
+  .col::first
+```
+> Result:
+> ```
+> John
+> 25
+> NY
+> ```
