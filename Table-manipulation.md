@@ -1,4 +1,14 @@
-The following functions can manipulate any kind of table, including those [loaded from CSV](https://github.com/iamgio/quarkdown/wiki/file-data#table-from-csv).
+The following table operations can affect not only plain Markdown tables, but also any kind of table including those [loaded from CSV](file-data#table-from-csv).
+
+<details>
+<summary>CSV example</summary>
+
+```
+.tablesort {2} order:{descending}
+    .csv {people.csv}
+```
+
+</details>
 
 # Sort rows
 
@@ -109,17 +119,6 @@ Multiple table operations can be chained. The order of the operations goes from 
 > | Lisa | 32  | LA   |
 > |      | 25  |      |
 > ```
-
-&nbsp;
-
-# Versatility
-
-Table operations can affect not only plain Markdown tables, but also any kind of table including those [loaded from CSV](file-data#table-from-csv).
-
-```
-.tablesort {2} order:{descending}
-    .csv {people.csv}
-```
 
 &nbsp;
 
