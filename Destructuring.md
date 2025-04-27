@@ -41,7 +41,7 @@ In the following example we define a [Dictionary](dictionary) and iterate over i
 # Example: `.sorted`
 
 In the following example we define a [Dictionary](dictionary) and iterate over its destructured key-value components via `.foreach` as in the previous example,
-but only after sorting its entries by value via `.sorted`, which takes a lambda that defines the ordering criteria.
+but only after sorting its entries by value via [`.sorted`](iterable#operations), which takes a lambda that defines the ordering criteria.
 
 > [!NOTE]
 > Remember that `@lambda` is required when declaring an [inline lambda](lambda#inline-lambda).
