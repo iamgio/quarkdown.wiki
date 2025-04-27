@@ -64,8 +64,8 @@ Assuming `myiterable` to be an iterable, the following operations via `.myiterab
 - `third`
 - `last`
 - `size`
-- `sumall`: the sum of all numeric elements;
-- `average`: the average of all numeric elements;
+- `sumall`
+- `average`
 - `distinct`
 - `sorted {by?}`
 - `reversed`
