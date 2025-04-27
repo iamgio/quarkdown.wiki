@@ -1,4 +1,4 @@
-The **`.xychart`** function allows plotting 2D line/bar charts in a pure, flexible Quarkdown fashion, through the power of [Mermaid](mermaid-diagrams) under the hood.
+The **`.xychart`** function allows plotting 2D line/bar charts in a pure, flexible Quarkdown fashion, through the power of [Mermaid](mermaid-diagrams).
 
 All its parameters, except for `values`, are optional.
 
