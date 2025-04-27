@@ -83,7 +83,7 @@ TODO img
 
 ## From iterations
 
-Quarkdown [loops](loops) return an iterable with the result of each iteration, making it a suitable input for `values`, especially in combination with [math](math) functions.
+Quarkdown [loops](loops) return an iterable with the result of each iteration, making them a suitable input for `values`, especially in combination with [math](math) functions.
 
 ```
 .xychart
@@ -99,3 +99,11 @@ TODO img
 &nbsp;
 
 # Numerical ranges
+
+`xrange` and `yrange` define the boundaries of the visible area of the chart, via the usual `x..y` [Range](range) syntax.
+
+The range may also be open on either end, or both.
+- If open on the left end, the range starts from the minimum value among the plotted points.
+- If open on the right end, the range ends at the maximum value among the plotted points.
+
+For instance, `..` (infinite) is the default range, which shows the area between the minimum and maximum values.
