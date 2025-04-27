@@ -14,6 +14,16 @@ All its parameters, except for `values`, are optional.
 | `caption`   | Caption. If present, the chart is [numbered](numbering) as a figure.       | String                  |
 | `values`    | Y values to plot. | <ul><li>[Iterable](iterable) of points (single line)</li><li>Iterable of iterables of points (multiple lines)</li></ul> |
 
+### Axis ranges
+
+`xrange` and `yrange` define the boundaries of the visible area of the chart, through the usual `x..y` [Range](range) syntax.
+
+The range may also be open on either end, or both.
+- If open on the left end, the range starts from the minimum value among the plotted points.
+- If open on the right end, the range ends at the maximum value among the plotted points.
+
+For instance, `..` (infinite) is the default range, which shows the area between the minimum and maximum values.
+
 &nbsp;
 
 # Possible input sources
@@ -23,31 +33,38 @@ All its parameters, except for `values`, are optional.
 `values` can be represented by a Markdown list, just like all iterables.
 
 ```
-.xychart bars:{yes}
+.xychart bars:{yes} x:{Months} y:{Revenue} yrange:{100..}
   - 250
   - 500
   - 350
-  - 200
+  - 450
+  - 400
+  - 500
+  - 600
 ```
 
-TODO img
+<img width="600" alt="Simple list" src="https://github.com/user-attachments/assets/8521d32f-fb23-491c-956c-07615e53807a" />
+
+&nbsp;
 
 In case of nested lists (iterable of iterables), multiple lines will be plotted:
 
 ```
-.xychart
+.xychart x:{Months} y:{Revenue}
   - - 250
     - 500
     - 350
-    - 200
+    - 450
+    - 400
 
   - - 400
     - 150
-    - 250
+    - 200
+    - 400
     - 450
 ```
 
-TODO img
+<img width="600" alt="Nested lists" src="https://github.com/user-attachments/assets/6c92df85-f98e-480e-9740-6a1b32298530" />
 
 &nbsp;
 
@@ -72,12 +89,12 @@ Additionally, the first column of the table is used as a set of categorical tags
     .tablecolumns
         .csv {data.csv}
 
-.xychart xtags:{.columns::first}
+.xychart xtags:{.columns::first} x:{Years} y:{Sales}
     .columns::second
     .columns::third
 ```
 
-TODO img
+<img width="600" alt="CSV" src="https://github.com/user-attachments/assets/dddae1c0-cded-483a-9c84-8b59096d1880" />
 
 &nbsp;
 
@@ -87,23 +104,11 @@ Quarkdown [loops](loops) return an iterable with the result of each iteration, m
 
 ```
 .xychart
-    .repeat {.n}
+    .repeat {100}
         .1::pow {2}::divide {100}
     
-    .repeat {.n}
+    .repeat {100}
         .1::logn::multiply {10}
 ```
 
-TODO img
-
-&nbsp;
-
-# Numerical ranges
-
-`xrange` and `yrange` define the boundaries of the visible area of the chart, via the usual `x..y` [Range](range) syntax.
-
-The range may also be open on either end, or both.
-- If open on the left end, the range starts from the minimum value among the plotted points.
-- If open on the right end, the range ends at the maximum value among the plotted points.
-
-For instance, `..` (infinite) is the default range, which shows the area between the minimum and maximum values.
+<img width="600" alt="Loop" src="https://github.com/user-attachments/assets/c27f6f8f-fb38-4d97-81ac-46da19b719e3" />
