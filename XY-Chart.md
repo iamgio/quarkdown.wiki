@@ -1,4 +1,4 @@
-The **`.xychart`** function allows plotting charts in a pure, flexible Quarkdown fashion.
+The **`.xychart`** function allows plotting charts in a pure, flexible Quarkdown fashion, through the power of [Mermaid](mermaid-diagrams) under the hood.
 
 All its parameters, except for `values`, are optional.
 
