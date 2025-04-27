@@ -45,7 +45,7 @@ Nested collections can be represented by nested Markdown lists as well:
 
 A pair is an iterable of two values.
 
-It may be created via **`.pair {first} {second}`** or retrieved from a [Dictionary](dictionary)'s entry.
+It may be created via **`.pair {first} {second}`** or retrieved as a [Dictionary](dictionary) entry.
 
 ## Dictionary
 
