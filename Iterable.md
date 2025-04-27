@@ -1,17 +1,10 @@
 Iterable values are ordered lists or unordered set that can be iterated through a [loop](loops).
 
-Iterables can be destructured: see [*Destructuring*](destructuring) for more.
+Iterables can also be destructured: see [*Destructuring*](destructuring) for more.
 
-# Types 
+## Collection
 
-## Markdown list
-
-An ordered or unordered Markdown list is automatically converted to an ordered iterable.
-
-> [!NOTE]
-> This feature is currently limited:
-> - The text content of each item is used as a [dynamic value](typing), allowing it to be adapted to any other type as invocation time;
-> - Nested lists are not supported.
+An ordered or unordered Markdown list is automatically converted to an ordered collection.
 
 ```markdown
 .var {letters}
@@ -20,13 +13,33 @@ An ordered or unordered Markdown list is automatically converted to an ordered i
   - C
 
 .foreach {.letters}
-  .lowercase {.1}
+  .1::lowercase
 ```
 > a
 >
 > b
 >
 > c
+
+Nested collections can be represented by nested Markdown lists as well:
+
+```markdown
+.var {letters}
+  - - A
+    - B
+  - - C
+    - D
+  - - E
+    - F
+
+.foreach {.letters}
+  .1::first
+```
+> A
+>
+> C
+>
+> E
 
 ## Pair
 
@@ -44,12 +57,18 @@ An integer [`Range`](range) is a valid ordered iterable value.
 
 # Operations
 
-The following operations on iterables are valid (note that indexes start at 1):
-- `.getat {index} {iterable}`
-- `.getat {index} {iterable} {orelse}` (fallback value if the index is out of bounds)
-- `.first {iterable}`
-- `.second {iterable}`
-- `.third {iterable}`
-- `.last {iterable}`
-- `.sumall {iterable}`: the sum of all numeric elements.
-- `.average {iterable}`: the average of all numeric elements.
+Assuming `myiterable` to be an iterable, the following operations via `.myiterable::operation` are valid. Note that indexes start at 1.
+- `getat {index} {orelse?}`
+- `first`
+- `second`
+- `third`
+- `last`
+- `size`
+- `sumall`: the sum of all numeric elements;
+- `average`: the average of all numeric elements;
+- `distinct`
+- `sorted {by?}`
+- `reversed`
+- `groupvalues`
+
+For a complete reference and documentation, please check the [`Collection` stdlib module](https://github.com/iamgio/quarkdown/blob/main/stdlib/src/main/kotlin/eu/iamgio/quarkdown/stdlib/Collection.kt).
