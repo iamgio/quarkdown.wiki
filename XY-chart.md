@@ -100,7 +100,7 @@ Additionally, the first column of the table is used as a set of categorical tags
 
 ## From iterations
 
-Quarkdown [loops](loops) return an iterable with the result of each iteration, making them a suitable input for `values`, especially in combination with [math](math) functions.
+Quarkdown [loops](loops) return an iterable containing the result of each iteration, making them a suitable input for `values`, especially in combination with [math](math) functions.
 
 ```
 .xychart
