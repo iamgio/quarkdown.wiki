@@ -60,6 +60,7 @@
   - [Table](table-generator)
 
 ### Charts and diagrams
+- [XY chart](xy-chart)
 - [Mermaid diagrams](mermaid-diagrams)
 
 ### Utilities
