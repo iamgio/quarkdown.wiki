@@ -1,7 +1,7 @@
 # For-each
 
 The main type of loop is provided by the **`.foreach`** function, which accepts:
-1. An [`Iterable`](iterable) value ([`Range`](range) is iterable as well);
+1. An [`Iterable`](iterable) value;
 2. A 1-parameter lambda block, where the argument is the current item being iterated.
 
 ```markdown
@@ -44,10 +44,11 @@ Any iterable value is accepted. Here we use a Markdown list:
 ```
 > <img width="600" alt="Result 2" src="https://github.com/user-attachments/assets/cd176eba-1d45-4d7a-aec9-4ec58714dd84">
 
+See [*Iterable*](iterable) for all possible ways of defining an iterable value.
 
 &nbsp;
 
-The type of iterated elements is preserved (see *[Typing](typing)* for more):
+The type of iterated elements is preserved (see [*Typing*](typing) for more):
 
 ```markdown
 .row alignment:{spacearound}
