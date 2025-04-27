@@ -57,8 +57,8 @@ An integer [`Range`](range) is a valid ordered iterable value.
 
 # Operations
 
-Assuming `myiterable` to be an iterable, the following operations via `.myiterable::operation` are valid. Note that indexes start at 1.
-- `getat {index} {orelse?}`
+Assuming `myiterable` to be an iterable, the following operations via `.myiterable::operation` are valid.
+- `getat {index} {orelse?}` (note that indexes start at 1)
 - `first`
 - `second`
 - `third`
