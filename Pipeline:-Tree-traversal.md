@@ -2,7 +2,7 @@
 
 # Tree traversal
 
-> Main packages: [`core.ast.iterator`](https://github.com/iamgio/quarkdown/tree/main/core/src/main/kotlin/eu/iamgio/quarkdown/ast/iterator), [`core.context.hooks`](https://github.com/iamgio/quarkdown/tree/main/core/src/main/kotlin/eu/iamgio/quarkdown/context/hooks)
+> Main packages: [`core.ast.iterator`](https://github.com/iamgio/quarkdown/tree/main/quarkdown-core/src/main/kotlin/eu/iamgio/quarkdown/ast/iterator), [`core.context.hooks`](https://github.com/iamgio/quarkdown/tree/main/quarkdown-core/src/main/kotlin/eu/iamgio/quarkdown/context/hooks)
 
 After the function calls have been expanded, the AST is traversed depth-first to gather enriched information about the document, such as:
 - Heading hierarchy, used for the [table of contents](table-of-contents);
