@@ -22,4 +22,4 @@ Handling complex math is particularly effective when used in combination with [f
 
 &nbsp;
 
-Please refer to stdlib's [`Math`](https://github.com/iamgio/quarkdown/blob/main/stdlib/src/main/kotlin/eu/iamgio/quarkdown/stdlib/Math.kt) for a complete list of available functions.
+Please refer to stdlib's [`Math`](https://github.com/iamgio/quarkdown/blob/main/quarkdown-stdlib/src/main/kotlin/eu/iamgio/quarkdown/stdlib/Math.kt) for a complete list of available functions.
