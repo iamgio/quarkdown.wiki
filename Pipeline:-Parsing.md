@@ -2,7 +2,7 @@
 
 # Parsing
 
-> Main packages: [`core.parser`](https://github.com/iamgio/quarkdown/tree/main/core/src/main/kotlin/eu/iamgio/quarkdown/parser), [`core.ast`](https://github.com/iamgio/quarkdown/tree/main/core/src/main/kotlin/eu/iamgio/quarkdown/ast)
+> Main packages: [`core.parser`](https://github.com/iamgio/quarkdown/tree/main/quarkdown-core/src/main/kotlin/eu/iamgio/quarkdown/parser), [`core.ast`](https://github.com/iamgio/quarkdown/tree/main/quarkdown-core/src/main/kotlin/eu/iamgio/quarkdown/ast)
 
 Going on with our metaphor introduced in [Lexing](pipeline%3A-lexing), once the nouns, verbs and adjectives are extracted from a sentence, our brain is responsible for linking them together to build some information out of it.
 
