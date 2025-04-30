@@ -2,7 +2,7 @@
 
 # Post-rendering
 
-> Main packages: [`core.rendering`](https://github.com/iamgio/quarkdown/tree/main/quarkdown-core/src/main/kotlin/eu/iamgio/quarkdown/rendering), [`core.template`](https://github.com/iamgio/quarkdown/tree/main/quarkdown-core/src/main/kotlin/eu/iamgio/quarkdown/template) [`core.pipeline.output`](https://github.com/iamgio/quarkdown/tree/main/quarkdown-core/src/main/kotlin/eu/iamgio/quarkdown/pipeline/output), [`resources/core.render`](https://github.com/iamgio/quarkdown/tree/main/quarkdown-core/src/main/resources/render)
+> Main packages: [`core.rendering`](https://github.com/iamgio/quarkdown/tree/main/quarkdown-core/src/main/kotlin/com/quarkdown/core/rendering), [`core.template`](https://github.com/iamgio/quarkdown/tree/main/quarkdown-core/src/main/kotlin/com/quarkdown/core/template) [`core.pipeline.output`](https://github.com/iamgio/quarkdown/tree/main/quarkdown-core/src/main/kotlin/com/quarkdown/core/pipeline/output), [`resources/core.render`](https://github.com/iamgio/quarkdown/tree/main/quarkdown-core/src/main/resources/render)
 
 Obtained the translation of the AST to the target format from the [Renderer](pipeline%3A-renderer), you might notice it is not enough to display to the user. Considering the HTML format, that is just the content that would go inside `<body>`, but everything else is missing: metadata, styling, and possibly a runtime.
 
