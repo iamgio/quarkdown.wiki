@@ -2,7 +2,7 @@
 
 # Function call expansion
 
-> Main packages: [`core.function`](https://github.com/iamgio/quarkdown/tree/main/quarkdown-core/src/main/kotlin/eu/iamgio/quarkdown/function)
+> Main packages: [`core.function`](https://github.com/iamgio/quarkdown/tree/main/quarkdown-core/src/main/kotlin/com/quarkdown/core/function)
 
 Among the nodes generated from the [Parsing](pipeline%3A-parsing) stage, those of type `FunctionCallNode(context, name, arguments)` represent [function calls](syntax-of-a-function-call).
 
