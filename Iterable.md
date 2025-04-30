@@ -71,4 +71,4 @@ Assuming `myiterable` to be an iterable, the following operations via `.myiterab
 - `reversed`
 - `groupvalues`
 
-For a complete reference and documentation, please check the [`Collection` stdlib module](https://github.com/iamgio/quarkdown/blob/main/quarkdown-stdlib/src/main/kotlin/eu/iamgio/quarkdown/stdlib/Collection.kt).
+For a complete reference and documentation, please check the [`Collection` stdlib module](https://github.com/iamgio/quarkdown/blob/main/quarkdown-stdlib/src/main/kotlin/com/quarkdown/stdlib/Collection.kt).
