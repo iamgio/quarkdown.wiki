@@ -24,4 +24,4 @@ This wiki is designed to be ***complementary* to the project documentation**, av
 
 - [README](https://github.com/iamgio/quarkdown/blob/main/README.md#installation) for installation and getting started.
 - [quarkdown-test](https://github.com/iamgio/quarkdown/tree/main/quarkdown-test/src/test/kotlin/com/quarkdown/test): this module tests the correct output of full Quarkdown programs, so you can find useful and complete examples here.
-- Since the Quarkdown flavor is an extension of CommonMark/GFM, guides here won't cover standard Markdown syntax. Please refer to other resources, such as [markdownguide](https://www.markdownguide.org/basic-syntax), to know more about Markdown.
+- Since the Quarkdown flavor is an extension of CommonMark/GFM, guides here won't cover standard Markdown syntax. Please refer to other resources, such as [markdownguide ↗](https://www.markdownguide.org/basic-syntax), to know more about Markdown.
