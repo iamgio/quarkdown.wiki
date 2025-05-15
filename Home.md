@@ -10,7 +10,7 @@
 
 <br>
 
-## Welcome to the Quarkdown wiki!
+# Welcome to the Quarkdown wiki!
 
 Use the sidebar to discover how-to guides and behind-the-scenes information.
 
