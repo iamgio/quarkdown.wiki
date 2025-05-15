@@ -10,8 +10,20 @@
 
 <br>
 
-**Welcome to the Quarkdown wiki!** Use the sidebar to discover how-to guides and behind-the-scenes information.
+### Welcome to the Quarkdown wiki!
+
+Use the sidebar to discover how-to guides and behind-the-scenes information.
+
+### Documentation
+
+This wiki is designed to be ***complementary* to the project documentation**, available at [quarkdown.com/docs](https://quarkdown.com/docs/quarkdown-stdlib).  
+- The documentation provides comprehensive details about functions, their input and their output;
+- This wiki, on the other hand, is supposed to be a user-centered collection of features and their use cases.
+
+### Markdown
 
 Since the Quarkdown flavor is an extension of CommonMark/GFM, guides here won't cover standard Markdown syntax. Please refer to other resources, such as [markdownguide](https://www.markdownguide.org/basic-syntax), to know more about Markdown.
+
+### Other resources
 
 If what you're looking for isn't yet covered by this wiki, please check [#4](https://github.com/iamgio/quarkdown/issues/4#issuecomment-2381025807).
