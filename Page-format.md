@@ -1,6 +1,6 @@
 The **`.pageformat`**<sup>[[docs]](https://quarkdown.com/docs/quarkdown-stdlib/com.quarkdown.stdlib.module.Document/pageformat.html)</sup> function configures the page format. All its parameters are **optional**, and are:
 
-| Parameter | Description | Accepts | Supported document type |
+| Parameter | Description | Accepts | Supported documents |
 |-----------|-------------|---------|-------------------------|
 | `size` | Name of the paper format. | `A0`..`A10`, `B0`..`B5`, `letter`, `legal`, `ledger` | `paged`, `slides` |
 | `width` | Page width. If `size` is set too, this value overrides its width. | [`Size`](sizes#size-single-size), e.g. `300px`, `15cm`, `5.8in` | `paged`, `slides` |
