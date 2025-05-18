@@ -57,18 +57,6 @@ An integer [`Range`](range) is a valid ordered iterable value.
 
 # Operations
 
-Assuming `myiterable` to be an iterable, the following operations via `.myiterable::operation` are valid.
-- `getat {index} {orelse?}` (note that indexes start at 1)
-- `first`
-- `second`
-- `third`
-- `last`
-- `size`
-- `sumall`
-- `average`
-- `distinct`
-- `sorted {by?}`
-- `reversed`
-- `groupvalues`
+Assuming `myiterable` to be an iterable, useful operations such as `getat`, `sorted`, `average` and many more can be accessed via [function call chaining](syntax-of-a-function-call#chaining-calls) as `.myiterable::operation`.
 
-For a complete reference and documentation, please check the [`Collection` stdlib module](https://github.com/iamgio/quarkdown/blob/main/quarkdown-stdlib/src/main/kotlin/com/quarkdown/stdlib/Collection.kt).
+For a complete list of operations, please refer to the stdlib's [`Collection` documentation](https://quarkdown.com/docs/quarkdown-stdlib/com.quarkdown.stdlib.module.Collection).
