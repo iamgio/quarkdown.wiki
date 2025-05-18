@@ -1,4 +1,4 @@
-The **`.slides`** function allows overriding the default configuration of `slides` documents. All its parameters are **optional**, and are:
+The **`.slides`**<sup>[[docs]](https://quarkdown.com/docs/quarkdown-stdlib/com.quarkdown.stdlib.module.Slides/slides.html)</sup> function allows overriding the default configuration of `slides` documents. All its parameters are **optional**, and are:
 
 | Parameter | Description | Accepts | Default |
 |-----------|-------------|---------|---------|
