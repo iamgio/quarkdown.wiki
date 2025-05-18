@@ -25,6 +25,36 @@ You can think of it **as if the content of the target file was inserted in place
 
 &nbsp;
 
+# Context sharing
+
+Any information about the context and environment is automatically inherited and can be modified by the included files.  
+This means declared functions and variables are imported as well in the main file.
+
+> [!TIP]
+> You can take this to your advantage to make awesome libraries!
+
+> `a.qmd`
+> ```
+> .function {greet}
+>   name:
+>   Hello, **.name**!
+> ```
+
+> `main.qmd`
+> ```
+> .include {a.qmd}
+>
+> .greet {John}
+> ```
+> Output:
+>
+> Hello, **John**!
+
+> [!CAUTION]
+> Circular dependency results in an error.
+
+&nbsp;
+
 # Bulk include
 
 A clean approach with using typesetting systems would be having a main file which gathers all the different subfiles together.  
@@ -53,36 +83,6 @@ The following snippet is taken from [Mock](https://github.com/iamgio/quarkdown/b
     - alignment.qmd
     - stacks.qmd
 ```
-
-&nbsp;
-
-# Context sharing
-
-Any information about the context and environment is automatically inherited and can be modified by the included files.  
-This means declared functions and variables are imported as well in the main file.
-
-> [!TIP]
-> You can take this to your advantage to make awesome libraries!
-
-> `a.qmd`
-> ```
-> .function {greet}
->   name:
->   Hello, **.name**!
-> ```
-
-> `main.qmd`
-> ```
-> .include {a.qmd}
->
-> .greet {John}
-> ```
-> Output:
->
-> Hello, **John**!
-
-> [!CAUTION]
-> Circular dependency results in an error.
 
 &nbsp;
 
