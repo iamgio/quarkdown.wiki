@@ -1,4 +1,4 @@
-The **`.box`** allows creating a special *box* container.
+The **`.box`**<sup>[[docs]](https://quarkdown.com/docs/quarkdown-stdlib/com.quarkdown.stdlib.module.Layout/box.html)</sup> allows creating a special *box* container.
 
 A box features an inline *title* and block *content*.
 
