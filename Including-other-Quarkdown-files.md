@@ -23,9 +23,42 @@ You can think of it **as if the content of the target file was inserted in place
 >
 > This is external content.
 
----
+&nbsp;
 
-Any information about the context and environment is automatically inherited and can be modified by the included file.  
+# Bulk include
+
+A clean approach with using typesetting systems would be having a main file which gathers all the different subfiles together.  
+For this purpose, the `.includeall` function, which takes an [Iterable](iterable) of paths, comes particularly handy as a shorthand for repeated `.include` calls.
+
+The following snippet is taken from [Mock](https://github.com/iamgio/quarkdown/blob/main/mock)'s `main.qmd` file:
+
+```
+.includeall
+    - setup.qmd
+    - headings.qmd
+    - paragraphs.qmd
+    - lists.qmd
+    - images.qmd
+    - tables.qmd
+    - code.qmd
+    - textformatting.qmd
+    - colorpreview.qmd
+    - quotes.qmd
+    - boxes.qmd
+    - math.qmd
+    - mermaid.qmd
+    - collapsibles.qmd
+    - errors.qmd
+    - separators.qmd
+    - alignment.qmd
+    - stacks.qmd
+```
+
+&nbsp;
+
+# Context sharing
+
+Any information about the context and environment is automatically inherited and can be modified by the included files.  
 This means declared functions and variables are imported as well in the main file.
 
 > [!TIP]
@@ -51,7 +84,9 @@ This means declared functions and variables are imported as well in the main fil
 > [!CAUTION]
 > Circular dependency results in an error.
 
----
+&nbsp;
+
+# Use case: setting up
 
 A common use case would be putting all the setup function calls in a separate file (see the *Setting up* section of this wiki to see all).
 
@@ -75,32 +110,3 @@ A common use case would be putting all the setup function calls in a separate fi
 > 
 > ...
 > ```
-
-&nbsp;
-
-# Bulk include
-
-A clean approach with using typesetting systems would be having a main file which gathers all the different subfiles together.  
-For this purpose, the `.includeall` function, which takes an [Iterable](iterable) of paths, comes particularly handy as a shorthand for repeated `.include` calls.
-
-```
-.includeall
-    - setup.qmd
-    - headings.qmd
-    - paragraphs.qmd
-    - lists.qmd
-    - images.qmd
-    - tables.qmd
-    - code.qmd
-    - textformatting.qmd
-    - colorpreview.qmd
-    - quotes.qmd
-    - boxes.qmd
-    - math.qmd
-    - mermaid.qmd
-    - collapsibles.qmd
-    - errors.qmd
-    - separators.qmd
-    - alignment.qmd
-    - stacks.qmd
-```
