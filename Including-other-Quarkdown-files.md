@@ -2,6 +2,8 @@ The **`.include {file}`** function makes it possible to load and evaluate an ext
 
 Its parameter accepts a string which represents the **path to the target file**, which may be relative to the location of the main source file, or absolute.
 
+> To include external libraries, please refer to [*Importing external libraries*](importing-external-libraries).
+
 Although its implementation is not *"macro-like"*, its result is quite similar to it: you can think of it **as if the content of the target file was inserted in place of the function call**.
 
 The result of the call is the visible output produced by the compilation of the file:
