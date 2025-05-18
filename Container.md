@@ -1,3 +1,7 @@
+The **`.container`**<sup>[[docs]](https://quarkdown.com/docs/quarkdown-stdlib/com.quarkdown.stdlib.module.Layout/container.html)</sup> function generates a highly customizable blocks of content, along with resetting the current layout rules back to normal.
+
+---
+
 Image you want to make a row with two columns, each one with a heading and some text below. The following is what a novice might attempt:
 
 ```html
@@ -32,7 +36,8 @@ Some may then use columns:
     Text on right column.
 ```
 
-This works, but the concept isn't really correct: we don't want some *layout rule*, we just want to reset the document flow back to normal. This is what the **`.container`** layout does: grouping elements together according to the natural flow of the document.
+This works, but the concept isn't really correct: we don't want some *layout rule*, we just want to reset the document flow back to normal.  
+This is what the container layout does: grouping elements together according to the natural flow of the document.
 
 ```html
 <!-- Correct! -->
