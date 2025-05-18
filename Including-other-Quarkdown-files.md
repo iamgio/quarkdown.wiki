@@ -4,9 +4,7 @@ Its parameter accepts a string which represents the **path to the target file**,
 
 > To include external libraries, please refer to [*Importing external libraries*](importing-external-libraries).
 
-Although its implementation is not *"macro-like"*, its result is quite similar to it: you can think of it **as if the content of the target file was inserted in place of the function call**.
-
-The result of the call is the visible output produced by the compilation of the file:
+You can think of it **as if the content of the target file was inserted in place of the function call**.  
 
 > `a.qmd`
 > ```
@@ -78,4 +76,31 @@ A common use case would be putting all the setup function calls in a separate fi
 > ...
 > ```
 
-    
+&nbsp;
+
+# Bulk include
+
+A clean approach with using typesetting systems would be having a main file which gathers all the different subfiles together.  
+For this purpose, the `.includeall` function, which takes an [Iterable](iterable) of paths, comes particularly handy as a shorthand for repeated `.include` calls.
+
+```
+.includeall
+    - setup.qmd
+    - headings.qmd
+    - paragraphs.qmd
+    - lists.qmd
+    - images.qmd
+    - tables.qmd
+    - code.qmd
+    - textformatting.qmd
+    - colorpreview.qmd
+    - quotes.qmd
+    - boxes.qmd
+    - math.qmd
+    - mermaid.qmd
+    - collapsibles.qmd
+    - errors.qmd
+    - separators.qmd
+    - alignment.qmd
+    - stacks.qmd
+```
