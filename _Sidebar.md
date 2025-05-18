@@ -45,6 +45,7 @@
 - [Container](container)
 - [Align](align)
 - [Float](float)
+- [Figure](custom-figure)
 - [Clip](clip)
 - [Box](box)
 - [Collapsible](collapsible)
