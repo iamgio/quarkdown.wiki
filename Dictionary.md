@@ -8,7 +8,22 @@ The syntax for dictionaries recalls the YAML one, as it uses Markdown lists:
 - key3: value3
 ```
 
-If the called function accepts it ([`.localization`](localization#localization-table) for instance), values can be nested dictionaries.
+Since its syntax clashes with [Iterable](iterable)'s, wrapping the dictionary declaration in a **`.dictionary`** function ensures no ambiguity is present, in cases where both dictionaries and iterables are accepted.
+
+```yaml
+.var {mydictionary}
+  .dictionary
+    - key1: value1
+    - key2: value2
+    - key3: value3
+
+.foreach {.mydictionary}
+  ...
+```
+
+&nbsp;
+
+Dictionaries can be nested if accepted by the called function ([`.localization`](localization#localization-table) for instance).
 
 ```yaml
 - English:
