@@ -8,7 +8,8 @@ The syntax for dictionaries recalls the YAML one, as it uses Markdown lists:
 - key3: value3
 ```
 
-Since its syntax clashes with [Iterable](iterable)'s, wrapping the dictionary declaration in a **`.dictionary`** function ensures no ambiguity is present, in cases where both dictionaries and iterables are accepted.
+Since its syntax clashes with [Iterable](iterable)'s, wrapping the dictionary declaration in a **`.dictionary`** function ensures no ambiguity is present, in cases where both dictionaries and iterables are accepted.  
+In the following example, [`.foreach`] is suitable for both, so we enforce to run it on a dictionary to iterate over key-value pairs:
 
 ```yaml
 .var {mydictionary}
