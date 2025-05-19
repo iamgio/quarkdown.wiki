@@ -20,6 +20,8 @@ This wiki is designed to be ***complementary* to the project documentation**, av
 - The documentation provides comprehensive details about functions, their input and their output;
 - This wiki, on the other hand, is supposed to be a user-centered collection of features and their use cases.
 
+When browsing this wiki, in case the documentation is particularly interesting for a specific topic, you will find a <sup>[[docs]](https://quarkdown.com/docs/quarkdown-stdlib)</sup> link.
+
 ## Other resources
 
 - [README](/iamgio/quarkdown/blob/main/README.md#installation) for installation and getting started.
