@@ -17,13 +17,13 @@ When called from a Quarkdown source, the function name is preceded by a `.` (dot
 .myfunction {arg1} {arg2}
 ```
 
-In the previous example, `arg1` and `arg2` refer to, respectively, the first and second parameter of the function signature, hence the name *positional argument*. An argument can also refer to a parameter by name (*named argument*) with the syntax `paramname:{arg}`.
+In the previous example, `arg1` and `arg2` refer to, respectively, the first and second parameter of the function signature, hence the name *positional argument*. An argument can also refer to a parameter by name (*named argument*) with the syntax `name:{arg}`.
 
 ```
 .myfunction firstparam:{arg1} secondparam:{arg2}
 ```
 
-Positional and named arguments can be mixed to improve readability of the function call, as long as all the arguments that follow a named argument must be named as well.
+Positional and named arguments can be mixed to improve readability of the function call, as long as all the arguments that follow a named argument are named as well.
 
 ```
 .multiply {6} by:{3}
