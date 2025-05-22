@@ -11,7 +11,7 @@
 
 And more...
 
-When called from a Quarkdown source, the function name is preceded by a `.` (dot) and each argument is wrapped in curly brackets. An argument may also expand over multiple lines.  
+When called from a Quarkdown source, the function name is preceded by a `.` (dot) and each argument is wrapped in curly brackets. 
 
 ```
 .myfunction {arg1} {arg2}
