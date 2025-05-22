@@ -26,7 +26,7 @@ Note that there are no return statements: every reached statement is part of the
 
 # Parameters
 
-The body parameter is a [lambda](lambda): each parameter of the function is as a parameter of the lambda block. Each argument can be accessed within the function body as a variable (which, in Quarkdown, is basically a function with no parameters).
+The body parameter is a [lambda](lambda): each parameter of the function is as a parameter of the lambda block. Each argument can be accessed within the function body as a [variable](variables) (which, in Quarkdown, is basically a function with no parameters).
 
 ```html
 .function {greet}
