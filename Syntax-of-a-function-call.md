@@ -5,7 +5,7 @@
 | Layout rules                       | `row`, `column`, `grid`, `center`                           |
 | Utility views                      | `tableofcontents`, `whitespace`                             |
 | Mathematical and logical operations| `sum`, `divide`, `pow`, `sin`, `isgreater`                  |
-| Control structures and statements  | `if` `foreach`, `repeat`, `var`, `let`, `function`          |
+| Control structures and statements  | `if`, `foreach`, `repeat`, `var`, `let`, `function`          |
 | File data                          | `include`, `csv`, `read`                                    |
 | Alteration of document metadata    | `docname`, `docauthor`, `doctype`, `theme`, `pageformat`    |
 
