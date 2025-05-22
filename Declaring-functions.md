@@ -1,4 +1,4 @@
-Functions can also be declared in Quarkdown sources thanks to the `.function` function (everything is a function!).
+Functions can also be declared in Quarkdown sources via the **`.function`**<sup>[[docs]](https://quarkdown.com/docs/quarkdown-stdlib/com.quarkdown.stdlib.module.Flow/function.html)</sup> function (everything is a function!).
 
 It accepts two arguments: the function name and its body.
 
