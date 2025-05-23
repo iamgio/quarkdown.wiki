@@ -23,4 +23,7 @@ Text is automatically replaced wherever inline content is accepted (e.g. paragra
 | (TM)   | ™        |                                                                                               |
 
 
-Upon rendering, symbols are converted to HTML entities (e.g. `©` → `&copy;`).
+Escaping a sequence with a backslash `\` will prevent the text from being replaced: 
+```
+\->
+```
