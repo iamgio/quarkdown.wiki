@@ -38,4 +38,10 @@ The first row of the CSV file is always used as the header row.
 .csv {people.csv}
 ```
 
+A caption can also be provided:
+
+```
+.csv {people.csv} caption:{People data.}
+```
+
 Tables loaded from CSV can also be manipulated: see [*Table manipulation*](table-manipulation) for more.
