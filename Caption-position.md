@@ -7,6 +7,7 @@ This applies to:
   - [Mermaid diagrams](https://github.com/iamgio/quarkdown/wiki/mermaid-diagrams) and derivatives (e.g. [XY charts](https://github.com/iamgio/quarkdown/wiki/xy-chart))
 - Tables
   - [Table caption Markdown extension](https://github.com/iamgio/quarkdown/wiki/table-caption)
+  - [Tables from CSV](https://github.com/iamgio/quarkdown/wiki/File-data#table-from-csv)
 
 ---
 
