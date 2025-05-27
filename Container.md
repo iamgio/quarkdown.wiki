@@ -73,3 +73,4 @@ Optional parameters:
 | `padding ` | Whitespace around content. | [`Sizes`](sizes) | (none) |
 | `radius` | Corner/border radius. | [`Sizes`](sizes) | (none) |
 | `alignment` | Content alignment. | `start`, `center`, `end` | Browser's default. |
+| `textalignment` | Text alignment. | `start`, `center`, `end`, `justify` | Browser's default. |
