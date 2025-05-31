@@ -4,9 +4,13 @@ Its parameters are optional and, if unset, they delegate their value to the acti
 
 | Parameter | Description | Accepts |
 |-----------|-------------|---------|
+| `lineheight` | Whitespace between lines, multiplied by the font size. | Number |
 | `spacing` | Whitespace between subsequent paragraphs, multiplied by the font size. | Number |
 | `indent`  | Whitespace at the start of each non-first paragraph, multiplied by the font size. | Number |
-| `lineheight` | Whitespace between lines, multiplied by the font size. | Number |
+
+Using `spacing:{0} indent:{2}` will provide the classic LaTeX look.
+
+---
 
 Default appearance:
 
