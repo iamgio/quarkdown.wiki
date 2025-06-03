@@ -38,6 +38,7 @@
 - [Page counter](page-counter)
 - [Automatic page break](page-break#automatic-break)
 - [Numbering](numbering)
+- [Paragraph style](paragraph-style)
 - [Caption position](caption-position)
 - [Table of contents](table-of-contents)
 
