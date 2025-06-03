@@ -1,4 +1,4 @@
-The **`.paragraphstyle`**<sup>[[docs]](https://quarkdown.com/docs/quarkdown-stdlib/com.quarkdown.stdlib.module.Document/pageformat.html)</sup> function makes it possible to override the global style of paragraphs.
+The **`.paragraphstyle`**<sup>[[docs]](https://quarkdown.com/docs/quarkdown-stdlib/com.quarkdown.stdlib.module.Document/paragraphstyle.html)</sup> function makes it possible to override the global style of paragraphs.
 
 Its parameters are optional and, if unset, they delegate their value to the active theme.
 
