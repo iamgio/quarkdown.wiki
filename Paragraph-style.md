@@ -5,6 +5,7 @@ Its parameters are optional and, if unset, they delegate their value to the acti
 | Parameter | Description | Accepts |
 |-----------|-------------|---------|
 | `lineheight` | Whitespace between lines, multiplied by the font size. | Number |
+| `letterspacing` | Whitespace between letters, multiplied by the font size. | Number |
 | `spacing` | Whitespace between subsequent paragraphs, multiplied by the font size. | Number |
 | `indent`  | Whitespace at the start of each non-first paragraph, multiplied by the font size. | Number |
 
