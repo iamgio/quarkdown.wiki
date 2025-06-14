@@ -7,7 +7,31 @@ You may find some BibTeX examples [here](https://www.bibtex.com/e/entry-types/).
 .bibliography {file.bib}
 ```
 
-<img width="671" alt="image" src="https://github.com/user-attachments/assets/3bd64c2e-3af9-4f00-abf1-e343c5e066ab" />
+<img width="671" alt="Bibliography" src="https://github.com/user-attachments/assets/3bd64c2e-3af9-4f00-abf1-e343c5e066ab" />
+
+&nbsp;
+
+# Citing
+
+An entry of a bibliography can be cited via the **`.cite {key}`** function.
+
+Considering the following Bib entry:
+
+```bibtex
+@article{einstein,
+  author = "Albert Einstein",
+  ...
+}
+```
+
+Then it can be cited by means of the `einstein` key:
+
+```
+Einstein's publication .cite {einstein} in 1905 revolutionized the field of physics.  
+Similarly, Hawking's book .cite {hawking} has had a profound impact on our understanding of cosmology and black holes.
+```
+
+<img width="671" alt="Citation" src="https://github.com/user-attachments/assets/3f098484-9853-4ba3-9fc1-fa02369dbf3e" />
 
 &nbsp;
 
@@ -39,7 +63,7 @@ By default, the title will be [localized](localization) to the current locale se
 .bibliography {file.bib} title:{My bibliography}
 ```
 
-<img width="671" alt="image" src="https://github.com/user-attachments/assets/28034ff9-9cd0-4ab1-adfe-0887ee2265ac" />
+<img width="671" alt="Custom title" src="https://github.com/user-attachments/assets/28034ff9-9cd0-4ab1-adfe-0887ee2265ac" />
 
 Depending on the current [auto page break](page-break#automatic-break) configuration, the title will likely cause a page break. Page breaks can be prevented by turning the title to a [decorative heading](decorative-headings) by means of the `decorativetitle` parameter:
 
