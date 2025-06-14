@@ -44,15 +44,16 @@ Here are the currently supported styles:
 
 - **`plain`**
 
-  <img width="600" alt="plain style" src="https://github.com/user-attachments/assets/3bd64c2e-3af9-4f00-abf1-e343c5e066ab" />
+  <img width="600" alt="plain style" src="https://github.com/user-attachments/assets/be2db3c2-17f2-4672-b1fb-ffa3565c902e" />
 
 - **`ieeetr`**
 
-  <img width="600" alt="ieeetr style" src="https://github.com/user-attachments/assets/b388a447-44c2-4c97-a108-d1994fdc192a" />
+  <img width="600" alt="ieeetr style" src="https://github.com/user-attachments/assets/efb5e39a-1d4c-4a0a-90cc-5047c4db2af0" />
+
 
 - **`acm`**
 
-  <img width="600" alt="acm style" src="https://github.com/user-attachments/assets/05daf094-2cd0-4de8-87e7-6c6e5450cc7b" />
+  <img width="600" alt="acm style" src="https://github.com/user-attachments/assets/3436780f-3f95-463f-bb80-6a8d0e3c0cae" />
 
 &nbsp;
 
