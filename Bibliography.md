@@ -1,0 +1,49 @@
+Quarkdown provides first-class bibliography generation with out-of-the-box [BibTeX](https://www.bibtex.org) compatibility.
+
+To get started, invoke the **`.bibliography {file.bib}`**<sup>[[docs]](https://quarkdown.com/docs/quarkdown-stdlib/com.quarkdown.stdlib.module.Bibliography/bibliography.html)</sup> function, with `file.bib` being the path to the `.bib` file.  
+You may find some BibTeX examples [here](https://www.bibtex.com/e/entry-types/).
+
+```
+.bibliography {file.bib}
+```
+
+<img width="671" alt="image" src="https://github.com/user-attachments/assets/3bd64c2e-3af9-4f00-abf1-e343c5e066ab" />
+
+&nbsp;
+
+# Style
+
+The optional `style` parameter, which defaults to `plain`, configures the look and format of the bibliography and its citation references. Styles are directly inspired by LaTeX's and comprehensive comparisons can be found [here](https://www.overleaf.com/learn/latex/Bibtex_bibliography_styles).
+
+Here are the currently supported styles:
+
+- **`plain`**
+
+  <img width="600" alt="plain style" src="https://github.com/user-attachments/assets/3bd64c2e-3af9-4f00-abf1-e343c5e066ab" />
+
+- **`ieeetr`**
+
+  <img width="600" alt="ieeetr style" src="https://github.com/user-attachments/assets/b388a447-44c2-4c97-a108-d1994fdc192a" />
+
+- **`acm`**
+
+  <img width="600" alt="acm style" src="https://github.com/user-attachments/assets/05daf094-2cd0-4de8-87e7-6c6e5450cc7b" />
+
+&nbsp;
+
+# Title
+
+By default, the title will be [localized](localization) to the current locale set via `.doclang`, if supported. A custom title can be set via the `title` parameter:
+
+```
+.bibliography {file.bib} title:{My bibliography}
+```
+
+<img width="671" alt="image" src="https://github.com/user-attachments/assets/28034ff9-9cd0-4ab1-adfe-0887ee2265ac" />
+
+Depending on the current [auto page break](page-break#automatic-break) configuration, the title will likely cause a page break. Page breaks can be prevented by turning the title to a [decorative heading](decorative-headings) by means of the `decorativetitle` parameter:
+
+```
+.bibliography {file.bib} title:{My bibliography} decorativetitle:{yes}
+```
+
