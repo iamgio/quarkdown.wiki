@@ -66,6 +66,8 @@ By default, the title will be [localized](localization) to the current locale se
 
 <img width="671" alt="Custom title" src="https://github.com/user-attachments/assets/28034ff9-9cd0-4ab1-adfe-0887ee2265ac" />
 
+&nbsp;
+
 Depending on the current [auto page break](page-break#automatic-break) configuration, the title will likely cause a page break. Page breaks can be prevented by turning the title to a [decorative heading](decorative-headings) by means of the `decorativetitle` parameter:
 
 ```
