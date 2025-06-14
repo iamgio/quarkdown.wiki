@@ -41,6 +41,7 @@
 - [Paragraph style](paragraph-style)
 - [Caption position](caption-position)
 - [Table of contents](table-of-contents)
+- [Bibliography](bibliography)
 
 ### Layout
 - [Stacks](stacks) (row, column, grid)
