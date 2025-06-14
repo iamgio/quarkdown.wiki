@@ -11,7 +11,7 @@ You may find some BibTeX examples [here](https://www.bibtex.com/e/entry-types/).
 
 &nbsp;
 
-# Citing
+# Citations
 
 An entry of a bibliography can be cited via the **`.cite {key}`** function.
 
@@ -28,7 +28,8 @@ Then it can be cited by means of the `einstein` key:
 
 ```
 Einstein's publication .cite {einstein} in 1905 revolutionized the field of physics.  
-Similarly, Hawking's book .cite {hawking} has had a profound impact on our understanding of cosmology and black holes.
+Similarly, Hawking's book .cite {hawking} has had a profound impact
+on our understanding of cosmology and black holes.
 ```
 
 <img width="671" alt="Citation" src="https://github.com/user-attachments/assets/3f098484-9853-4ba3-9fc1-fa02369dbf3e" />
