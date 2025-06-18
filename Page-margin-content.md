@@ -22,15 +22,18 @@ The function accepts an optional `position` and a body argument `content`:
   **This** is a margin content.
 ```
 
-(todo: result image)
+<img width="500" alt="Page margin" src="https://github.com/user-attachments/assets/ef0dfc4d-14b7-4def-a2f8-44f4c6b55d67" />
+
 
 # Footer
 
-Most layout themes associate the `bottomcenter` margin to the document footer, and style it differently - for instance, different blocks may be displayed in a row. 
+Most layout themes associate the `bottomcenter` margin to the document footer, and style it differently - for instance, different blocks may be displayed in a row. Footers are particularly used in `slides` documents.
 
 The **`.footer`** function is a shorthand for `.pagemargin {bottomcenter}`.
 
 ```
+.theme {beaver} layout:{beamer}
+
 .footer
   .docauthor
 
@@ -39,8 +42,9 @@ The **`.footer`** function is a shorthand for `.pagemargin {bottomcenter}`.
   [GitHub](https://github.com/iamgio/quarkdown)
 ```
 
-(todo: result image)
+<img width="700" alt="Page footer" src="https://github.com/user-attachments/assets/2fd57bef-e6ed-48b4-a7b6-dd71a03030cd" />
+
 
 # Page counter
 
-A page margin can be used as a page counter: see [Page counter](page-counter).
+A page margin can host a page counter: see [Page counter](page-counter).
