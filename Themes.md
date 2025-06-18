@@ -9,13 +9,11 @@ A theme can be set via the **`.theme {colortheme} layout:{layouttheme}`** functi
 - `paperwhite` (default)
 - `darko`
 - `beaver`
-- `plain`
 
 ### Layout themes
 - `latex` (default)
 - `minimal`
 - `beamer`
-- `plain`
 
 ---
 
