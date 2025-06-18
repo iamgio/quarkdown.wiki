@@ -1,4 +1,4 @@
-The **`.pagemargin`** function displays content on each page, in a fixed position along its margins.
+The **`.pagemargin`** function displays content on each page, in a fixed position along its [margins](page-format#content-area).
 
 - In `paged` documents, a special area of each page is reserved for margins:  
 
