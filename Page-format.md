@@ -38,7 +38,7 @@ The `margin` parameter affects the size of the margin area, thus reducing the su
 
 `bordertop`, `borderright`, `borderbottom`, `borderleft` and `bordercolor` allow customization of borders around the content area of each page in `paged` and `slides` documents.
 - If at least one side is specified, the border will apply to the specified sides. If the color is not specified it will use the default foreground text color;
-- If no side was specified, but the color is, the border will apply to all sides with a default thickness.
+- If no side is specified, but the color is, the border will apply to all sides with a default thickness.
 
 ```
 .pageformat bordertop:{1px} borderbottom:{4px}
