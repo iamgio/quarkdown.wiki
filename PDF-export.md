@@ -8,8 +8,9 @@ When running Quarkdown's [compiler](cli%3A-compiler) via `quarkdown c`, specifyi
 In order to generate PDF files from HTML, the following dependencies are required:
 - Node.js
 - npm (usually bundled with Node.js)
+- [Puppeteer](https://pptr.dev) (`npm install puppeteer --prefix <quarkdown_dir>/lib`)
 
-The PDF generation is handled by [Puppeteer](https://pptr.dev). If not installed, Quarkdown will automatically install the latest version via npm on the first run.
+Dependencies are already taken care of by package managers and install scripts.
 
 ## Additional options
 
