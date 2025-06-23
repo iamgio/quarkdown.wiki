@@ -18,7 +18,20 @@ The PDF generation is handled by [Puppeteer](https://pptr.dev). If not installed
 - `--npm-path <path>`: sets the path to the npm executable. Defaults to `npm`.
 
 - `--pdf-no-sandbox`: disables Chrome sandbox during PDF generation.
-  This is potentially unsafe and should be used only when strictly needed.
+  This is potentially unsafe and should be used only when strictly needed. For instance, some Linux distributions don't support headless sandbox.
+
+## Environment variables
+
+- `QD_NPM_PREFIX`: directory where `node_modules` should be found. Defaults to `lib` if Quarkdown was installed via a package manager or install script.
+
+- `PUPPETEER_EXECUTABLE_PATH`: path to the Chrome/Chromium/Firefox executable. By default is automatically searched in (in order):
+  - Linux: `command -v {google-chrome, chromium-browser, chromium, firefox}`
+  - macOS: `/Applications/{Google Chrome, Chromium, Firefox}.app/Contents/MacOS/{Google Chrome, Chromium, Firefox}`
+  - Windows:
+    - `{%ProgramFiles%, %ProgramFiles(x86)%}\{Google\Chrome, Chromium}\Application\chrome.exe`
+    - `{%ProgramFiles%, %ProgramFiles(x86)%}\Mozilla Firefox\firefox.exe`
+
+- `PUPPETEER_BROWSER`: `chrome`/`firefox`. Defaults to the automatically found browser.
 
 ## Exporting manually (legacy way)
 
