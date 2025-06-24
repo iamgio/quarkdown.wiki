@@ -4,8 +4,8 @@ When downloading Quarkdown or building it via `distZip`, the `lib/qmd` directory
 
 ```
 quarkdown/
-├─ lib/qmd/
-│  ├─ lib.qmd
+├─ lib/qd/
+│  ├─ lib.qd
 │  ├─ ...
 ├─ bin/
 │  ├─ quarkdown.jar
@@ -13,7 +13,7 @@ quarkdown/
 
 The `.qmd` files can be easily imported into a Quarkdown project via `.include {name}` which, contrary to the other usage, does not expect a file extension.
 
-If we want to import the example `lib.qmd`, `.include {lib}` will get the job done.
+If we want to import the example `lib.qd`, `.include {lib}` will get the job done.
 
 > [!NOTE]
 > Contrary to `.include {path}`, this approach only loads declared symbols, and does not append Markdown content from the file.
