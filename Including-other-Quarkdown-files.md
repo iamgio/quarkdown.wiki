@@ -6,16 +6,16 @@ Its parameter accepts a string which represents the **path to the target file**,
 
 You can think of it **as if the content of the target file was inserted in place of the function call**.  
 
-> `a.qmd`
+> `a.qd`
 > ```
 > ### Hello Quarkdown
 >
 > This is external content.
 > ```
 
-> `main.qmd`
+> `main.qd`
 > ```
-> .include {a.qmd}
+> .include {a.qd}
 > ```
 > Output:
 >
@@ -33,7 +33,7 @@ This means declared functions and variables are imported as well in the main fil
 > [!TIP]
 > You can take this to your advantage to make awesome libraries!
 
-> `a.qmd`
+> `a.qd`
 > ```
 > .function {greet}
 >   name:
@@ -42,7 +42,7 @@ This means declared functions and variables are imported as well in the main fil
 
 > `main.qmd`
 > ```
-> .include {a.qmd}
+> .include {a.qd}
 >
 > .greet {John}
 > ```
@@ -60,28 +60,28 @@ This means declared functions and variables are imported as well in the main fil
 A clean approach with using typesetting systems would be having a main file which gathers all the different subfiles together.  
 For this purpose, the `.includeall` function, which takes an [Iterable](iterable) of paths, comes particularly handy as a shorthand for repeated `.include` calls.
 
-The following snippet is taken from [Mock](https://github.com/iamgio/quarkdown/blob/main/mock)'s `main.qmd` file:
+The following snippet is taken from [Mock](https://github.com/iamgio/quarkdown/blob/main/mock)'s `main.qd` file:
 
 ```
 .includeall
-    - setup.qmd
-    - headings.qmd
-    - paragraphs.qmd
-    - lists.qmd
-    - images.qmd
-    - tables.qmd
-    - code.qmd
-    - textformatting.qmd
-    - colorpreview.qmd
-    - quotes.qmd
-    - boxes.qmd
-    - math.qmd
-    - mermaid.qmd
-    - collapsibles.qmd
-    - errors.qmd
-    - separators.qmd
-    - alignment.qmd
-    - stacks.qmd
+    - setup.qd
+    - headings.qd
+    - paragraphs.qd
+    - lists.qd
+    - images.qd
+    - tables.qd
+    - code.qd
+    - textformatting.qd
+    - colorpreview.qd
+    - quotes.qd
+    - boxes.qd
+    - math.qd
+    - mermaid.qd
+    - collapsibles.qd
+    - errors.qd
+    - separators.qd
+    - alignment.qd
+    - stacks.qd
 ```
 
 &nbsp;
@@ -90,7 +90,7 @@ The following snippet is taken from [Mock](https://github.com/iamgio/quarkdown/b
 
 A common use case would be putting all the setup function calls in a separate file (see the *Setting up* section of this wiki to see all).
 
-> `setup.qmd`
+> `setup.qd`
 > ```
 > .docname {My document}
 > .docauthor {iamgio}
@@ -102,9 +102,9 @@ A common use case would be putting all the setup function calls in a separate fi
 >    ...
 > ```
 
-> `main.qmd`
+> `main.qd`
 > ```
-> .include {setup.qmd}
+> .include {setup.qd}
 >
 > # My cool document
 > 
