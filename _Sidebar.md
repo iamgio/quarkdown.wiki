@@ -54,6 +54,10 @@
 - [Collapsible](collapsible)
 - [Whitespace](whitespace)
 
+### Charts & diagrams
+- [XY chart](xy-chart)
+- [Mermaid diagrams](mermaid-diagrams)
+
 ### Scripting & control flow
 - [Variables](variables)
 - [Optionality](none)
@@ -66,10 +70,6 @@
 - [Table manipulation](table-manipulation): sorting, computing, and more
 - Generators
   - [Table](table-generator)
-
-### Charts and diagrams
-- [XY chart](xy-chart)
-- [Mermaid diagrams](mermaid-diagrams)
 
 ### Utilities
 - [Advanced text formatting](text)
