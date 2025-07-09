@@ -14,8 +14,8 @@ Quarkdown's built-in libraries expose localization tables that allow localizatio
 > The currently supported locales are **English, Italian, German, Chinese and Japanese**.
 >
 > Contributions to support new locales are welcome:
-> - [stdlib](https://github.com/iamgio/quarkdown/blob/main/quarkdown-stdlib/src/main/resources/lib/localization.qmd)
-> - [paperlib](https://github.com/iamgio/quarkdown/blob/main/quarkdown-libs/src/main/resources/paper.qmd) 
+> - [stdlib](https://github.com/iamgio/quarkdown/blob/main/quarkdown-stdlib/src/main/resources/lib/localization.qd)
+> - [paperlib](https://github.com/iamgio/quarkdown/blob/main/quarkdown-libs/src/main/resources/paper.qd) 
 
 &nbsp;
 
