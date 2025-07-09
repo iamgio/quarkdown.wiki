@@ -5,7 +5,7 @@
 > `.pageformat columns:{2}`
 
 > [!CAUTION]
-> Multi-layout column is yet unstable in `paged` documents and is inconsistent across browsers (specially Safari).  
+> Multi-layout column is yet unstable in `paged` documents and inconsistent across browsers (specially Safari).  
 > If you know how to improve the result via Paged.js, please open a PR.
 
 # Span property
