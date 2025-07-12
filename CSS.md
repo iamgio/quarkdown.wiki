@@ -16,7 +16,7 @@ The **`.css`**<sup>[[docs]](https://quarkdown.com/docs/quarkdown-stdlib/com.quar
   }
 ```
 
-CSS styles can also be loaded from a stylesheets file by means of the [`.read`](File-data.md) function:
+CSS styles can also be loaded from a stylesheets file by means of the [`.read`](file-data) function:
 
 ```
 .css {.read {styles.css}}
@@ -42,7 +42,7 @@ This function takes a [dictionary](Dictionary.md) of strings, where each item is
 > Quarkdown's themes use properties for more granular control and easier overrides.
 > For instance, the same property may be applied differently depending on the document type.
 >
-> For context, when calling functions such as [`.pageformat`](Page-format.md) or [`.paragraphstyle`](Paragraph-style.md), their effects are applied by injecting the corresponding `--qd-*` properties.
+> For context, when calling functions such as [`.pageformat`](page-format) or [`.paragraphstyle`](paragraph-style), their effects are applied by injecting the corresponding `--qd-*` properties.
 >
 > Overriding a `--qd-*` property rather than its raw CSS equivalent allows for a smoother control and reduces the risk of future breaking changes.
 

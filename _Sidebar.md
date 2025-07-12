@@ -32,6 +32,7 @@
 ### Setting up
 - [Document metadata](document-metadata)
 - [Theme](themes)
+- [CSS](css)
 - [Page format](page-format)
   - [Multi-column layout](multi%E2%80%90column-layout)
 - [Page margin content](page-margin-content)
@@ -105,6 +106,7 @@
 
 # Native content
 - [HTML](html)
+- [CSS](css)
 
 # Extra features
 - [Media storage](media-storage)
