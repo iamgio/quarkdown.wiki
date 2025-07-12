@@ -27,7 +27,7 @@ CSS styles can also be loaded from a stylesheets file by means of the [`.read`](
 > function calls inside the body argument, since they would be ambiguous with the
 > CSS syntax.
 >
-> For this reason, the call to `.read` must be inlined, as in the example above.
+> For this reason the call to `.read` must be inlined, as in the previous example.
 
 &nbsp;
 
