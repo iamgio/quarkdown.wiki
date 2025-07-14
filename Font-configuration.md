@@ -14,7 +14,7 @@ The function can set custom font families via the following optional parameters:
 
 - **`heading`**: font family for headings (titles). Overrides `main`;
 
-- **`code`**: font family for code blocks and code spans. Overrides `main`;
+- **`code`**: font family for code blocks and code spans. Overrides `main`.
 
 Example:
 
