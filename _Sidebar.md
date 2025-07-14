@@ -33,6 +33,7 @@
 - [Document metadata](document-metadata)
 - [Theme](themes)
 - [CSS](css)
+- [Fonts](font-configuration)
 - [Page format](page-format)
   - [Multi-column layout](multi%E2%80%90column-layout)
 - [Page margin content](page-margin-content)
