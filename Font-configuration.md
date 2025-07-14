@@ -24,6 +24,8 @@ Example:
 
 > Font resources are processed by the [media storage system](media-storage).
 > This ensures that, for example, HTML output will include local fonts in the output directory for increased portability.
+>
+> Note that system fonts may not be installed on all devices. While this shouldn't affect PDF output, it can be problematic when sharing HTML output.
 
 &nbsp;
 
