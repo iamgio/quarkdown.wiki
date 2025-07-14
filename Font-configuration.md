@@ -22,7 +22,7 @@ Example:
 .font {fonts/Inter.ttf} heading:{GoogleFonts:Poppins} code:{Courier New}
 ```
 
-> Local and remote font resources are processed by the [media storage system](media-storage).
+> Font resources are processed by the [media storage system](media-storage).
 > This ensures that, for example, HTML output will include local fonts in the output directory for increased portability.
 
 &nbsp;
