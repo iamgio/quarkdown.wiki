@@ -75,3 +75,14 @@ Optional parameters:
 | `alignment` | Content alignment. | `start`, `center`, `end` | Browser's default. |
 | `textalignment` | Text alignment. | `start`, `center`, `end`, `justify` | Browser's default. |
 | `fontsize`, `fontweight`, `fontstyle`, `fontvariant`, `textdecoration`, `textcase` | Text transformation. See [*Advanced text formatting*](text) for all details. | | (none) |
+
+&nbsp;
+
+```
+.container borderstyle:{dashed} padding:{1cm} fontsize:{medium} fontstyle:{italic} fontvariant:{smallcaps}
+    This is a styled container. Fancy, isn't it?
+
+    Quarkdown can truly give life to complex layouts with ease.
+```
+
+<img width="650" alt="Styled container" src="https://github.com/user-attachments/assets/37766ad8-3344-4e81-8671-9278af538844" />
