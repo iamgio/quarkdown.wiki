@@ -16,7 +16,7 @@ The **`.css`**<sup>[[docs]](https://quarkdown.com/docs/quarkdown-stdlib/com.quar
   }
 ```
 
-CSS styles can also be loaded from a stylesheets file by means of the [`.read`](file-data) function:
+CSS styles can also be loaded from file by means of the [`.read`](file-data) function:
 
 ```
 .css {.read {styles.css}}
