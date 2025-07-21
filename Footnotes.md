@@ -111,3 +111,10 @@ TODO img
 See [*Numbering*](#numbering) for more information about numbering.
 
 Footnotes are numbered incrementally across the document. Page-level numbering is not supported yet.
+
+&nbsp;
+
+# Display
+
+Footnotes are rendered differently depending on the document type.
+See [*Document types*](document-types) to learn more.
