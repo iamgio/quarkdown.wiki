@@ -12,7 +12,7 @@ The document is composed of three main elements:
 - A central content area;
 - Two side margin areas.
 
-TODO img
+<img width="1000" alt="Plain" src="https://github.com/user-attachments/assets/3358f01b-540e-4bbd-99f0-dc2bd319c415" />
 
 ### Margin content
 
@@ -37,7 +37,7 @@ A paged document is a traditional document with content divided into pages.
 
 Page breaks happen either [explicitly](page-break) or implicitly in case of long content.
 
-TODO img
+<img width="1000" alt="Paged" src="https://github.com/user-attachments/assets/bffc5a27-62fe-4a80-b36a-b53438d40fd9" />
 
 ### Margin content
 
@@ -53,7 +53,12 @@ TODO img
 
 A slides document is designed for presentations, with a layout optimized for displaying content one slide at a time.
 
+Unless specified by the layout [theme](themes),
+slides center their content horizontally.
+
 Line breaks are only triggered [explicitly](page-break).
+
+<img width="1000" alt="Slides" src="https://github.com/user-attachments/assets/9c52ddc0-c3d1-48ac-8852-328dab48af64" />
 
 ### Margin content
 
