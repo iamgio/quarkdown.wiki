@@ -92,3 +92,22 @@ This is a footnote reference[^first], and another one[^second].
 
 [^second]: This is another definition.
 ```
+
+&nbsp;
+
+# Numbering
+
+Footnotes are numbered by default with decimal numbers, starting from 1.
+To apply a different numbering style, such as Roman numerals,
+the `.numbering` function can be used:
+
+```yaml
+.numbering
+  - footnotes: i
+```
+
+TODO img
+
+See [*Numbering*](#numbering) for more information about numbering.
+
+Footnotes are numbered incrementally across the document. Page-level numbering is not supported yet.
