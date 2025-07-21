@@ -1,5 +1,4 @@
-> [!NOTE]
-> Introduced in v1.8.0,
+Footnotes allow readers to quickly reference additional information without cluttering the main content.
 
 # Compact footnotes
 
@@ -9,6 +8,8 @@ Quarkdown introduces a compact `[^label: definition]` syntax which allows inlini
 This is a footnote reference[^first: This is the definition.],
 and another one[^second: This is another definition.].
 ```
+
+<img width="550" alt="Footnote" src="https://github.com/user-attachments/assets/fb12a9d9-ac1b-480a-a3d4-893e72eb819e" />
 
 In case an inlined footnote does not need to be referenced anywhere else, the label may be omitted (*anonymous* footnote):
 
@@ -24,13 +25,16 @@ This is a footnote reference[^first: This is the definition],
 and another one[^first].
 ```
 
+
+<img width="550" alt="Footnote multi-reference" src="https://github.com/user-attachments/assets/303f217a-a082-4c6d-95f4-113aca3c7def" />
+
 Definitions can include inline formatting:
 
 ```markdown
 This is a footnote reference[^first: This is the **definition**.]
 ```
 
-TODO img
+<img width="550" alt="Footnote formatting" src="https://github.com/user-attachments/assets/befb566d-46ef-4578-b965-836d939a5d10" />
 
 &nbsp;
 
@@ -59,8 +63,6 @@ Long definitions can be split across multiple lines. Indentation is not signific
       the definition.
 ```
 
-TODO img
-
 In case of multiple footnotes, make sure the definitions are separated by at least one blank line:
 
 ```markdown
@@ -71,8 +73,6 @@ This is a footnote reference[^first], and another one[^second].
 [^second]: This is another definition.
 ```
 
-TODO img
-
 Multiple references to the same footnote label are allowed, and they will all point to the same definition:
 
 ```markdown
@@ -80,8 +80,6 @@ This is a footnote reference[^first], and another one[^first].
 
 [^first]: This is the definition.
 ```
-
-TODO img
 
 The footnote label can be any string, and the definition can occur anywhere in the document:
 
@@ -106,7 +104,7 @@ the `.numbering` function can be used:
   - footnotes: i
 ```
 
-TODO img
+<img width="550" alt="Footnote numbering" src="https://github.com/user-attachments/assets/c633b667-8b53-4cd6-8002-f0ac2c4a3032" />
 
 See [*Numbering*](#numbering) for more information about numbering.
 

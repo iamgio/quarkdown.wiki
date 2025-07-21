@@ -157,7 +157,7 @@ If not specified, footnotes format defaults to `1` (decimal).
 Here is a footnote reference[^: First], and another one[^: Second].
 ```
 
-TODO img
+<img width="550" alt="Footnote numbering" src="https://github.com/user-attachments/assets/c633b667-8b53-4cd6-8002-f0ac2c4a3032" />
 
 &nbsp;
 
