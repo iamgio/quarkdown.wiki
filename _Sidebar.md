@@ -29,6 +29,7 @@
 
 ### Setting up
 - [Document metadata](document-metadata)
+  - [Document types](document-types)
 - [Theme](themes)
 - [CSS](css)
 - [Fonts](font-configuration)
@@ -42,6 +43,7 @@
 - [Caption position](caption-position)
 - [Table of contents](table-of-contents)
 - [Bibliography](bibliography)
+- [Footnotes](footnotes)
 
 ### Multi-file projects
 - [Including other Quarkdown files](including-other-quarkdown-files)
