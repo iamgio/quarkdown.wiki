@@ -102,7 +102,7 @@ where the edges are the links between them.
 
 The graph can be visualized via the **`.subdocumentgraph`** function:
 
-TODO img
+<img width="700" alt="Graph" src="https://github.com/user-attachments/assets/266bf169-255a-46c5-97a7-455aff815b8f" />
 
 &nbsp;
 
