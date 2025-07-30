@@ -82,7 +82,7 @@ and links to them are stored in a graph structure.
 
 ### Context
 
-When evaluating subdocuments, the context is **inherited** from the referrer.
+When evaluating subdocuments, the context is ***inherited*** from the referrer.
 
 This means that any customization and declaration made
 in the referrer will be available in the subdocument,
