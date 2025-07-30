@@ -6,10 +6,19 @@ pages can have links that point to other pages, building a network of
 interconnected ***subdocuments***.
 
 In Quarkdown, a subdocument's entry point is a source file
-that is referenced by another subdocument.
+that is referenced by another subdocument.  
+In practice, when I do [this](home), I'm referring to a subdocument.
 
 Every project consists of at least one subdocument:
 the main one, called *root*.
+
+&nbsp;
+
+> [!NOTE]
+>
+> Do not confuse subdocuments with [inclusion](including-other-quarkdown-files):
+> see [*Inclusion vs. subdocuments*](inclusion-vs-subdocuments)
+> for a comparison.
 
 &nbsp;
 

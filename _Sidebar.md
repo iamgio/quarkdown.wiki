@@ -25,8 +25,6 @@
   - [Block vs. inline calls](syntax-of-a-function-call#block-vs-inline-function-calls)
 - [Declaring functions](declaring-functions)
 - [Dynamic typing](typing)
-- [Including other Quarkdown files](including-other-quarkdown-files)
-- [Importing external libraries](importing-external-libraries)
 - [Localization](localization)
 
 ### Setting up
@@ -44,6 +42,12 @@
 - [Caption position](caption-position)
 - [Table of contents](table-of-contents)
 - [Bibliography](bibliography)
+
+### Multi-file projects
+- [Including other Quarkdown files](including-other-quarkdown-files)
+- [Referencing other Quarkdown files](subdocuments)
+  - [Including vs. referencing](inclusion-vs-subdocuments)
+- [Importing external libraries](importing-external-libraries)
 
 ### Layout
 - [Stacks](stacks) (row, column, grid)
