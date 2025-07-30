@@ -76,6 +76,7 @@
 ### Utilities
 - [Advanced text formatting](text)
 - [Advanced code block](code)
+- [Explicit line breaks](line-breaks)
 - [TeX macros](tex-macros)
 
 ### Slides
