@@ -13,7 +13,7 @@ By default, speaker notes are displayed only when the document is viewed in the 
 
 > [!NOTE]
 >
-> Reveal.js requires a [web server](cli%3A-webserver) in order to enable the speaker view.
+> Reveal.js' speaker view requires an active [web server](cli%3A-webserver).
 
 ## Outside of speaker view
 
