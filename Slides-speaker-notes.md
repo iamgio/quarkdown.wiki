@@ -11,6 +11,10 @@ Calling the **`.speakernote`** function will add a speaker note to the current s
 
 By default, speaker notes are displayed only when the document is viewed in the **speaker view**, which can be enabled by pressing the **`S`** key while viewing the HTML presentation.
 
+> [!NOTE]
+>
+> Reveal.js requires a [web server](cli%3A-webserver) in order to enable the speaker view.
+
 ## Outside of speaker view
 
 Additionally, notes may be displayed outside of the speaker view, and also in exported PDF, by enabling `.slides speakernotes:{yes}` (see [Slides configuration](slides-configuration)).
