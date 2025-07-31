@@ -15,7 +15,7 @@ By default, speaker notes are displayed only when the document is viewed in the 
 >
 > Reveal.js' speaker view requires an active [web server](cli%3A-webserver).
 
-## Outside of speaker view
+## Outside speaker view
 
 Additionally, notes may be displayed outside of the speaker view, and also in exported PDF, by enabling `.slides speakernotes:{yes}` (see [Slides configuration](slides-configuration)).
 
