@@ -11,10 +11,10 @@ To address this, the **`.landscape`** function makes it possible to render conte
     Content
 ```
 
-<img width="700" alt="Landscape" src="https://github.com/user-attachments/assets/6c0fd29c-ef9c-4ee4-a4cd-e3586919b977" />
+<img width="700" alt="Landscape" src="https://github.com/user-attachments/assets/d408149f-e44e-4ab2-a2b0-44483d81d289" />
 
 &nbsp;
 
 The same content in portrait orientation would stretch content, reducing readability:
 
-<img width="700" alt="Portrait" src="https://github.com/user-attachments/assets/d408149f-e44e-4ab2-a2b0-44483d81d289" />
+<img width="700" alt="Portrait" src="https://github.com/user-attachments/assets/6c0fd29c-ef9c-4ee4-a4cd-e3586919b977" />
