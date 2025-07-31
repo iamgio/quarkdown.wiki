@@ -88,6 +88,7 @@
 ### Slides
 - [Slides configuration](slides-configuration)
 - [Interactive fragment](slides-fragment)
+- [Speaker notes](slides-speaker-notes)
 
 ### I/O
 - [Text content from file](file-data#file-text-content)
