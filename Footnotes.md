@@ -11,6 +11,8 @@ and another one[^second: This is another definition.].
 
 <img width="550" alt="Footnote" src="https://github.com/user-attachments/assets/fb12a9d9-ac1b-480a-a3d4-893e72eb819e" />
 
+&nbsp;
+
 In case an inlined footnote does not need to be referenced anywhere else, the label may be omitted (*anonymous* footnote):
 
 ```markdown
@@ -27,6 +29,8 @@ and another one[^first].
 
 
 <img width="550" alt="Footnote multi-reference" src="https://github.com/user-attachments/assets/303f217a-a082-4c6d-95f4-113aca3c7def" />
+
+&nbsp;
 
 Definitions can include inline formatting:
 
