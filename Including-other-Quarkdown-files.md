@@ -25,6 +25,14 @@ You can think of it **as if the content of the target file was inserted in place
 
 &nbsp;
 
+> [!NOTE]
+>
+> Do not confuse inclusion with [subdocumenting](subdocuments):
+> see [*Inclusion vs. subdocuments*](inclusion-vs-subdocuments)
+> for a comparison.
+
+&nbsp;
+
 # Context sharing
 
 Any information about the context and environment is automatically inherited and can be modified by the included files.  

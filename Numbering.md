@@ -2,6 +2,7 @@ The **`.numbering`** function sets the global numbering format of the document. 
 - Headings and [table of contents](table-of-contents) entries
 - [Figures](figure)
 - Tables
+- [Footnotes](footnotes)
 - Custom elements (`.numbered`)
 
 The configuration is represented by a [Dictionary](dictionary):
@@ -11,6 +12,7 @@ The configuration is represented by a [Dictionary](dictionary):
   - headings: <format>
   - figures: <format>
   - tables: <format>
+  - footnotes: <format>
 ```
 
 If a key is missing, its numbering is disabled.
@@ -140,6 +142,22 @@ Tables are numbered only if they feature a [**caption**](table-caption), which m
 
 <img width="550" alt="Table numbering" src="https://github.com/user-attachments/assets/b793205e-629f-414a-bee1-780daf636d87">
 
+&nbsp;
+
+# Footnotes
+
+The numbering format of [footnotes](footnotes) is flat, meaning it only considers the leftmost symbol, and the rest is ignored.
+
+If not specified, footnotes format defaults to `1` (decimal).
+
+```markdown
+.numbering
+  - footnotes: i
+
+Here is a footnote reference[^: First], and another one[^: Second].
+```
+
+<img width="550" alt="Footnote numbering" src="https://github.com/user-attachments/assets/c633b667-8b53-4cd6-8002-f0ac2c4a3032" />
 
 &nbsp;
 

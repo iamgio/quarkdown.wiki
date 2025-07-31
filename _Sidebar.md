@@ -25,12 +25,11 @@
   - [Block vs. inline calls](syntax-of-a-function-call#block-vs-inline-function-calls)
 - [Declaring functions](declaring-functions)
 - [Dynamic typing](typing)
-- [Including other Quarkdown files](including-other-quarkdown-files)
-- [Importing external libraries](importing-external-libraries)
 - [Localization](localization)
 
 ### Setting up
 - [Document metadata](document-metadata)
+  - [Document types](document-types)
 - [Theme](themes)
 - [CSS](css)
 - [Fonts](font-configuration)
@@ -44,6 +43,13 @@
 - [Caption position](caption-position)
 - [Table of contents](table-of-contents)
 - [Bibliography](bibliography)
+- [Footnotes](footnotes)
+
+### Multi-file projects
+- [Including other Quarkdown files](including-other-quarkdown-files)
+- [Referencing other Quarkdown files](subdocuments)
+  - [Including vs. referencing](inclusion-vs-subdocuments)
+- [Importing external libraries](importing-external-libraries)
 
 ### Layout
 - [Stacks](stacks) (row, column, grid)
@@ -76,6 +82,7 @@
 ### Utilities
 - [Advanced text formatting](text)
 - [Advanced code block](code)
+- [Explicit line breaks](line-breaks)
 - [TeX macros](tex-macros)
 
 ### Slides
