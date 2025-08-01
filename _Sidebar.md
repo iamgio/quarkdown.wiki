@@ -60,6 +60,7 @@
 - [Clip](clip)
 - [Box](box)
 - [Collapsible](collapsible)
+- [Landscape](landscape-content)
 - [Whitespace](whitespace)
 
 ### Charts & diagrams
