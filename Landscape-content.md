@@ -1,4 +1,4 @@
-> [!NOTE]
+> [!CAUTION]
 >
 > This feature is **experimental**.
 
