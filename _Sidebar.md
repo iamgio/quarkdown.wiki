@@ -96,6 +96,10 @@
 - [Table from CSV data](file-data#table-from-csv)
 - [Logging](logging)
 
+### Native content
+- [HTML](html)
+- [CSS](css)
+
 ### Value types
 - String
 - Number
@@ -110,10 +114,6 @@
 - [Size(s)](sizes)
 - [Color](color)
 - [Dynamic](typing)
-
-### Native content
-- [HTML](html)
-- [CSS](css)
 
 # Built-in libraries
 - [Paper](paper-library): abstract, definitions, theorems, and more
