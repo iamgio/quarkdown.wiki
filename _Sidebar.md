@@ -111,12 +111,12 @@
 - [Color](color)
 - [Dynamic](typing)
 
-# Built-in libraries
-- [Paper](paper-library): abstract, definitions, theorems, and more
-
-# Native content
+### Native content
 - [HTML](html)
 - [CSS](css)
+
+# Built-in libraries
+- [Paper](paper-library): abstract, definitions, theorems, and more
 
 # Extra features
 - [Media storage](media-storage)
