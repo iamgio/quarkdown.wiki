@@ -8,7 +8,7 @@ In particular, it exposes the following endpoints:
 
 - **`/reload`**: WebSocket endpoint for live reloading.
 
-  - Browsers connected to the `/live` endpoint listen to this endpoint and reload the page when it receives a reload message.
+  - Browsers connected to the `/live` endpoint start listening, and reload the page when it receives a reload message.
   - The CLI connects to this endpoint and sends a message every time a compilation is performed. When it does so, the server broadcasts a reload message to all connected browsers.
 
 ## Live preview wrapper
