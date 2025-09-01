@@ -1,5 +1,5 @@
 Quarkdown's webserver allows direct communication between the compiler and the browser,
-enabling automatic content reloading.
+making [live previewing](inside-live-preview) possible.
 
 The server can be started via **`quarkdown start`**.
 
