@@ -8,7 +8,7 @@ The server can be started via **`quarkdown start`**.
 > For that purpose, you can also use other webservers, such as Visual Studio Code's *Live Preview*, if you prefer.
 
 > [!TIP]
-> `quarkdown c ... -p` is shorthand for `quarkdown c ... && quarkdown start -f <generated file> -o`
+> `quarkdown c ... -p` is shorthand for `quarkdown c ... && quarkdown start -f <generated file> -b default`
 
 ### Options
 
@@ -16,4 +16,4 @@ The server can be started via **`quarkdown start`**.
 
 - **`-p <port>`** or **`--port <port>`**: the webserver's port. If unset, defaults to `8089`.
 
-- **`-o`** or **`--open`**: if set, opens the target file in the default browser.
+- **`-b <browser>`** or **`--browser <browser>`**: optional browser to open the served page on.
