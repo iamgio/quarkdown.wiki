@@ -39,4 +39,4 @@ Output HTML:
 
 ---
 
-*See next: [Post-rendering](pipeline%3A-post-rendering)*
+*See next: [Post-rendering](pipeline-%E2%80%90-post-rendering)*
