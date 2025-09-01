@@ -4,8 +4,7 @@ enabling automatic content reloading.
 The server can be started via **`quarkdown start`**.
 
 > [!IMPORTANT]
-> A webserver is **mandatory** in order to show *paged* documents, because of a paged.js requirement.  
-> For that purpose, you can also use other webservers, such as Visual Studio Code's *Live Preview*, if you prefer.
+> A webserver is **mandatory** in order to show *paged* documents, because of a paged.js requirement.
 
 > [!TIP]
 > `quarkdown c ... -p` is shorthand for `quarkdown c ... && quarkdown start -f <generated file> -b default`
