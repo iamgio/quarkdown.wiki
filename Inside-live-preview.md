@@ -36,7 +36,7 @@ sequenceDiagram
 When an iframe is reloaded, an unpleasant flickering effect can occur.
 In order to grant a smooth user experience, Quarkdown employs a technique called [double buffering](https://en.wikipedia.org/wiki/Double_buffering).
 
-For context, you constantly experience double buffering:
+For context, you are constantly exposed to double buffering:
 your GPU renders the next frame to an off-screen buffer while displaying the current frame. Once the next frame is ready, the buffers are swapped, resulting in a smooth transition without flickering.
 
 The same way, Quarkdown holds two iframes, `A` and `B`.  
