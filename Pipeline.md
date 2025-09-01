@@ -2,9 +2,9 @@
 
 When an input file is supplied to Quarkdown, it undergoes a process of elaboration to be transformed into an output resource, such as an HTML document that the browser can display. Under the hood, this process is represented by a **sequential pipeline**, in which the output of one stage becomes the input of the next one.
 
-1. [**Lexing**](pipeline%3A-lexing)
-2. [**Parsing**](pipeline%3A-parsing)
-3. [**Function call expansion**](pipeline%3A-function-call-expansion)
-4. [**Tree traversal**](pipeline%3A-tree-traversal)
-5. [**Rendering**](pipeline%3A-rendering)
-6. [**Post-rendering**](pipeline%3A-post-rendering)
+1. [**Lexing**](pipeline-%E2%80%90-lexing)
+2. [**Parsing**](pipeline-%E2%80%90-parsing)
+3. [**Function call expansion**](pipeline-%E2%80%90-function-call-expansion)
+4. [**Tree traversal**](pipeline-%E2%80%90-tree-traversal)
+5. [**Rendering**](pipeline-%E2%80%90-rendering)
+6. [**Post-rendering**](pipeline-%E2%80%90-post-rendering)
