@@ -3,10 +3,10 @@
 - [Latest build ↗](https://quarkdown.com/docs/latest/quarkdown-stdlib/)
 
 # CLI tools
-- [Compiler](cli---compiler)
+- [Compiler](cli-%E2%80%90-compiler)
 - [Exporting to PDF](pdf-export)
-- [Project creator](cli---project-creator)
-- [Webserver](cli---webserver)
+- [Project creator](cli-%E2%80%90-project-creator)
+- [Webserver](cli--%E2%80%90-webserver)
 
 # Markdown enhancements
 - [Figures](figure)
