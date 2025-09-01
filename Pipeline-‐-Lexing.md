@@ -37,4 +37,4 @@ To accomplish this separation, two distinct lexers are supplied: a block lexer a
 
 At the beginning, only the block lexer is invoked. Once the source is broken down into its outer blocks, they are passed to the parser which is delegated to search for nested information.
 
-*See next: [Parsing](pipeline%3A-parsing)*
+*See next: [Parsing](pipeline--%E2%80%90-parsing)*
