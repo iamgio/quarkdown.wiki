@@ -1,4 +1,4 @@
-Quarkdown's [webserver](cli-%E2%80%90-webserver) allows direct communication between the compiler and the browser, making live previewing possible.
+Quarkdown's [webserver](cli-%E2%80%90-webserver) allows direct communication between the compiler's CLI and the browser, making live previewing possible.
 
 In particular, it exposes the following endpoints:
 
