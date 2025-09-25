@@ -253,6 +253,8 @@ That's because we need to specify the numbering format for `greetings` in the `.
   - greetings: 1.a
 ```
 
+A numbered block can also be cross-referenced. See [*Cross-references*](cross-references#custom-numbered-elements) for details.
+
 Full example:
 
 ```markdown
