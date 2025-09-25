@@ -4,7 +4,8 @@ In Quarkdown, a cross-reference is created via the **`.ref {id}`** function, whe
 The function may appear either before or after the target element.
 
 > [!NOTE]
-> Cross-referencing works best when elements are numbered. See [*Numbering*](numbering) for details.
+> Cross-referencing works best when elements are numbered and a supported document language is set.  
+> See [*Numbering*](numbering) and [*Localization*](localization) for details.
 
 The ID is usually set via the `{#id}` syntax, in locations that depend on the element type, as the following sections explain.  
 For this guide, assume the `1.1` numbering format is used for all elements.
@@ -19,7 +20,7 @@ Once Quarkdown is installed, check out .ref {getting-started} for a quick guide.
 # Getting started {#getting-started}
 ```
 
-> TODO img
+<img width="650" alt="Sections" src="https://github.com/user-attachments/assets/15092d0a-1d4f-44b6-80e0-496561e739c1" />
 
 > [!TIP]
 > In HTML rendering, the reference ID of headings also sets the HTML `id` attribute, suitable for linking.
@@ -29,12 +30,12 @@ Once Quarkdown is installed, check out .ref {getting-started} for a quick guide.
 ## Figures
 
 ```markdown
-.ref {logo} shows the Quarkdown logo.
+The Quarkdown logo is shown in .ref {logo}.
 
 ![Logo](icon.svg "The Quarkdown icon") {#logo}
 ```
 
-> TODO img
+<img width="650" alt="Figures" src="https://github.com/user-attachments/assets/754320fd-442b-45d6-bc29-b4eebae5b22f" />
 
 &nbsp;
 
@@ -51,7 +52,7 @@ As shown in .ref {data}, coffee is the most popular beverage.
 {#data}
 ```
 
-> TODO img
+<img width="650" alt="Tables" src="https://github.com/user-attachments/assets/887a99e2-9c61-4be7-94d5-ef90c049d558" />
 
 With [caption](table-caption):
 
@@ -63,8 +64,6 @@ With [caption](table-caption):
 | Charlie| Coffee   |
 "Beverage preferences" {#data}
 ```
-
-> TODO img
 
 &nbsp;
 
@@ -84,7 +83,7 @@ E = mc^2
 $$$
 ```
 
-> TODO img
+<img width="650" alt="Equations" src="https://github.com/user-attachments/assets/a4c98ad5-e378-4edc-88bc-981fc721737a" />
 
 &nbsp;
 
@@ -100,7 +99,7 @@ fun main() {
 ```
 ~~~
 
-> TODO img
+<img width="650" alt="Code blocks" src="https://github.com/user-attachments/assets/5b870166-b571-41c4-85bc-880ec03216f6" />
 
 With [caption](code-caption):
 
@@ -121,11 +120,11 @@ fun main() {
 > `.numbered` elements are thoroughly explained in [*Numbering*](numbering#custom-numbered-elements).
 
 ```markdown
-Example .ref {my-example} shows a custom numbered element.
+In Example .ref {my-example} you can see a custom numbered element.
 
 .numbered {examples} ref:{my-example}
     number:
-    Example .number: this is a custom numbered element.
+    **Example .number:** this is a custom numbered element.
 ```
 
-> TODO img
+<img width="650" alt="Custom numbered elements" src="https://github.com/user-attachments/assets/aa711f85-52db-49d7-946d-08b826e3ebf7" />
