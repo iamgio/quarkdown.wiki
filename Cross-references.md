@@ -111,8 +111,6 @@ fun main() {
 ```
 ~~~
 
-> TODO img
-
 &nbsp;
 
 ## Custom numbered elements
