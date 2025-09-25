@@ -2,17 +2,20 @@ The **`.captionposition`**<sup>[[docs]](https://quarkdown.com/docs/quarkdown-std
 
 This applies to:
 - Figures
-  - [Figure Markdown extension](https://github.com/iamgio/quarkdown/wiki/figure)
-  - [`.figure`](https://github.com/iamgio/quarkdown/wiki/custom-figure)
-  - [Mermaid diagrams](https://github.com/iamgio/quarkdown/wiki/mermaid-diagrams) and derivatives (e.g. [XY charts](https://github.com/iamgio/quarkdown/wiki/xy-chart))
+  - [Figure Markdown extension](figure)
+  - [`.figure`](custom-figure)
+  - [Mermaid diagrams](mermaid-diagrams) and derivatives (e.g. [XY charts](xy-chart))
 - Tables
-  - [Table caption Markdown extension](https://github.com/iamgio/quarkdown/wiki/table-caption)
-  - [Tables from CSV](https://github.com/iamgio/quarkdown/wiki/File-data#table-from-csv)
+  - [Table caption Markdown extension](table-caption)
+  - [Tables from CSV](file-data#table-from-csv)
+- Code blocks
+  - [Code caption Markdown extension](code-caption)
+  - [`.code`](code)
 
 ---
 
 The function's primary parameter is called `default`, which sets the global style for all kinds of captioned elements.  
-Additional parameters `figures` and `tables` override the default position for those specific categories.
+Additional parameters `figures`, `tables` and `code` override the default position for those specific elements.
 
 Each parameter is optional and accepts `top`/`bottom` values.  
 By default, documents use `.captionposition {bottom}`.
