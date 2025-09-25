@@ -9,6 +9,8 @@ The function may appear either before or after the target element.
 The ID is usually set via the `{#id}` syntax, in locations that depend on the element type, as the following sections explain.  
 For this guide, assume the `1.1` numbering format is used for all elements.
 
+&nbsp;
+
 ## Sections
 
 ```markdown
@@ -22,6 +24,8 @@ Once Quarkdown is installed, check out .ref {getting-started} for a quick guide.
 > [!TIP]
 > In HTML rendering, the reference ID of headings also sets the HTML `id` attribute, suitable for linking.
 
+&nbsp;
+
 ## Figures
 
 ```markdown
@@ -31,6 +35,8 @@ Once Quarkdown is installed, check out .ref {getting-started} for a quick guide.
 ```
 
 > TODO img
+
+&nbsp;
 
 ## Tables
 
@@ -47,7 +53,7 @@ As shown in .ref {data}, coffee is the most popular beverage.
 
 > TODO img
 
-With caption:
+With [caption](table-caption):
 
 ```markdown
 | Person | Beverage |
@@ -59,6 +65,8 @@ With caption:
 ```
 
 > TODO img
+
+&nbsp;
 
 ## Equations
 
@@ -78,17 +86,35 @@ $$$
 
 > TODO img
 
+&nbsp;
+
 ## Code blocks (listings)
 
 ~~~markdown
-See the example in .ref {example}.
+See the main function in .ref {main}.
 
-```python {#example}
-print("Hello, World!")
+```kotlin {#main}
+fun main() {
+    println("Hello, World!")
+}
 ```
 ~~~
 
 > TODO img
+
+With [caption](code-caption):
+
+~~~markdown
+```kotlin "Hello World in Kotlin" {#main}
+fun main() {
+    println("Hello, World!")
+}
+```
+~~~
+
+> TODO img
+
+&nbsp;
 
 ## Custom numbered elements
 

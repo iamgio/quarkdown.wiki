@@ -13,6 +13,7 @@
 - [Image size](image-size)
 - [TeX formulas](tex-formulas)
 - [Table caption](table-caption)
+- [Code caption](code-caption)
 - [Decorative headings](numbering#decorative-headings)
 - [Alerts (quote types)](quote-types)
 - [Quotation source](quotation-source)
