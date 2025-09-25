@@ -179,15 +179,19 @@ The previous example, run with `figures: 1`, results in the following:
   - equations: (1)
 
 $ E = mc^2 $ {#energy}
+
+$ F = ma $ {#force}
 ```
 
 Conventionally, if the equation is not cross-referenced anywhere in the document, but you still want it to be numbered, `_` can be set as the ID:
 
 ```markdown
 $ E = mc^2 $ {#_}
+
+$ F = ma $ {#_}
 ```
 
-> TODO img
+<img width="550" alt="Equation numbering" src="https://github.com/user-attachments/assets/fffeec24-fb30-40bf-8d20-6d85701a009e" />
 
 &nbsp;
 
@@ -209,7 +213,7 @@ fun main() {
 ```
 ~~~
 
-> TODO img
+<img width="550" alt="Code blocks" src="https://github.com/user-attachments/assets/4ae8abca-1696-4745-af9c-b611fcb821ba" />
 
 &nbsp;
 
