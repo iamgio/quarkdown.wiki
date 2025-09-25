@@ -16,6 +16,7 @@
 - [Decorative headings](numbering#decorative-headings)
 - [Alerts (quote types)](quote-types)
 - [Quotation source](quotation-source)
+- [Cross-references](cross-references)
 - [Page breaks](page-break)
 - [Text symbols](text-symbols) (text replacement)
 
