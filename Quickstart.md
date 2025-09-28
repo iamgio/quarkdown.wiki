@@ -119,7 +119,7 @@ create [links](https://github.com/iamgio/quarkdown), and much more.
 1. An ordered list
 2. With multiple items
 
-![An image](image/logo.png)
+![Logo](image/logo.png)
 ```
 
 You may refer to resources such as [markdownguide ↗](https://www.markdownguide.org/basic-syntax) to know more about Markdown.
@@ -133,7 +133,7 @@ You might have noticed the image in the previous example was way too large.
 Quarkdown overcomes a well-known Markdown limitation by allowing image size specification:
 
 ```markdown
-!(50%)[An image](image/logo.png)
+!(50%)[Logo](image/logo.png)
 ```
 
 Great! The image is now perfectly sized.
@@ -145,13 +145,13 @@ If the unit is omitted, `px` is assumed.
 If you wish to specify both width and height:
 
 ```markdown
-!(6cm 2cm)[An image](image/logo.png)
+!(6cm 2cm)[Logo](image/logo.png)
 ```
 
 If you wish to specify only the height:
 
 ```markdown
-!(_ 2cm)[An image](image/logo.png)
+!(_ 2cm)[Logo](image/logo.png)
 ```
 
 ## Figures
@@ -160,10 +160,11 @@ If you wish to specify only the height:
 
 When an image is isolated from other content, like in the previous example, it becomes a figure, which is automatically centered and can have a caption.
 
-Let's enhance the previous image with a caption:
+Let's go to the previous image and enhance it with a caption:
 
 ```markdown
-!(50%)[An image](image/logo.png "The Quarkdown logo")
+- !(50%)[Logo](image/logo.png)
++ !(50%)[Logo](image/logo.png "The Quarkdown logo")
 ```
 
 > TODO img
@@ -181,7 +182,7 @@ Let's try adding equations to the bottom of our document:
 
 $ E = mc^2 $ is Einstein's mass-energy equivalence formula.
 
-$ f(x) = \frac{a}{b} $
+$ f(x, y) = \frac{x}{y} $
 ```
 
 You might notice that, despite having the same syntax, the second appears centered and on its own line. Just like figures, isolated equations automatically become block equations.
@@ -248,7 +249,7 @@ A variable can be overwritten by supplying an argument:
 
 > Reference: [Numbering](numbering)
 
-Many documents, especially academic ones, require some elements to be numbered, such as sections, figures, equations and tables. In Quarkdown, this can be achieved using the `.numbering` function.
+Many documents, especially academic ones, require some elements to be numbered, such as sections, figures, tables, equations and code. In Quarkdown, this can be achieved using the `.numbering` function.
 
 > [!NOTE]
 > `paged` documents come with a default numbering.
@@ -268,16 +269,16 @@ and set up a simple numbering scheme:
 ...
 ```
 
-> This YAML-like syntax is a particular key-value data type called [dictionary](dictionary).
+> This YAML-like syntax represents a [dictionary](dictionary) data type.
 
-Accepted 'counter' symbols are: 
+Valid symbols are: 
 - `1` (decimal)
 - `A` (uppercase letters)
 - `a` (lowercase letters)
 - `I` (uppercase Roman numerals)
 - `i` (lowercase Roman numerals)
 
-Any other symbol will be treated as literal text.
+Any other character will be treated as literal text.
 
 > TODO img
 
@@ -330,7 +331,25 @@ and much more[^: All Markdown features are supported in Quarkdown].
 
 # Cross-references
 
-TODO reference previous img and section
+> Reference: [Cross-references](cross-references)
+
+Cross-references allow referring to other elements in the document which can be numbered.
+
+The first step is to add an ID to the target element.
+After that, the element can be referenced using the `.ref {id}` function.
+
+Let's go back to our figure, add the `logo` ID to it and reference it in the text:
+
+```markdown
+- !(50%)[Logo](image/logo.png "The Quarkdown logo")
++ !(50%)[Logo](image/logo.png "The Quarkdown logo") {#logo}
++
++ The Quarkdown logo is shown in .ref {logo}.
+```
+
+See [Cross-references](cross-references) to learn how to add IDs to other elements, such as sections, tables, equations and code blocks.
+
+&nbsp;
 
 # Page margins and page counter
 
