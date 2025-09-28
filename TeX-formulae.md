@@ -1,9 +1,9 @@
-Quarkdown natively supports TeX math equations and formulas. When rendering to HTML, this feature is powered by [KaTeX](https://www.katex.org).
+Quarkdown natively supports TeX math equations and formulae. When rendering to HTML, this feature is powered by [KaTeX](https://www.katex.org).
 
 
 # Inline
 
-Inline formulas can be created by wrapping text between two `$` symbols. Both delimiters must be preceded and followed by a whitespace (or beginning/end of the line).
+Inline equations can be created by wrapping text between two `$` symbols. Both delimiters must be preceded and followed by a whitespace (or beginning/end of the line).
 
 ```latex
 Let $ \overline v = \frac {\Delta x} {\Delta t} $ be the **average velocity** of an object.
@@ -15,7 +15,7 @@ Let $ \overline v = \frac {\Delta x} {\Delta t} $ be the **average velocity** of
 
 # One-line block
 
-Block formulas are usually visually centered and share the same syntax as the inline ones, but need to be isolated from other content:
+Block equations are usually visually centered and share the same syntax as the inline ones, but need to be isolated from other content:
 
 ```latex
 The following function is a **Fourier Transform**:
