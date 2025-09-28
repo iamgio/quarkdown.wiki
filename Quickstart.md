@@ -134,6 +134,8 @@ create [links](https://github.com/iamgio/quarkdown), and much more.
 ![Logo](image/logo.png)
 ```
 
+<img width="650" alt="Markup" src="https://github.com/user-attachments/assets/0a9a43f8-5383-4a70-bd13-10580fad923c" />
+
 You may refer to resources such as [markdownguide ↗](https://www.markdownguide.org/basic-syntax) to know more about Markdown.
 
 ## Image size
@@ -149,6 +151,8 @@ Quarkdown overcomes a well-known Markdown limitation by allowing image size spec
 ```
 
 Great! The image is now perfectly sized.
+
+<img width="650" alt="Image size" src="https://github.com/user-attachments/assets/c7321c7e-9b06-4e62-836b-bfeb1e5feb85" />
 
 This sets the image width to 50% of the available width, while keeping the aspect ratio.
 Supported units include `px`, `pt`, `cm`, `mm`, `in`, and `%`.
@@ -184,7 +188,7 @@ and enhance it with a caption:
 !(50%)[Logo](image/logo.png "The Quarkdown logo")
 ```
 
-> TODO img
+<img width="650" alt="Figure" src="https://github.com/user-attachments/assets/34f6af0f-ec98-418a-aede-d484a89dd1c9" />
 
 ## Equations and formulae
 
@@ -204,7 +208,7 @@ $ f(x, y) = \frac{x}{y} $
 
 You might notice that, despite having the same syntax, the second appears centered and on its own line. Just like figures, isolated equations automatically become block equations.
 
-> TODO img
+<img width="650" alt="Equations" src="https://github.com/user-attachments/assets/2f6248fd-3423-47aa-8f6c-cf1c7fcbe887" />
 
 &nbsp;
 
@@ -288,6 +292,8 @@ and set up a simple numbering scheme:
 
 > This YAML-like syntax represents a [dictionary](dictionary) data type.
 
+<img width="650" alt="Numbering" src="https://github.com/user-attachments/assets/eca10ab2-70e8-492f-a1d7-c9b8a7bb4064" />
+
 Valid symbols are: 
 - `1` (decimal)
 - `A` (uppercase letters)
@@ -296,8 +302,6 @@ Valid symbols are:
 - `i` (lowercase Roman numerals)
 
 Any other character will be treated as literal text.
-
-> TODO img
 
 &nbsp;
 
@@ -318,8 +322,6 @@ In Quarkdown, it's as easy as calling the `.tableofcontents` function where you 
 # Quickstart
 ...
 ```
-
-> TODO img
 
 &nbsp;
 
@@ -350,8 +352,6 @@ and much more[^: All Markdown features are supported in Quarkdown].
 In `plain` documents, footnotes are more like side notes, and appear in the margin, next to the reference.
 In `paged` and `slides` documents, footnotes appear at the bottom of the page or slide.
 
-> TODO img
-
 &nbsp;
 
 # Cross-references
@@ -376,6 +376,8 @@ add the `logo` ID to it, and reference it in the text:
 
 The Quarkdown logo is shown in .ref {logo}.
 ```
+
+<img width="650" alt="Cross-reference" src="https://github.com/user-attachments/assets/b8522090-a09a-461a-a36c-fe52a5620b56" />
 
 See [Cross-references](cross-references) to learn how to add IDs to other elements, such as sections, tables, equations and code blocks.
 
@@ -535,7 +537,7 @@ visualized:
 .subdocumentgraph
 ```
 
-> TODO img
+<img width="650" alt="Subdocuments" src="https://github.com/user-attachments/assets/db85fe16-b558-4acb-9499-db39d62efbfa" />
 
 &nbsp;
 
