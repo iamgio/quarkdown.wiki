@@ -11,7 +11,7 @@
 # Markdown enhancements
 - [Figures](figure)
 - [Image size](image-size)
-- [TeX formulas](tex-formulas)
+- [TeX formulae](tex-formulae)
 - [Table caption](table-caption)
 - [Decorative headings](numbering#decorative-headings)
 - [Alerts (quote types)](quote-types)
