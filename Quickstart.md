@@ -513,3 +513,7 @@ visualized:
 &nbsp;
 
 # Conclusion
+
+Congratulations! You've completed the Quarkdown quickstart guide and are now familiar with its main features that will assist you with your first real document.
+
+From here, you can explore more advanced topics in the [wiki](https://github.com/iamgio/wiki) and [docs](https://quarkdown.com/docs/).
