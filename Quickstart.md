@@ -160,11 +160,16 @@ If you wish to specify only the height:
 
 When an image is isolated from other content, like in the previous example, it becomes a figure, which is automatically centered and can have a caption.
 
-Let's go to the previous image and enhance it with a caption:
+Let's go to the previous image:
 
 ```markdown
-- !(50%)[Logo](image/logo.png)
-+ !(50%)[Logo](image/logo.png "The Quarkdown logo")
+!(50%)[Logo](image/logo.png)
+```
+
+and enhance it with a caption:
+
+```markdown
+!(50%)[Logo](image/logo.png "The Quarkdown logo")
 ```
 
 > TODO img
@@ -338,25 +343,173 @@ Cross-references allow referring to other elements in the document which can be 
 The first step is to add an ID to the target element.
 After that, the element can be referenced using the `.ref {id}` function.
 
-Let's go back to our figure, add the `logo` ID to it and reference it in the text:
+Let's go back to our figure:
 
 ```markdown
-- !(50%)[Logo](image/logo.png "The Quarkdown logo")
-+ !(50%)[Logo](image/logo.png "The Quarkdown logo") {#logo}
-+
-+ The Quarkdown logo is shown in .ref {logo}.
+!(50%)[Logo](image/logo.png "The Quarkdown logo")
+```
+
+add the `logo` ID to it, and reference it in the text:
+
+```markdown
+!(50%)[Logo](image/logo.png "The Quarkdown logo") {#logo}
+
+The Quarkdown logo is shown in .ref {logo}.
 ```
 
 See [Cross-references](cross-references) to learn how to add IDs to other elements, such as sections, tables, equations and code blocks.
 
 &nbsp;
 
-# Page margins and page counter
+# Page margins and counter
 
-# Bibliography
+> References: [Page format](page-format), [Page margin content](page-margin-content), [Page counter](page-counter)
 
-# Layout control
+In `paged` and `slides` documents, you'll likely need a page counter
+to improve navigation and provide context to readers.
+
+First off, let's switch to the `paged` document type by changing `.doctype`'s value at the top of our document:
+
+```diff
+- .doctype {plain}
++ .doctype {paged}
+```
+
+> The default page format is A4.
+> Along with other properties, it can be changed using the `.pageformat` function:
+>
+> ```markdown
+> .pageformat {letter} margin:{2cm}
+> ```
+
+Let's now add a page counter to the bottom-right corner of each page:
+
+```markdown
+.docauthors
+    - ...
+
+.pagemargin {bottomright}
+    .currentpage / .totalpages
+
+.numbering
+    - ...
+```
+
+This way, each page will show its number, and the total number of pages.
+
+In general, `.pagemargin` can be used to add any kind of content to each page.
+See [Page margin content](page-margin-content) to see the available margin positions.
+
+&nbsp;
 
 # Multi-file projects
+
+> Reference: [Inclusion vs. subdocuments](inclusion-vs-subdocuments)
+
+There are two main ways to split a large document into multiple source files: 
+inclusion and subdocuments.
+
+## Including files
+
+> Reference: [Including other Quarkdown files](including-other-quarkdown-files)
+
+The `.include` function allows including the content of another Quarkdown file
+into the current one.
+
+This approach is common in LaTeX and other markup languages,
+in order to split a large document into smaller, more manageable files,
+such as one per chapter or section.
+
+For our quickstart, we could decide to split setup and content into two separate files:
+
+> my-document.qd
+
+```diff
+- .docname {MyDocument}
+- .doctype {paged}
+- .doclang {English}
+- .theme {paperwhite} layout:{latex}
+-
+- .docauthors
+-   - ...
+-
+- .numbering 
+-     - headings: 1.1.1
+-    - figures: 1.1
+
++ .include {setup.qd}
++ .include {content.qd}
+
+- .tableofcontents
+-
+- # Quickstart
+- ...
+```
+
+> setup.qd
+
+```markdown
+.docname {MyDocument}
+.doctype {paged}
+.doclang {English}
+.theme {paperwhite} layout:{latex}
+
+.docauthors
+    - Quarkdown
+
+.numbering 
+    - headings: 1.1.1
+    - figures: 1.1
+```
+
+> content.qd
+
+```markdown
+.tableofcontents
+
+# Quickstart
+
+...
+```
+
+Here we used `.include` twice. For a larger number of files,
+you might consider using `.includeall` instead:
+
+```markdown
+.includeall
+    - setup.qd
+    - content.qd
+```
+
+## Referencing files
+
+> Reference: [Subdocuments](subdocuments)
+
+The second approach involves subdocuments,
+particularly common in the area of knowledge bases and wikis.
+
+Subdocuments are independent units of content which share
+the same setup and configuration,
+and can be referenced from other documents through links.
+
+> my-document.qd
+
+```markdown
+- [Introduction](introduction.qd)
+- [Chapter 1](chapter1.qd)
+- [Chapter 2](chapter2.qd)
+- [Conclusion](conclusion.qd)
+```
+
+The knowledge graph formed by subdocuments can also be
+visualized:
+
+```markdown
+.subdocumentgraph
+```
+
+> TODO img
+
+&nbsp;
 
 # Conclusion
