@@ -47,7 +47,7 @@
 
 ### Multi-file projects
 - [Including other Quarkdown files](including-other-quarkdown-files)
-- [Referencing other Quarkdown files](subdocuments)
+- [Referencing other Quarkdown files](subdocuments) (subdocuments)
   - [Including vs. referencing](inclusion-vs-subdocuments)
 - [Importing external libraries](importing-external-libraries)
 
