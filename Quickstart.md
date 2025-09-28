@@ -425,7 +425,7 @@ For our quickstart, we could decide to split setup and content into two separate
 > my-document.qd
 
 ```diff
-- .docname {MyDocument}
+- .docname {Quickstart}
 - .doctype {paged}
 - .doclang {English}
 - .theme {paperwhite} layout:{latex}
