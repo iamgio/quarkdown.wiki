@@ -28,6 +28,18 @@ For this quickstart, we recommend the following options:
 - Document type: `plain`
 - Document language: `English`
 
+Once the project is created, open `my-document.qd` in your favorite text editor.
+
+You may also delete the existing content inside the first section.
+
+```diff
+# Quickstart
+
+- Welcome to [Quarkdown](https://github.com/iamgio/quarkdown)!
+- This is the starting point of your document.
+- ...
+```
+
 ## Choosing a document type
 
 > Reference: [Document types](document-types)
@@ -107,7 +119,7 @@ To try out basic markup within Quarkdown, you can append the following to the ex
 and feel free to play around with it:
 
 ```markdown
-## A tour of Quarkdown
+## A Quarkdown tour
 
 No need to reinvent the wheel: you can make text **bold** or *italic*,
 ~~strike through~~, add `inline code`,
@@ -319,7 +331,7 @@ Footnotes are a great way to add additional information without cluttering the m
 For our quickstart, let's go back to our introduction and add a footnote to it:
 
 ```markdown
-## A tour of Quarkdown
+## A Quarkdown tour
 
 No need to reinvent the wheel: you can make text **bold** or *italic*,
 ~~strike through~~, add `inline code`,
@@ -390,13 +402,13 @@ First off, let's switch to the `paged` document type by changing `.doctype`'s va
 > .pageformat {letter} margin:{2cm}
 > ```
 
-Let's now add a page counter to the bottom-right corner of each page:
+Let's now add a page counter to the bottom-center area of each page:
 
 ```markdown
 .docauthors
     - ...
 
-.pagemargin {bottomright}
+.pagemargin {bottomcenter}
     .currentpage / .totalpages
 
 .numbering
