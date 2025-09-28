@@ -103,7 +103,7 @@ or pressing `Ctrl/⌘+Shift+V`
 
 Quarkdown is built upon Markdown, with several GFM extensions.
 
-To try out basic markup within Quarkdown, you can append the following to `my-document.qd`,
+To try out basic markup within Quarkdown, you can append the following to the existing content of `my-document.qd`,
 and feel free to play around with it:
 
 ```markdown
@@ -298,6 +298,9 @@ It's common for longer documents to have a table of contents at the beginning, l
 In Quarkdown, it's as easy as calling the `.tableofcontents` function where you want the table of contents to appear, for example before the first section:
 
 ```markdown
+.numbering
+    - ...
+
 .tableofcontents
 
 # Quickstart
@@ -331,6 +334,11 @@ along with compact footnotes, which allow defining a footnote inline, right wher
 ```markdown
 and much more[^: All Markdown features are supported in Quarkdown].
 ```
+
+In `plain` documents, footnotes are more like side notes, and appear in the margin, next to the reference.
+In `paged` and `slides` documents, footnotes appear at the bottom of the page or slide.
+
+> TODO img
 
 &nbsp;
 
@@ -431,11 +439,14 @@ For our quickstart, we could decide to split setup and content into two separate
 - .theme {paperwhite} layout:{latex}
 -
 - .docauthors
--   - ...
+-     - ...
+-
+- .pagemargin {bottomright} 
+-     .currentpage / .totalpages
 -
 - .numbering 
 -     - headings: 1.1.1
--    - figures: 1.1
+-     - figures: 1.1
 
 + .include {setup.qd}
 + .include {content.qd}
@@ -443,6 +454,7 @@ For our quickstart, we could decide to split setup and content into two separate
 - .tableofcontents
 -
 - # Quickstart
+-
 - ...
 ```
 
@@ -456,6 +468,9 @@ For our quickstart, we could decide to split setup and content into two separate
 
 .docauthors
     - Quarkdown
+
+.pagemargin {bottomright} 
+    .currentpage / .totalpages
 
 .numbering 
     - headings: 1.1.1
