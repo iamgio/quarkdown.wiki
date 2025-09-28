@@ -1,25 +1,72 @@
 Welcome to Quarkdown! In this section, we'll explore the main steps and features that will help you create your first document.
 
-This guide provides a shallow overview and won't go into the specific details of each function. Here you'll find links to other wiki pages for in-depth explanations of the features we'll be using.
+> [!TIP]
+> If you're using VS Code, we strongly recommend installing
+> the [official Quarkdown extension](https://marketplace.visualstudio.com/items?itemName=quarkdown.quarkdown-vscode).
+
+This guide provides a shallow overview and won't go into the specific details of each feature. In each section you'll find links to other wiki pages for in-depth explanations of relevant features we'll be using.
 
 &nbsp;
 
 # Creating a document
 
-To create a new document, run the [project creator](cli--%E2%80%90-project-creator) from your terminal:
+> Reference: [Project Creator](cli--%E2%80%90-project-creator)
+
+To create a new document, run the project creator from your terminal:
 
 ```shell
-quarkdown create MyDocument
+quarkdown create my-document
 ```
 
-This will create a new folder called `MyDocument`.
+This will create a new folder named `my-document`.
 If you wish to use the working directory instead, you can omit the name.
 
-Compile the document to ensure everything is working:
+For this quickstart, we recommend the following options:
+
+- Project name: `Quickstart`
+- Authors: \<your name>
+- Document type: `plain`
+- Document language: `English`
+
+## Choosing a document type
+
+> Reference: [Document types](document-types)
+
+During the initial setup, you'll be asked to choose a document type, which can be one of the following:
+
+- **`plain`** - Continuous flow like Notion/Obsidian, great for web viewing.
+- **`paged`** - Traditional document with page breaks, ideal for PDFs.
+- **`slides`** - Presentation format with interactive navigation.
+
+## Choosing a theme
+
+> Reference: [Themes](themes)
+
+Themes are split into two groups: *color* themes, which define the color scheme of a document, and *layout* themes, which set the general structural rules of the layout.
+
+```
+.theme {paperwhite} layout:{latex}
+```
+
+Popular combinations are:
+
+- `paperwhite + latex` - Clean academic look (default)
+- `darko + minimal` - Dark theme with minimal styling
+- `beaver + beamer` - Academic presentation style
+
+See [Themes](themes) for a complete list of available themes.
+
+&nbsp;
+
+# Compiling
+
+> Reference: [Compiler](cli--%E2%80%90-compiler)
+
+Compile the document to ensure everything is working as expected:
 
 ```shell
-cd MyDocument
-quarkdown c main.qd
+cd my-document
+quarkdown c my-document.qd
 ```
 
 You should see the HTML output inside the `output` directory. Great!
@@ -27,9 +74,270 @@ You should see the HTML output inside the `output` directory. Great!
 To export to PDF:
 
 ```shell
-quarkdown c main.qd --pdf
+quarkdown c my-document.qd --pdf
 ```
 
 See the [PDF export](pdf-export) page for more information about PDF export and its requirements.
-If you installed Quarkdown via a package manager or install script,
-you should be all set.
+If you installed Quarkdown via a package manager or install script, you should be all set.
+
+&nbsp;
+
+# Live preview
+
+To launch live preview, append `-p` (preview) and `-w` (watch) to the compile command:
+
+```shell
+quarkdown c my-document.qd -p -w
+```
+
+This launches the default browser by default.
+To use a different one, use, for example, `--browser chrome`.
+
+If you're using VS Code with the Quarkdown extension,
+you can launch the live preview using the corresponding button
+or pressing `Ctrl/⌘+Shift+V`
+
+&nbsp;
+
+# Markup
+
+Quarkdown is built upon Markdown, with several GFM extensions.
+
+To try out basic markup within Quarkdown, you can append the following to `my-document.qd`,
+and feel free to play around with it:
+
+```markdown
+## A tour of Quarkdown
+
+No need to reinvent the wheel: you can make text **bold** or *italic*,
+~~strike through~~, add `inline code`,
+create [links](https://github.com/iamgio/quarkdown), and much more.
+
+- An unordered list
+- With multiple items
+
+1. An ordered list
+2. With multiple items
+
+![An image](image/logo.png)
+```
+
+You may refer to resources such as [markdownguide ↗](https://www.markdownguide.org/basic-syntax) to know more about Markdown.
+
+## Image size
+
+> References: [Image size](image-size), [Size](sizes)
+
+You might have noticed the image in the previous example was way too large.
+
+Quarkdown overcomes a well-known Markdown limitation by allowing image size specification:
+
+```markdown
+!(50%)[An image](image/logo.png)
+```
+
+Great! The image is now perfectly sized.
+
+This sets the image width to 50% of the available width, while keeping the aspect ratio.
+Supported units include `px`, `pt`, `cm`, `mm`, `in`, and `%`.
+If the unit is omitted, `px` is assumed.
+
+If you wish to specify both width and height:
+
+```markdown
+!(6cm 2cm)[An image](image/logo.png)
+```
+
+If you wish to specify only the height:
+
+```markdown
+!(_ 2cm)[An image](image/logo.png)
+```
+
+## Figures
+
+> Reference: [Figures](figures)
+
+When an image is isolated from other content, like in the previous example, it becomes a figure, which is automatically centered and can have a caption.
+
+Let's enhance the previous image with a caption:
+
+```markdown
+!(50%)[An image](image/logo.png "The Quarkdown logo")
+```
+
+> TODO img
+
+## Equations and formulae
+
+> Reference: [TeX formulae](tex-formulae)
+
+TeX equations can be included by means of the `$ expression $` syntax (beware of whitespaces).
+
+Let's try adding equations to the bottom of our document:
+
+```markdown
+### Equations
+
+$ E = mc^2 $ is Einstein's mass-energy equivalence formula.
+
+$ f(x) = \frac{a}{b} $
+```
+
+You might notice that, despite having the same syntax, the second appears centered and on its own line. Just like figures, isolated equations automatically become block equations.
+
+> TODO img
+
+&nbsp;
+
+# Function call syntax
+
+> Reference: [Syntax of a function call](syntax-of-a-function-call)
+
+Before going deeper into other features, let's briefly explore Quarkdown's function call syntax.
+
+Function calls start with a dot and use curly braces for arguments, which may be positional or named:
+
+```
+.pow {5} to:{2} is a mathematical operation.
+```
+
+Function calls can be *inline* or *block*, depending on whether they are isolated or not from other content.
+
+Block function calls also allow an indented *block argument*,
+which always refers to the last parameter of the function, positionally speaking:
+
+```
+.align {center}
+    This multi-line paragraph is the block argument,
+    and it's now centered in the document.
+```
+
+Multiple function calls can also be chained together,
+so that the output of one refers to the first parameter of the next:
+
+```markdown
+.sqrt {10}::round::multiply {2} <!-- 6 -->
+```
+
+> [!TIP]
+> A full list of available functions can be found in the [docs](https://quarkdown.com/docs/quarkdown-stdlib/).
+
+## Variables
+
+> Reference: [Variables](variables)
+
+A variable is defined using the `.var` function,
+and can be accessed like any function.
+
+```
+.var {name} {John}
+
+My name is .name
+```
+
+A variable can be overwritten by supplying an argument:
+
+```
+.name {Jane}
+```
+
+&nbsp;
+
+# Numbering
+
+> Reference: [Numbering](numbering)
+
+Many documents, especially academic ones, require some elements to be numbered, such as sections, figures, equations and tables. In Quarkdown, this can be achieved using the `.numbering` function.
+
+> [!NOTE]
+> `paged` documents come with a default numbering.
+
+Head to the top of our document's source code, right before the beginning of content,
+and set up a simple numbering scheme:
+
+```markdown
+.docauthors
+    - ...
+
+.numbering
+    - headings: 1.1.1
+    - figures: 1.1
+
+# Quickstart
+...
+```
+
+> This YAML-like syntax is a particular key-value data type called [dictionary](dictionary).
+
+Accepted 'counter' symbols are: 
+- `1` (decimal)
+- `A` (uppercase letters)
+- `a` (lowercase letters)
+- `I` (uppercase Roman numerals)
+- `i` (lowercase Roman numerals)
+
+Any other symbol will be treated as literal text.
+
+> TODO img
+
+&nbsp;
+
+# Table of contents
+
+> Reference: [Table of contents](table-of-contents)
+
+It's common for longer documents to have a table of contents at the beginning, listing all sections and subsections.
+
+In Quarkdown, it's as easy as calling the `.tableofcontents` function where you want the table of contents to appear, for example before the first section:
+
+```markdown
+.tableofcontents
+
+# Quickstart
+...
+```
+
+> TODO img
+
+&nbsp;
+
+# Footnotes
+
+> Reference: [Footnotes](footnotes)
+
+Footnotes are a great way to add additional information without cluttering the main text.
+For our quickstart, let's go back to our introduction and add a footnote to it:
+
+```markdown
+## A tour of Quarkdown
+
+No need to reinvent the wheel: you can make text **bold** or *italic*,
+~~strike through~~, add `inline code`,
+create [links](https://github.com/iamgio/quarkdown), and much more[^1].
+
+[^1]: All Markdown features are supported in Quarkdown
+```
+
+This is the GFM footnote syntax, which Quarkdown fully supports,
+along with compact footnotes, which allow defining a footnote inline, right where it's referenced:
+
+```markdown
+and much more[^: All Markdown features are supported in Quarkdown].
+```
+
+&nbsp;
+
+# Cross-references
+
+TODO reference previous img and section
+
+# Page margins and page counter
+
+# Bibliography
+
+# Layout control
+
+# Multi-file projects
+
+# Conclusion
