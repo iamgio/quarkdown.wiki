@@ -1,3 +1,6 @@
+# Getting started *[NEW!]*
+- [Quickstart](quickstart)
+
 # Documentation
 - [Stable ↗](https://quarkdown.com/docs/quarkdown-stdlib/)
 - [Latest build ↗](https://quarkdown.com/docs/latest/quarkdown-stdlib/)
