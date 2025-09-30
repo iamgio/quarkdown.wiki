@@ -1,38 +1,67 @@
-The **`.numbering`** function sets the global numbering format of the document. When a numbering format is set, counters are displayed in:
+The **`.numbering`** function sets the global numbering configuration of the document. The following elements can be numbered:
 - Headings and [table of contents](table-of-contents) entries
 - [Figures](figure)
 - Tables
+- [Equations](math)
+- Code blocks
 - [Footnotes](footnotes)
 - Custom elements (`.numbered`)
 
-The configuration is represented by a [Dictionary](dictionary):
+The configuration is represented by a [Dictionary](dictionary).
+The following snippet shows the full configuration schema, where all entries are optional:
 
 ```yaml
 .numbering
   - headings: <format>
   - figures: <format>
   - tables: <format>
+  - equations: <format>
+  - code: <format>
   - footnotes: <format>
 ```
 
-If a key is missing, its numbering is disabled.
-
-Each format parameter accepts either `none` or a string where each character represents either a counter or a fixed symbol:
+Each format parameter accepts either `none`, or a string where each character represents either a counter or a fixed symbol:
 - `1` for decimal (`1, 2, 3, ...`)
 - `a` for lowercase latin alphabet (`a, b, c, ...`)
 - `A` for uppercase latin alphabet (`A, B, C, ...`)
 - `i` for lowercase roman numerals (`i, ii, iii, ...`)
 - `I` for uppercase roman numerals (`I, II, III, ...`)
-- Any other character is a fixed symbol
+- Any other character is a fixed symbol.
+
+## Default formats
 
 The default numbering format, if unspecified, is:
-- For `paged` documents (can be disabled via `.nonumbering`):
+
+- For `paged` documents:
   - `1.1.1` for headings;
-  - `1.1` for figures and tables.
+  - `1.1` for figures and tables;
+  - `(1)` for equations;
+  - `1` for footnotes.
 
-- None for other documents
+- For `plain` documents:
+  - `(1)` for equations;
+  - `1` for footnotes.
 
-# Headings
+- For `slides` documents:
+  - `1` for footnotes.
+
+Any active numbering configuration can be turned off via the **`.nonumbering`** function.
+
+## Merging configurations
+
+By default, `.numbering` enhances the current numbering configuration by merging the new configuration with the existing one,
+meaning that only the specified entries are updated, while the rest remain unchanged.
+
+To avoid merging, thus turning off numbering rules for unspecified entries, set the `merge:{no}` argument:
+
+```yaml
+.numbering merge:{no}
+  - figures: 1.1
+```
+
+&nbsp;
+
+## Headings
 
 ```markdown
 .numbering
@@ -71,7 +100,7 @@ Decorative headings also don't appear in [table of contents](table-of-contents).
 
 &nbsp;
 
-# Figures
+## Figures
 
 [Figures](figure) are numbered only if they feature a **caption**, which may also be empty.
 
@@ -97,15 +126,14 @@ Decorative headings also don't appear in [table of contents](table-of-contents).
 
 &nbsp;
 
-When numbering figures and tables, the amount of symbols in the format dictates the rules which cause the counters to reset.  
-The previous example, run with `figures:{1}`, results in the following:
+When numbering elements, the amount of symbols in the format dictates the rules which cause the counters to reset.  
+The previous example, run with `figures: 1`, results in the following:
 
 <img width="550" alt="Figure numbering with format 1" src="https://github.com/user-attachments/assets/a79104ac-0106-46aa-a7a8-f38f8065b997">
 
+&nbsp;
 
-# Tables
-
-Tables are numbered only if they feature a [**caption**](table-caption), which may also be empty.
+## Tables
 
 ```markdown
 .numbering
@@ -128,7 +156,6 @@ Tables are numbered only if they feature a [**caption**](table-caption), which m
 | **Anne**  | 24  | Hamburger     |
 | **Lucas** | 19  | Pizza         |
 | **Joe**   | 32  | Sushi         |
-""
 
 # Title
 
@@ -137,14 +164,60 @@ Tables are numbered only if they feature a [**caption**](table-caption), which m
 | **Anne**  | 24  | Hamburger     |
 | **Lucas** | 19  | Pizza         |
 | **Joe**   | 32  | Sushi         |
-""
 ```
 
 <img width="550" alt="Table numbering" src="https://github.com/user-attachments/assets/b793205e-629f-414a-bee1-780daf636d87">
 
 &nbsp;
 
-# Footnotes
+## Equations
+
+[Math blocks](math) (equations) are numbered only if they feature a [cross-reference ID](cross-references).
+
+```markdown
+.numbering
+  - equations: (1)
+
+$ E = mc^2 $ {#energy}
+
+$ F = ma $ {#force}
+```
+
+Conventionally, if the equation is not cross-referenced anywhere in the document, but you still want it to be numbered, `_` can be set as the ID:
+
+```markdown
+$ E = mc^2 $ {#_}
+
+$ F = ma $ {#_}
+```
+
+<img width="550" alt="Equation numbering" src="https://github.com/user-attachments/assets/fffeec24-fb30-40bf-8d20-6d85701a009e" />
+
+&nbsp;
+
+## Code blocks
+
+~~~markdown
+.numbering
+  - code: 1
+
+```python
+def hello():
+    print("Hello, world!")
+```
+
+```kotlin
+fun main() {
+    println("Hello, world!")
+}
+```
+~~~
+
+<img width="550" alt="Code blocks" src="https://github.com/user-attachments/assets/4ae8abca-1696-4745-af9c-b611fcb821ba" />
+
+&nbsp;
+
+## Footnotes
 
 The numbering format of [footnotes](footnotes) is flat, meaning it only considers the leftmost symbol, and the rest is ignored.
 
@@ -161,7 +234,7 @@ Here is a footnote reference[^: First], and another one[^: Second].
 
 &nbsp;
 
-# Custom numbered elements
+## Custom numbered elements
 
 Along with built-in numerable elements we just discussed, Quarkdown additionally allows any element to be numbered if wrapped in a `.numbered` block.
 
@@ -183,6 +256,8 @@ That's because we need to specify the numbering format for `greetings` in the `.
   ...
   - greetings: 1.a
 ```
+
+A numbered block can also be cross-referenced. See [*Cross-references*](cross-references#custom-numbered-elements) for details.
 
 Full example:
 

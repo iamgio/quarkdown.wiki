@@ -1,4 +1,4 @@
-The Quarkdown flavor introduces table captions, which can be set by adding a line right under the table. The content is wrapped between double quotes, single quotes or parentheses, exactly like the image *title* attribute.
+The Quarkdown flavor introduces table captions, which can be set by adding a line right under the table. The content is wrapped between double quotes, single quotes or parentheses, exactly like the image *title* attribute and [code captions](code-caption).
 
 ```
 | Country | Capital |
@@ -13,7 +13,7 @@ The Quarkdown flavor introduces table captions, which can be set by adding a lin
 
 &nbsp;
 
-The caption must be situated immediately next to the table, on a new line. The following example renders a paragraph instead of a caption:
+The caption must be located immediately next to the table, on a new line. The following example renders a paragraph instead of a caption:
 
 ```
 | Country | Capital |
@@ -29,4 +29,4 @@ The caption must be situated immediately next to the table, on a new line. The f
 
 &nbsp;
 
-Tables can be **numbered**: see [Numbering](numbering) for further information.
+Tables can also be **numbered**: see [Numbering](numbering) for further information.

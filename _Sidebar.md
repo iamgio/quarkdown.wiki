@@ -1,3 +1,6 @@
+# Getting started *[NEW!]*
+- [Quickstart](quickstart)
+
 # Documentation
 - [Stable ↗](https://quarkdown.com/docs/quarkdown-stdlib/)
 - [Latest build ↗](https://quarkdown.com/docs/latest/quarkdown-stdlib/)
@@ -13,9 +16,11 @@
 - [Image size](image-size)
 - [TeX formulae](tex-formulae)
 - [Table caption](table-caption)
+- [Code caption](code-caption)
 - [Decorative headings](numbering#decorative-headings)
 - [Alerts (quote types)](quote-types)
 - [Quotation source](quotation-source)
+- [Cross-references](cross-references)
 - [Page breaks](page-break)
 - [Text symbols](text-symbols) (text replacement)
 
