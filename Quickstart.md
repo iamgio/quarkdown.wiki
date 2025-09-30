@@ -46,7 +46,7 @@ You may also delete the existing content inside the first section.
 
 During the initial setup, you'll be asked to choose a document type, which can be one of the following:
 
-- **`plain`** - Continuous flow like Notion/Obsidian, great for web viewing.
+- **`plain`** - Continuous flow like Notion/Obsidian, great for knowledge management and web viewing.
 - **`paged`** - Traditional document with page breaks, ideal for PDFs.
 - **`slides`** - Presentation format with interactive navigation.
 
