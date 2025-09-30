@@ -106,7 +106,7 @@ This launches the default browser by default.
 To use a different one, use, for example, `--browser chrome`.
 
 If you're using VS Code with the Quarkdown extension,
-you can launch the live preview using the corresponding button
+you can launch the live preview using the corresponding 🔍 button
 or pressing `Ctrl/⌘+Shift+V`
 
 &nbsp;
