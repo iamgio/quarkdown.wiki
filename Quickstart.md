@@ -1,4 +1,4 @@
-Welcome to Quarkdown! In this section, we'll explore the main steps and features that will help you create your first document.
+Welcome to Quarkdown! In this page, we'll explore the main steps and features that will help you create your first document.
 
 > [!TIP]
 > If you're using VS Code, we strongly recommend installing
