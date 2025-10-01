@@ -35,7 +35,7 @@ You may also delete the existing content inside the first section.
 ```diff
 # Quickstart
 
-- Welcome to [Quarkdown](https://github.com/iamgio/quarkdown)!
+- Welcome to [Quarkdown](https://quarkdown.com)!
 - This is the starting point of your document.
 - ...
 ```
@@ -123,7 +123,7 @@ and feel free to play around with it:
 
 No need to reinvent the wheel: you can make text **bold** or *italic*,
 ~~strike through~~, add `inline code`,
-create [links](https://github.com/iamgio/quarkdown), and much more.
+create [links](https://quarkdown.com), and much more.
 
 - An unordered list
 - With multiple items
@@ -337,7 +337,7 @@ For our quickstart, let's go back to our introduction and add a footnote to it:
 
 No need to reinvent the wheel: you can make text **bold** or *italic*,
 ~~strike through~~, add `inline code`,
-create [links](https://github.com/iamgio/quarkdown), and much more[^1].
+create [links](https://quarkdown.com), and much more[^1].
 
 [^1]: All Markdown features are supported in Quarkdown
 ```
