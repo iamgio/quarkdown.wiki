@@ -31,6 +31,42 @@ CSS styles can also be loaded from file by means of the [`.read`](file-data) fun
 
 &nbsp;
 
+# Custom classes
+
+Specific elements can be assigned custom CSS class names by means of the `classname` parameter, available in [`.container`](container) (for blocks) and [`.text`](text) (for inlines).
+
+```
+.container classname:{my-custom-class}
+    This is a block with a custom class.
+
+---
+
+This is an .text {inline text} classname:{my-custom-class} with a custom class.
+
+.css
+    .my-custom-class {
+      padding: 8px;
+      background: linear-gradient(to right, pink 0%, lightblue 100%);
+    }
+```
+
+<img width="600" alt="Custom classes" src="https://github.com/user-attachments/assets/448d5be9-dbaf-4117-adc1-46359e8a7fc8" />
+
+> [!TIP]
+> Create your own elements through [custom functions](declaring-functions):
+>
+> ```
+> .function {mytext}
+>    content:
+>    .text {.content} classname:{my-custom-class}
+>
+> This is a .mytext {text} and here is .mytext {another}.
+> ```
+>
+> <img width="600" alt="Custom elements" src="https://github.com/user-attachments/assets/8f1f9ad9-5b17-4b06-b43f-4b723c7602d5" />
+
+&nbsp;
+
 # Overriding properties
 
 If the purpose is to *override* Quarkdown's default style, then the suggested approach is to take advantage of the **`.cssproperties`**<sup>[[docs]](https://quarkdown.com/docs/quarkdown-stdlib/com.quarkdown.stdlib.module.Injection/cssproperties.html)</sup> function.

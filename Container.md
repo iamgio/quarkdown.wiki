@@ -75,6 +75,7 @@ Optional parameters:
 | `alignment` | Content alignment. | `start`, `center`, `end` | Browser's default. |
 | `textalignment` | Text alignment. | `start`, `center`, `end`, `justify` | Browser's default. |
 | `fontsize`, `fontweight`, `fontstyle`, `fontvariant`, `textdecoration`, `textcase` | Text transformation. See [*Advanced text formatting*](text) for all details. | | (none) |
+| `classname` | Custom CSS class name. | String | (none) |
 
 &nbsp;
 
