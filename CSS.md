@@ -39,6 +39,10 @@ Specific elements can be assigned custom CSS class names by means of the `classn
 .container classname:{my-custom-class}
     This is a block with a custom class.
 
+    - Item 1
+    - Item 2
+    - Item 3
+
 ---
 
 This is an .text {inline text} classname:{my-custom-class} with a custom class.
