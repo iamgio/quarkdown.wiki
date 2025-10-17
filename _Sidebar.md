@@ -23,6 +23,7 @@
 - [Cross-references](cross-references)
 - [Page breaks](page-break)
 - [Text symbols](text-symbols) (text replacement)
+- [Emojis](emojis)
 
 # Functions
 - [Syntax of a function call](syntax-of-a-function-call)
