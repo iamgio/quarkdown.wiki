@@ -26,9 +26,11 @@ For a complete list of supported shortcodes, refer to the [Emoji Cheat Sheet](ht
 
 ### Variants
 
-- Simple shortcodes: `.emoji {wink}` produces 😉
-- Shortcodes with one skin tone: `.emoji {waving-hand~medium-dark}` produces 👋🏾
-- Shortcodes with two skin tones: `.emoji {people-holding-hands~medium-light,medium-dark}` produces 🧑🏼‍🤝‍🧑🏾
+| Type | Result | Code |
+|---|:---:|---|
+| Simple shortcode | 😉 | `.emoji {wink}` |
+| One skin tone | 👋🏾 | `.emoji {waving-hand~medium-dark}` |
+| Two skin tones | 🧑🏼‍🤝‍🧑🏾 | `.emoji {people-holding-hands~medium-light,medium-dark}` |
 
 ### Credits
 
