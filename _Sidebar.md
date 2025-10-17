@@ -43,6 +43,7 @@
   - [Multi-column layout](multi%E2%80%90column-layout)
 - [Page margin content](page-margin-content)
 - [Page counter](page-counter)
+- [Persistent headings](persistent-headings)
 - [Automatic page break](page-break#automatic-break)
 - [Numbering](numbering)
 - [Paragraph style](paragraph-style)
