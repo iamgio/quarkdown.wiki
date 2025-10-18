@@ -422,6 +422,23 @@ This way, each page will show its number, and the total number of pages.
 In general, `.pagemargin` can be used to add any kind of content to each page.
 See [Page margin content](page-margin-content) to see the available margin positions.
 
+## Persistent headings
+
+> Reference: [Persistent headings](persistent-headings)
+
+Page margins can also be used to display the current section, such as chapter title, on each page. The following example displays the current level-1 heading in the bottom left margin:
+
+```markdown
+.pagemargin {bottomcenter}
+    ...
+
+.pagemargin {bottomleft}
+    .lastheading depth:{1}
+
+.numbering
+    - ...
+```
+
 &nbsp;
 
 # Multi-file projects
@@ -457,6 +474,9 @@ For our quickstart, we could decide to split setup and content into two separate
 -
 - .pagemargin {bottomright} 
 -     .currentpage / .totalpages
+-
+- .pagemargin {bottomleft}
+-     .lastheading depth:{1}
 -
 - .numbering 
 -     - headings: 1.1.1
