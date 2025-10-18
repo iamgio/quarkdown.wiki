@@ -266,6 +266,77 @@ A variable can be overwritten by supplying an argument:
 
 &nbsp;
 
+# Custom elements
+
+> Reference: [Declaring functions](declaring-functions), [Boxes](boxes)
+
+Custom functions can be defined via `.function`.
+Functions are reusable, versatile components that can encapsulate logic and content.
+In this guide, we'll create a function that generates an *Example* box,
+commonly used in educational documents.
+
+Let's start by defining a function without parameters:
+
+```markdown
+.docauthors
+    - ...
+
+.function {example}
+    .box {Example} type:{tip}
+        This is my example!
+
+# Quickstart
+...
+```
+
+And let's call it:
+
+```markdown
+# Quickstart
+
+.example
+
+...
+```
+
+Great! Calling `.example` now produces a nicely formatted box.
+
+Let's enhance our function by adding a parameter for the content of the box.
+The syntax for parameters is `param1 param2 param3:`.
+
+```markdown
+.function {example}
+    content:
+    .box {Example} type:{tip}
+        .content
+```
+
+And let's update the call accordingly.
+
+```markdown
+.example
+    This is my example!
+```
+
+<img width="650" alt="Custom element" src="https://github.com/user-attachments/assets/039bdd8b-a47f-4ebb-996d-ba0de4632a35" />
+
+&nbsp;
+
+Congratulations! You've created your first reusable element that relies on [box](boxes).
+Many more layout tools are available, such as [containers](container) and [stacks](stacks).
+
+If you're looking for advanced styling of custom elements, you may even use
+CSS rules: see [CSS](css) for more information.
+
+> For the sake of simplicity for this guide, let's remove the function call:
+>
+> ```diff
+> - .example
+> -    This is my example!
+> ```
+
+&nbsp;
+
 # Numbering
 
 > Reference: [Numbering](numbering)
@@ -285,6 +356,9 @@ and set up a simple numbering scheme:
 .numbering
     - headings: 1.1.1
     - figures: 1.1
+
+.function {example}
+    ...
 
 # Quickstart
 ...
