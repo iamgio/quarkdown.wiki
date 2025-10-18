@@ -32,3 +32,22 @@ Example:
 ## Other parameters
 
 - **`size`**: base font [size](sizes). Other elements, such as headings, will scale accordingly. For example `12px`.
+
+&nbsp;
+
+## Fallbacks (multi-language documents)
+
+Multiple `.font` calls create overlapped font configurations.
+Each font configuration will override the previous one,
+as long as it contains glyphs for the characters being rendered.
+Otherwise, the previous font configuration will be used as a fallback.
+
+This is particularly useful for multi-language documents,
+such as documents containing both Latin and CJK (Chinese, Japanese, Korean) characters. For example, you may set a primary font for Latin characters and a fallback font for CJK characters:
+
+```markdown
+.font {GoogleFonts:Ma Shan Zheng}
+.font {GoogleFonts:Corinthia}
+```
+
+<img width="650" alt="Multi-language fonts" src="https://github.com/user-attachments/assets/eef3f8e1-8073-4569-817f-1eb90b951780" />
