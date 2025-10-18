@@ -84,8 +84,7 @@
 - [Destructuring](destructuring)
 - [String manipulation](string-manipulation)
 - [Table manipulation](table-manipulation): sorting, computing, and more
-- Generators
-  - [Table](table-generator)
+- [Table generation](table-generation)
 
 ### Utilities
 - [Advanced text formatting](text)
