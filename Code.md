@@ -41,3 +41,10 @@ Line numbers are required to be enabled in order for this to work, due to the in
 ```
 
 <img width="900" alt="Focused code" src="https://github.com/user-attachments/assets/c9a3a22a-302f-4217-bda9-c38c95caeb65">
+
+&nbsp;
+
+## Inline code
+
+Alongside with `.code` as a dynamic alternative to triple backticks (`` ``` ``),
+**`.codespan {text}`** can be used as a dynamic alternative to inline backticks (`` `text` ``), allowing function calls within its content.
