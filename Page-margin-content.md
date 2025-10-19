@@ -14,16 +14,38 @@ The function accepts an optional `position` and a body argument `content`:
 
 | Parameter | Description | Accepts |
 |-----------|-------------|---------|
-| `position` | Page area to target. | `topleftcorner`, `topleft`, `topcenter` (default), `topright`, `toprightcorner`, `righttop`, `rightmiddle`, `rightbottom`, `bottomrightcorner`, `bottomright`, `bottomcenter`, `bottomleft`, `bottomleftcorner`, `leftbottom`, `leftmiddle`, `lefttop` |
+| `position` | Page area to target. | `topleftcorner`, `topleft`, `topcenter`, `topright`, `toprightcorner`, `righttop`, `rightmiddle`, `rightbottom`, `bottomrightcorner`, `bottomright`, `bottomcenter`, `bottomleft`, `bottomleftcorner`, `leftbottom`, `leftmiddle`, `lefttop`, *`topoutsidecorner`, `topoutside`, `topinsidecorner`, `topinside`, `bottomoutsidecorner`, `bottomoutside`, `bottominsidecorner`, `bottominside`* |
 | `content` | Element to display. | [Block content](markdown-content#block-content) |
 
-```
+```markdown
 .pagemargin {topright}
-  **This** is a margin content.
+    **This** is a margin content.
 ```
 
-<img width="500" alt="Page margin" src="https://github.com/user-attachments/assets/ef0dfc4d-14b7-4def-a2f8-44f4c6b55d67" />
+<img width="650" alt="Fixed positions" src="https://github.com/user-attachments/assets/e3f41b50-179b-4e53-a7df-8cf01c84f026" />
 
+&nbsp;
+
+# Mirror positions
+
+Along with fixed positions, such as `topright` or `bottomleft`,
+there is also support for *mirror positions*, which adapt based on whether the page is left (even number) or right (odd number).
+
+Mirror positions are marked in italics in the table above,
+and refer to `outside` and `inside` areas:
+
+```markdown
+.pagemargin {topoutside}
+    **This** is a margin content.
+```
+
+<img width="650" alt="Mirror positions" src="https://github.com/user-attachments/assets/b5283de2-52e7-4e71-b266-95955c51116a" />
+
+
+Although they are primarily designed for `paged` documents,
+mirror positions are also supported in `slides` ones.
+
+&nbsp;
 
 # Footer
 
@@ -35,15 +57,16 @@ The **`.footer`** function is a shorthand for `.pagemargin {bottomcenter}`.
 .theme {beaver} layout:{beamer}
 
 .footer
-  .docauthor
+    .docauthor
 
-  **.docname**
+    **.docname**
 
-  [GitHub](https://github.com/iamgio/quarkdown)
+    [GitHub](https://github.com/iamgio/quarkdown)
 ```
 
 <img width="700" alt="Page footer" src="https://github.com/user-attachments/assets/2fd57bef-e6ed-48b4-a7b6-dd71a03030cd" />
 
+&nbsp;
 
 # Page counter
 
