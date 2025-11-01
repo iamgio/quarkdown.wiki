@@ -58,6 +58,12 @@ A heading is marked as decorative if a `!` is appended to the last `#` sign. For
 ##! A decorative heading
 ```
 
+Decorative headings can appear in table of contents if the optional `includeunnumbered` parameter is enabled:
+
+```
+.tableofcontents includeunnumbered:{yes}
+```
+
 # Custom numbering
 
 A custom numbering format can be set via `.numbering`. See [Numbering](numbering) for more.
