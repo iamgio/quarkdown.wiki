@@ -4,7 +4,7 @@ The **`.css`**<sup>[[docs]](https://quarkdown.com/docs/quarkdown-stdlib/com.quar
 > CSS styles are applied only in HTML (and HTML-PDF) documents,
 > and won't have any effect in other future targets.
 >
-> This topic is thoroughly covered in the [HTML](HTML.md) page.
+> This topic is thoroughly covered in the [HTML](HTML) page.
 
 ```css
 .css
@@ -23,7 +23,7 @@ CSS styles can also be loaded from file by means of the [`.read`](file-data) fun
 ```
 
 > [!NOTE]
-> Contrary to what happens with, for example, [`.code`](Code.md), `.css` does not allow
+> Contrary to what happens with, for example, [`.code`](code), `.css` does not allow
 > function calls inside the body argument, since they would be ambiguous with the
 > CSS syntax.
 >
@@ -75,7 +75,7 @@ This is an .text {inline text} classname:{my-custom-class} with a custom class.
 
 If the purpose is to *override* Quarkdown's default style, then the suggested approach is to take advantage of the **`.cssproperties`**<sup>[[docs]](https://quarkdown.com/docs/quarkdown-stdlib/com.quarkdown.stdlib.module.Injection/cssproperties.html)</sup> function.
 
-This function takes a [dictionary](Dictionary.md) of strings, where each item is a `--qd-*` CSS property and value pair.
+This function takes a [dictionary](dictionary) of strings, where each item is a `--qd-*` CSS property and value pair.
 
 > **Why is this preferred over `.css`?**  
 >
