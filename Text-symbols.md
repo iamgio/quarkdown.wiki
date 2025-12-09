@@ -4,7 +4,8 @@ Text is automatically replaced wherever inline content is accepted (e.g. paragra
 
 | Syntax | Rendered | Conditions                                                                                    |
 |--------|----------|-----------------------------------------------------------------------------------------------|
-| -      | —        | Preceded by a word character and a whitespace, followed by a whitespace and a word character. |
+| --     | — (em-dash) |                                                                                            |
+| -      | – (en-dash) | Preceded by a word character and a whitespace, followed by a whitespace and a word character. |
 | ...    | …        | Either at the beginning or end of a word, not in-between.                                     |
 | ->     | →        |                                                                                               |
 | <-     | ←        |                                                                                               |
