@@ -39,19 +39,40 @@ As any other collection, the result can be iterated upon, or supplied to other f
 .includeall {.listfiles {somedirectory} sortby:{name}}
 ```
 
+# Getting a file name
+
+The **`.filename {path} {extension?}`**<sup>[[docs]](https://quarkdown.com/docs/quarkdown-stdlib/com.quarkdown.stdlib.module.Data/filename.html)</sup> function returns the file name from a given file path. The optional `extension` boolean parameter controls whether the file extension is included in the result.
+
+```markdown
+.filename {path/to/myfile.txt} extension:{false}
+```
+> Output: `myfile`
+
 # Table from CSV
 
-The **`.csv {path}`** function loads a table from a CSV file.
+The **`.csv {path} {mode?} {caption?}`**<sup>[[docs]](https://quarkdown.com/docs/quarkdown-stdlib/com.quarkdown.stdlib.module.Data/csv.html)</sup> function loads a table from a CSV file.
 The first row of the CSV file is always used as the header row.
+
+Tables loaded from CSV can also be manipulated: see [*Table manipulation*](table-manipulation) for more.
 
 ```
 .csv {people.csv}
 ```
+
+The `mode` parameter controls how the CSV file is parsed.
+It defaults to `plain`, which treats all cell content as plain text.
+If set to `markdown`, cell content is parsed as inline Quarkdown source code,
+allowing for formatting, rich content, and even inline function calls inside CSV.
+
+```csv
+Name,  Favorite drink, Age *(as of 2026)*
+Alice, Coffee,         .subtract {2026} {1995}
+Bob,   *Pepsi*,        .subtract {2026} {2001}
+```
+
 
 A caption can also be provided:
 
 ```
 .csv {people.csv} caption:{People data.}
 ```
-
-Tables loaded from CSV can also be manipulated: see [*Table manipulation*](table-manipulation) for more.

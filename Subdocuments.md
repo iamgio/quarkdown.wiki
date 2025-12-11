@@ -31,6 +31,22 @@ it is considered a reference to a subdocument.
 [My subdocument](file.qd)
 ```
 
+Equivalently, the **`.subdocument {path} {label?}`**<sup>[[docs]](https://quarkdown.com/docs/quarkdown-stdlib/com.quarkdown.stdlib.module.Ecosystem/subdocument.html)</sup> function can be used:
+
+```markdown
+.subdocument {file.qd} label:{My subdocument}
+```
+
+As opposed to the link syntax, the function accepts dynamic paths, making it suitable for more complex use cases.
+For instance, it can be used in combination with [`.listfiles`](file-data#listing-files-in-a-directory) to automatically link all documents in a directory
+through a [for-each loop](loops):
+
+```markdown
+.foreach {.listfiles {pages} sortby:{date} order:{descending}}
+    path:
+    .subdocument {.path} label:{.path::filename}
+```
+
 Quarkdown makes sure a file is evaluated only once,
 hence circular and recursive references are handled gracefully.
 
