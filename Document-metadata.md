@@ -3,7 +3,9 @@ Information about the document can be set via functions. These functions should 
 | Name | Accepts | Default |
 |------|---------|---------|
 | `.docname`   | The name of the document. | `Untitled Quarkdown Document` |
-| `.docauthors` | The authors of the document. | (empty)                   |
+| `.docdescription` | A short description of the document. | (empty)       |
+| `.docauthors` | The authors of the document. | (empty) |
+| `.dockeywords` | Keywords associated with the document, as an [iterable](iterable). | (empty) |
 | `.doctype`   | Type of output document: `plain`, `slides`, `paged`. See [*Document types*](document-types) for more information.   | `plain` |
 | `.doclang`   | <p>Language of the document: either a case-insensitive English full name (e.g. `English`, `Italian`, `French (Canada)`) or a IETF BCP 47 language tag (e.g. `en`, `it`, `fr-CA`).</p><p>This defines:<ul><li>The target locale to localize content to.</li><li>Locale-specific styles, such as a Chinese font loaded only for Chinese locales.<li>HTML's `lang` attribute, which enables hyphenation and enhances accessibility.</li></ul></p><p>See [Localization](localization) for more.</p> | (none) |
 
@@ -56,3 +58,16 @@ Calling the same function with no arguments returns the dictionary itself, which
 If the document has just one author and no further information is needed, the **`.docauthor {name}`** function is a valid shorthand.  
 
 Be the author defined via `.docauthors` or `.docauthor`, calling `.docauthor` with no arguments returns the only author's name.
+
+# Keywords
+
+`.dockeywords` sets the document's keywords as an [iterable](iterable).
+
+When exporting the document as HTML, these keywords are used for search engine optimization (SEO).
+
+```yaml
+.dockeywords
+  - markdown
+  - typesetting
+  - papers
+```
