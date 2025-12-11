@@ -92,6 +92,12 @@ The following snippet is taken from [Mock](https://github.com/iamgio/quarkdown/b
     - stacks.qd
 ```
 
+The function can also be combined with [`.listfiles`](file-data) to automatically include all files in a directory:
+
+```
+.includeall {.listfiles {somedirectory} sortby:{name}}
+```
+
 &nbsp;
 
 # Use case: setting up

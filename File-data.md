@@ -29,6 +29,16 @@ The strategy used for open ranges is defined as follows:
 >   .read {Point.java}
 > ```
 
+# Listing files in a directory
+
+The **`.listfiles {path} {sortby?} {order?}`**<sup>[[docs]](https://quarkdown.com/docs/quarkdown-stdlib/com.quarkdown.stdlib.module.Data/listfiles.html)</sup> function returns an [iterable](iterable) of the files in a directory. It's unordered by default, or can be sorted by name or date.
+
+As any other collection, the result can be iterated upon, or supplied to other functions. For example, it's possible to perform automatic bulk inclusions via [`.includeall`](including-other-quarkdown-files):
+
+```
+.includeall {.listfiles {somedirectory} sortby:{name}}
+```
+
 # Table from CSV
 
 The **`.csv {path}`** function loads a table from a CSV file.
