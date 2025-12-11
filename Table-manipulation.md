@@ -36,6 +36,26 @@ The **`.tablesort`** function sorts a table based on the values of a specific co
 > | Mike | 19  | CHI  |
 > ```
 
+The sorting follows the most natural way, for humans, to sort strings (*alphanumeric* sorting):
+
+```
+.tablesort {2}
+    |   Item   | Price |
+    |----------|-------|
+    | Pencil   | $1    |
+    | Notebook | $3    |
+    | Eraser   | $0.50 |
+    | Backpack | $20   |
+```
+> Result:
+> ```
+> |   Item   | Price |
+> |----------|-------|
+> | Eraser   | $0.50 |
+> | Pencil   | $1    |
+> | Notebook | $3    |
+> | Backpack | $20   |
+
 &nbsp;
 
 # Filter rows
