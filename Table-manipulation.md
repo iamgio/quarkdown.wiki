@@ -43,9 +43,9 @@ The sorting follows the most natural way, for humans, to sort strings (*alphanum
     |   Item   | Price |
     |----------|-------|
     | Pencil   | $1    |
-    | Notebook | $3    |
     | Eraser   | $0.50 |
     | Backpack | $20   |
+    | Notebook | $3    |
 ```
 > Result:
 > ```
