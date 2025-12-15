@@ -26,6 +26,43 @@ The function accepts an optional `position` and a body argument `content`:
 
 &nbsp;
 
+# Scoped margins
+
+When used in `paged` and `slides` documents, page margin content takes effect only from the page where it's declared onward. This allows for different page margin settings in different parts of the document.
+
+```markdown
+.pagemargin {topcenter}
+    On all pages
+
+# First page
+
+# Second page
+
+.pagemargin {topleft}
+    From second page
+
+# Third page
+```
+
+<img height="200" alt="Scoped page margins" src="https://github.com/user-attachments/assets/a6d35c33-f310-4faf-a8f0-fd9645742e45" />
+
+&nbsp;
+
+Overwriting the page margin again will change it from that point onward:
+
+```markdown
+...
+
+# Third page
+
+.pagemargin {topcenter}
+    From third page
+```
+
+<img height="200" alt="Scoped page margins" src="https://github.com/user-attachments/assets/37f5ae9e-f5ef-42a6-80c8-56ed0da86938" />
+
+&nbsp;
+
 # Mirror positions
 
 Along with fixed positions, such as `topright` or `bottomleft`,
