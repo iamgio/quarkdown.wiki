@@ -18,6 +18,8 @@ A page counter can be displayed on each page thanks to [page margin content](pag
 
 The **`.resetpagenumber {from?}`**<sup>[[docs]](https://quarkdown.com/docs/quarkdown-stdlib/com.quarkdown.stdlib.module.Document/resetpagenumber.html)</sup> function allows overwriting the current page number at any point in a `paged` or `slides` document.
 
+These changes are reflected in `.currentpage` and page numbers in the [table of contents](table-of-contents).
+
 ```markdown
 .pagemargin {topcenter}
   .currentpage

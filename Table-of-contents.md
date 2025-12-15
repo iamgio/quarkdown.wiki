@@ -1,6 +1,6 @@
 A table of contents is a quick summary of the document, where links to headings are displayed in a visual hierarchy.
 
-- `paged` documents also display the corresponding page number.
+- `paged` and `slides` documents also display the corresponding page number.
 - `slides` documents constrain the maximum height, making it vertically scrollable.
 
 A ToC can be displayed through the **`.tableofcontents`** function, with the following optional parameters:
