@@ -47,6 +47,10 @@ through a [for-each loop](loops):
     .subdocument {.path} label:{.path::filename}
 ```
 
+<img width="400" alt="List files" src="https://github.com/user-attachments/assets/f667eec0-cb8f-4e9f-b9c0-4c9f1478c026" />
+
+&nbsp;
+
 Quarkdown makes sure a file is evaluated only once,
 hence circular and recursive references are handled gracefully.
 
