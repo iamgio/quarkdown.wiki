@@ -3,7 +3,7 @@
 Here's what it does:
 
 1. Keeps track of the external files (*media*) referenced in a Quarkdown document in **image** and **reference image** nodes;
-2. Each media is copied to the output directory as `media/<symbolic name>`;
+2. Each media is copied to the `media` directory inside the output directory;
 3. The image nodes update their source path to the newly created file.
 
 > #### Example:
