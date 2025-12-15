@@ -5,7 +5,7 @@ They are unsupported in `plain` documents, where the `-` placeholder is shown in
 > [!NOTE]
 > These functions return visual elements (nodes), *not* numbers. Hence, it is not allowed to do, for example, `.sum {.currentpage} {3}`.
 
-# Fixed page counter
+## Fixed page counter
 
 A page counter can be displayed on each page thanks to [page margin content](page-margin-content):
 
@@ -13,3 +13,22 @@ A page counter can be displayed on each page thanks to [page margin content](pag
 .pagemargin {bottomcenter}
   .currentpage / .totalpages
 ```
+
+## Resetting the page number
+
+The **`.resetpagenumber {from?}`**<sup>[[docs]](https://quarkdown.com/docs/quarkdown-stdlib/com.quarkdown.stdlib.module.Document/resetpagenumber.html)</sup> function allows overwriting the current page number at any point in a `paged` or `slides` document.
+
+```markdown
+.pagemargin {topcenter}
+  .currentpage
+
+# First page
+
+# Second page
+
+.resetpagenumber
+
+# Third page
+```
+
+<img height="200" alt="Page number reset" src="https://github.com/user-attachments/assets/79ebc375-4aea-4c7e-b80f-39889fd80553" />
