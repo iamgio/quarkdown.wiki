@@ -6,7 +6,7 @@ The [`.doctype`](document-metadata) function defines the type of document based 
 
 The layout of a plain document is linear, with no page breaks, and the content flows continuously.
 
-It resembles the style of knowledge management tools, such as Notion or Obsidian.
+Thanks to its responsiveness, it's the optimal choice for websites and knowledge management documents, resembling the style of tools such as Notion or Obsidian.
 
 The document is composed of three main elements:
 - A central content area;
@@ -22,12 +22,11 @@ The document is composed of three main elements:
 
 [Footnotes](footnotes) are rather sidenotes in this document type, as they are displayed in the right margin area, next to their first reference.
 
+When in mobile view, footnotes are displayed at the end of the page.
+
 ### PDF
 
-When exporting to PDF:
-- The output artifact is composed of a single page;
-- The left side margin is removed;
-- The right side margin is removed unless footnotes are used.
+When exporting to PDF, the output artifact contains a single page that fits the whole content.
 
 &nbsp;
 
