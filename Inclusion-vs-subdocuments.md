@@ -40,6 +40,8 @@ The execution context is ***shared*** between the main file and the included fil
 
 This means that any customization, function, variable and other  information declared in the main file will be available in the included file, **and vice versa**.
 
+This behavior can optionally be restricted via the [`sandbox`](including-other-quarkdown-files#context-sharing) parameter.
+
 ### Circular references
 
 Circular or recursive inclusions are not allowed and will result in an error.

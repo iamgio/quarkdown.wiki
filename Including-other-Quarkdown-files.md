@@ -1,10 +1,8 @@
-The **`.include {file}`** function makes it possible to load and evaluate an external Quarkdown source file.
+The **`.include {file} {sandbox?}`**<sup>[[docs]](https://quarkdown.com/docs/quarkdown-stdlib/com.quarkdown.stdlib.module.Ecosystem/include.html)</sup> function makes it possible to load and evaluate an external Quarkdown source file.
 
 Its parameter accepts a string which represents the **path to the target file**, which may be relative to the location of the main source file, or absolute.
 
 > To include external libraries, please refer to [*Importing external libraries*](importing-external-libraries).
-
-You can think of it **as if the content of the target file was inserted in place of the function call**.  
 
 > `a.qd`
 > ```
@@ -23,47 +21,20 @@ You can think of it **as if the content of the target file was inserted in place
 >
 > This is external content.
 
-&nbsp;
-
-> [!NOTE]
->
-> Do not confuse inclusion with [subdocumenting](subdocuments):
-> see [*Inclusion vs. subdocuments*](inclusion-vs-subdocuments)
-> for a comparison.
-
-&nbsp;
-
-# Context sharing
-
-Any information about the context and environment is automatically inherited and can be modified by the included files.  
-This means declared functions and variables are imported as well in the main file.
-
-> [!TIP]
-> You can take this to your advantage to make awesome libraries!
-
-> `a.qd`
-> ```
-> .function {greet}
->   name:
->   Hello, **.name**!
-> ```
-
-> `main.qmd`
-> ```
-> .include {a.qd}
->
-> .greet {John}
-> ```
-> Output:
->
-> Hello, **John**!
-
 > [!CAUTION]
 > Circular dependency results in an error.
 
 &nbsp;
 
-# Bulk include
+> [!NOTE]
+>
+> Do not confuse inclusion with [subdocuments](subdocuments):
+> see [*Inclusion vs. subdocuments*](inclusion-vs-subdocuments)
+> for a comparison.
+
+&nbsp;
+
+## Bulk include
 
 A clean approach with using typesetting systems would be having a main file which gathers all the different subfiles together.  
 For this purpose, the `.includeall` function, which takes an [Iterable](iterable) of paths, comes particularly handy as a shorthand for repeated `.include` calls.
@@ -100,7 +71,71 @@ The function can also be combined with [`.listfiles`](file-data) to automaticall
 
 &nbsp;
 
-# Use case: setting up
+## Context sharing
+
+`.include`'s `sandbox` parameter lets you control how much isolation the included file has from the main file.
+The included file always inherits the context of the main file, but changes made in the included file can optionally propagate back.
+
+For these examples, consider the following files:
+
+> `file.qd`
+> ```
+> .docname {New name}
+>
+> .function {greet}
+>   name:
+>   Hello, **.name**!
+> ```
+
+> `main.qd`
+> ```
+> .docname {My document}
+> .include {file.qd} sandbox:{<value>}
+>
+> 1. .docname
+> 2. .greet {John}
+> ```
+
+Here are the available options, in ascending order of isolation:
+
+### `share` (default)
+
+Both contexts are synchronized bidirectionally. This means that any customization, function, variable and other information declared in the included file will also be available in the main file, and vice versa.
+
+> Output:
+>
+> 1. New name
+> 2. Hello, **John**!
+
+&nbsp;
+
+### `scope`
+
+Similar to `share`, but function and variable declarations do not propagate back to the main file.
+
+This is the same behavior used in nested lambda scopes, such as in [`.function`](declaring-functions) and [`.foreach`](foreach).
+
+> Output:
+>
+> 1. New name
+> 2. Compile error: `.greet` is not defined.
+
+&nbsp;
+
+### `subdocument`
+
+The included file is completely isolated from the main file. Any changes, including metadata and layout options, do not propagate back.
+
+This is the same behavior as [subdocuments](subdocuments).
+
+> Output:
+>
+> 1. My document
+> 2. Compile error: `.greet` is not defined.
+
+&nbsp;
+
+## Use case: setting up
 
 A common use case would be putting all the setup function calls in a separate file (see the *Setting up* section of this wiki to see all).
 
