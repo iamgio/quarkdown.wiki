@@ -73,7 +73,7 @@ and links to them are stored in a graph structure.
 >
 > ```html
 > <p>Hello 1</p>
-> <a href="./other.html">Other</a>
+> <a href="./other">Other</a>
 > ```
 >
 > Output `other.html`:

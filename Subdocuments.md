@@ -141,20 +141,24 @@ Subdocuments are exported differently depending on the output target.
 
 ### HTML
 
-Each subdocument is exported as a separate HTML file
-lying flatly in the same directory as `index.html`.
+Each subdocument is exported as a separate subdirectory
+in the same directory as `index.html`.
 
 Configuration resources, such as themes and runtime scripts,
-are generated only once.
+are generated only once. [Media](media-storage) is stored per subdocument instead.
 
 ```plaintext
 MyDocument/
-| media/
-| theme/
-| script/
-| index.html
-| introduction.html
-| conclusion.html
+|  media/
+|  theme/
+|  script/
+|  introduction/
+|  |  media/
+|  |  index.html
+|  conclusion/
+|  |  media/
+|  |  index.html
+|  index.html
 ```
 
 ### PDF
