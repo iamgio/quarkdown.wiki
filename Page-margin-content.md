@@ -44,7 +44,7 @@ When used in `paged` and `slides` documents, page margin content takes effect on
 # Third page
 ```
 
-<img height="200" alt="Scoped page margins" src="https://github.com/user-attachments/assets/a6d35c33-f310-4faf-a8f0-fd9645742e45" />
+<img width="600" alt="Scoped page margins" src="https://github.com/user-attachments/assets/a6d35c33-f310-4faf-a8f0-fd9645742e45" />
 
 &nbsp;
 
@@ -59,7 +59,7 @@ Overwriting the page margin again will change it from that point onward:
     From third page
 ```
 
-<img height="200" alt="Scoped page margins" src="https://github.com/user-attachments/assets/37f5ae9e-f5ef-42a6-80c8-56ed0da86938" />
+<img width="500" alt="Scoped page margins" src="https://github.com/user-attachments/assets/37f5ae9e-f5ef-42a6-80c8-56ed0da86938" />
 
 &nbsp;
 
