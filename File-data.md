@@ -44,7 +44,7 @@ As any other collection, the result can be iterated upon, or supplied to other f
 The **`.filename {path} {extension?}`**<sup>[[docs]](https://quarkdown.com/docs/quarkdown-stdlib/com.quarkdown.stdlib.module.Data/filename.html)</sup> function returns the file name from a given file path. The optional `extension` boolean parameter controls whether the file extension is included in the result.
 
 ```markdown
-.filename {path/to/myfile.txt} extension:{false}
+.filename {path/to/myfile.txt} extension:{no}
 ```
 > Output: `myfile`
 
