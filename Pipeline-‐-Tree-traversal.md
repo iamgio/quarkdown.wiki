@@ -1,14 +1,3 @@
-> *[← Back to Pipeline](pipeline)*
+## Quarkdown's wiki has a new home 🪐
 
-# Tree traversal
-
-> Main packages: [`core.ast.iterator`](https://github.com/iamgio/quarkdown/tree/main/quarkdown-core/src/main/kotlin/com/quarkdown/core/ast/iterator), [`core.context.hooks`](https://github.com/iamgio/quarkdown/tree/main/quarkdown-core/src/main/kotlin/com/quarkdown/core/context/hooks)
-
-After the function calls have been expanded, the AST is traversed depth-first to gather enriched information about the document, such as:
-- Heading hierarchy, used for the [table of contents](table-of-contents);
-- [Numbering](numbering): each heading, figure, and others is assigned a unique number based on its location in the heading hierarchy;
-- Link definition bound to each link reference;
-
-For clear performance reasons, only one traversal is performed during this stage. Each operation can however act independently by attaching its own *hook* to the tree iterator, which is triggered when nodes of a certain kind are encountered.
-
-*See next: [Rendering](pipeline-%E2%80%90-rendering)*
+Since v1.14, the Quarkdown wiki is hosted at [quarkdown.com/wiki](https://quarkdown.com/wiki). And it's built with Quarkdown itself\!

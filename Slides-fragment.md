@@ -1,12 +1,3 @@
-A **fragment** is an interactive section of a slide which may show or hide content when the user attempts to go to the next slide.
+## Quarkdown's wiki has a new home 🪐
 
-A fragment can be created via the **`.fragment`** block function, which takes the content as a body argument, and also accepts an optional `behavior` argument which can take any of the following:
-
-| Behavior name | Description |
-|---------------|-------------|
-| **`show`** (default) | Starts invisible, fades in on interaction. |
-| **`hide`** | Starts visible, fades out on interaction. |
-| **`semihide`** | Starts visible, fade out to 50% on interaction. |
-| **`showhide`** | Starts invisible, fades in on interaction, then out on the next interaction. |
-
-If multiple fragments are present within the same slide, they are triggered in order.
+Since v1.14, the Quarkdown wiki is hosted at [quarkdown.com/wiki](https://quarkdown.com/wiki). And it's built with Quarkdown itself\!

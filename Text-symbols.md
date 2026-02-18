@@ -1,30 +1,3 @@
-Quarkdown features automatic text replacement for commonly used UTF-8 symbols.
+## Quarkdown's wiki has a new home 🪐
 
-Text is automatically replaced wherever inline content is accepted (e.g. paragraphs, blockquotes, boxes, ... - NOT code blocks/spans, math, URLs, ...).
-
-| Syntax | Rendered | Conditions                                                                                    |
-|--------|----------|-----------------------------------------------------------------------------------------------|
-| --     | — (em-dash) |                                                                                            |
-| -      | – (en-dash) | Preceded by a word character and a whitespace, followed by a whitespace and a word character. |
-| ...    | …        | Either at the beginning or end of a word, not in-between.                                     |
-| ->     | →        |                                                                                               |
-| <-     | ←        |                                                                                               |
-| =>     | ⇒        |                                                                                               |
-| <==    | ⇐        |                                                                                               |
-| >=     | ≥        |                                                                                               |
-| <=     | ≤        |                                                                                               |
-| !=     | ≠        |                                                                                               |
-| +-     | ±        |                                                                                               |
-| '      | ‘        | Not preceded by a word character, followed by a word character.                               |
-| '      | ’        | Not preceded by a whitespace.                                                                 |
-| "      | “        | Not preceded by a word character, followed by a word character.                               |
-| "      | ”        | Not preceded by a whitespace, not followed by a word character.                               |
-| (C)    | ©        |                                                                                               |
-| (R)    | ®        |                                                                                               |
-| (TM)   | ™        |                                                                                               |
-
-
-Escaping a sequence with a backslash `\` will prevent the text from being replaced: 
-```
-\->
-```
+Since v1.14, the Quarkdown wiki is hosted at [quarkdown.com/wiki](https://quarkdown.com/wiki). And it's built with Quarkdown itself\!

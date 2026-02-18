@@ -1,21 +1,3 @@
-Blank space can be added anywhere via the **`.whitespace`** function, which accepts optional `width` and `height` [Size](sizes#single-size-size) arguments.
+## Quarkdown's wiki has a new home 🪐
 
-- If none is set, a simple whitespace character is rendered (`&nbsp;`), useful to add blank lines.
-- If at least one is set, a rectangle of that size is rendered. This might not always work if it's outside of [layout functions](stack-layout-functions).
-
-```html
-Line 1
-
-.whitespace <!-- A larger line break -->
-
-Line 2
-```
-
-```
-.row
-  A
-
-  .whitespace width:{2px}
-
-  B
-```
+Since v1.14, the Quarkdown wiki is hosted at [quarkdown.com/wiki](https://quarkdown.com/wiki). And it's built with Quarkdown itself\!

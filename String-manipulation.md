@@ -1,1 +1,3 @@
-To do... ([source](https://github.com/iamgio/quarkdown/blob/main/stdlib/src/main/kotlin/eu/iamgio/quarkdown/stdlib/String.kt))
+## Quarkdown's wiki has a new home 🪐
+
+Since v1.14, the Quarkdown wiki is hosted at [quarkdown.com/wiki](https://quarkdown.com/wiki). And it's built with Quarkdown itself\!

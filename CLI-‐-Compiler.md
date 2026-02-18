@@ -1,3 +1,3 @@
-**`quarkdown c <file>`** is the command for compiling a main source file into a browser-renderable output.
+## Quarkdown's wiki has a new home 🪐
 
-To learn more about all available options, please refer to the [README's *Compiling* section](https://github.com/iamgio/quarkdown?tab=readme-ov-file#compiling).
+Since v1.14, the Quarkdown wiki is hosted at [quarkdown.com/wiki](https://quarkdown.com/wiki). And it's built with Quarkdown itself\!
